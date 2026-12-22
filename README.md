@@ -5,9 +5,9 @@ Familiars and animal companions for Pathfinder 1e, linked to their master and ad
 **Manifest URL:** `https://github.com/Hamilcarbarcas/pf1-companions/releases/latest/download/module.json`
 
 ## Requirements
-- Foundry VTT v13
-- PF1e system v11.10
-- astora-mod, PF1 Enhanced Links, libWrapper
+- Foundry VTT v14
+- PF1e system v12.1
+- astora-mod, PF1 Enhanced Links
 
 ## Contents
 
@@ -21,6 +21,7 @@ Familiars and animal companions for Pathfinder 1e, linked to their master and ad
 - [The Companions list](#the-companions-list)
 - [Formulas](#formulas)
 - [Compendiums](#compendiums)
+- [Updating from Foundry v13](#updating-from-foundry-v13)
 
 ## Granting a companion
 
@@ -52,9 +53,9 @@ class onto the grant's **Companion Class** row. If the actor has racial Hit Dice
 companion class, you're asked whether to remove them, since the companion class provides its Hit
 Dice.
 
-The class's level always equals the master's effective level. Hit Dice, base attack bonus, saves,
-skill ranks, and feats follow the animal companion table, and its hit points are set to the
-average for its Hit Dice. Its features (Link, Share Spells, Evasion, and so on) are added and
+The class's level always equals the master's effective level. Hit Dice (PF1's **Animal** HD
+progression), base attack bonus, saves, skill ranks, and feats follow the animal companion table,
+and its hit points are set to the average for its Hit Dice. Its features (Link, Share Spells, Evasion, and so on) are added and
 removed as the level changes. They appear in their own **Companion Features** section of the
 Features tab, which only shows on actors that have one.
 
@@ -117,12 +118,13 @@ Shadow)** species from Companion Features, then choose it on the feature. It tak
 Linking blanks its Strength and Constitution, which a shadow doesn't have. It gets Alertness and
 Dodge, and at 8th level becomes a **Greater Shadow** (better scores, Reflex +3, a 1d8 touch, Spring
 Attack). Its levels grant no other feats: its class has **No Feats from Levels** ticked
-(after Custom HD on the class sheet), so the feat count is just the feats the class gives it. The penalty for losing it (a level drain) is in its description, not automated.
+(after HD Progression on the class sheet), so the feat count is just the feats the class gives it. The penalty for losing it (a level drain) is in its description, not automated.
 
 ## Sheet warnings
 
 A companion's feat count follows its class: a class with **No Feats from Levels** ticked (Familiar,
-Living Shadow) adds no feats for its levels; the feats the class itself grants stay free. A companion built
+Living Shadow) adds no feats for its levels; the feats the class itself grants stay free. The feat
+count's tooltip shows what was taken off as a **No Feats from Levels** line. A companion built
 before a class had the box gets it when the world loads, unless you set the box yourself.
 
 With Little Helper, linking a companion also marks it ready for Little Helper's new-actor guide,
@@ -130,8 +132,9 @@ which would otherwise flag its ability scores (a species keeps them at 10) and i
 inventory. Untick it in Little Helper's per-actor overrides to get the guide back.
 
 Skill ranks work the same way: a class with **No Skill Ranks from Levels** ticked (Familiar, Living
-Shadow) adds no skill ranks for its levels, whatever the companion's Intelligence. No companion class
-grants background skill ranks; an animal companion keeps its normal ranks.
+Shadow) adds no skill ranks for its levels, whatever the companion's Intelligence, shown as a **No
+Skill Ranks from Levels** line in the rank count's tooltip. No companion class grants background
+skill ranks; an animal companion keeps its normal ranks.
 
 ## The Companions list
 
@@ -161,3 +164,17 @@ A companion's values update whenever its master changes.
   whose attack hits harder or softer, or comes in a different number, also gets astora-mod's matching
   modifier (Strong Attack (Bite), Extra Attack (Slam), and so on).
 - **Companion Features**: the companion classes and their abilities.
+
+## Updating from Foundry v13
+
+After PF1 has updated the world, a GM runs this once in the console. It switches the Animal
+Companion and Bonded Mount classes on actors to PF1's own Animal HD progression (the same Hit Dice
+at every level), and moves the familiar's Magical Beast type onto PF1's own creature type field.
+Until it runs, a familiar has no creature type: it loses Animal but does not gain Magical Beast.
+
+```js
+await game.modules.get("pf1-companions").api.migrateV14({ dryRun: false });
+```
+
+Without `dryRun: false` it only reports what it would change. Add `packs: true` to update every
+unlocked compendium as well.

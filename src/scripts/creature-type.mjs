@@ -1,8 +1,9 @@
 /**
  * Features that change an actor's creature type while active (Magical Beast). DESIGN.md §5.6
  *
- * PF1 builds creature types from active items' `system.creatureTypes`, a field only race items
- * have, so the swap is applied to the prepared traits after PF1's own derived prep. Derived only.
+ * PF1 adds every active item's `system.creatureTypes` to the actor, so the added type is native.
+ * It has no way to take one away: our flag's `remove` list does that, on the prepared traits after
+ * PF1's own derived prep. Derived only.
  */
 
 import { CREATURE_TYPE_FLAG, MODULE_ID } from "./constants.mjs";
@@ -14,9 +15,8 @@ function onPrepared(actor) {
   if (!items.length) return;
 
   for (const item of items) {
-    const { add, remove = [] } = item.flags[MODULE_ID][CREATURE_TYPE_FLAG];
+    const { remove = [] } = item.flags[MODULE_ID][CREATURE_TYPE_FLAG];
     for (const type of remove) types.delete(type);
-    if (add) types.add(add);
   }
 
   // The flags PF1's _prepareCreatureType derives from the set.
@@ -28,7 +28,7 @@ function onPrepared(actor) {
 }
 
 export function registerHooks() {
-  Hooks.on("pf1PrepareDerivedActorData", (actor) => {
+  Hooks.on("pf1.actor.prepareDerivedData", (actor) => {
     try {
       onPrepared(actor);
     } catch (err) {

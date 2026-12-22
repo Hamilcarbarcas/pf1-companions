@@ -32,13 +32,15 @@ function touching(a, b, size) {
   return gapX <= 0 && gapY <= 0;
 }
 
-/** True when both actors have linked tokens adjacent on any scene. */
+/** True when both actors have linked tokens adjacent on any scene, on the same Scene Level. */
 export function adjacent(a, b) {
   for (const scene of game.scenes) {
     const mine = scene.tokens.filter((tk) => tk.actorLink && tk.actorId === a.id);
     if (!mine.length) continue;
     const theirs = scene.tokens.filter((tk) => tk.actorLink && tk.actorId === b.id);
-    for (const x of mine) for (const y of theirs) if (touching(x, y, scene.grid.size)) return true;
+    for (const x of mine) {
+      for (const y of theirs) if (x.level === y.level && touching(x, y, scene.grid.size)) return true;
+    }
   }
   return false;
 }
@@ -94,17 +96,24 @@ function ownedFields(spec) {
     const src = spec.source.toObject().system;
     const species = spec.familiar.race?.name ?? spec.familiar.name;
     fields.name = game.i18n.format("PF1COMP.Familiar.BonusName", { name: species });
-    fields["system.changes"] = src.changes ?? [];
-    fields["system.contextNotes"] = src.contextNotes ?? [];
+    fields["system.changes"] = src.changes ?? {};
+    fields["system.contextNotes"] = src.contextNotes ?? {};
   }
   return fields;
 }
+
+/**
+ * Records keyed by id: a plain update merges into them, so an entry removed from the familiar's
+ * bonus feat would stay on the master's copy. Updates replace them whole.
+ */
+const REPLACED = new Set(["system.changes", "system.contextNotes"]);
 
 function differs(item, fields) {
   const update = {};
   for (const [path, value] of Object.entries(fields)) {
     const current = foundry.utils.getProperty(item._source, path);
-    if (JSON.stringify(current ?? null) !== JSON.stringify(value ?? null)) update[path] = value;
+    if (foundry.utils.equals(current ?? null, value ?? null)) continue;
+    update[path] = REPLACED.has(path) ? foundry.data.operators.ForcedReplacement.create(value) : value;
   }
   return update;
 }
@@ -193,7 +202,7 @@ function openCommand(item, role) {
     .catch((err) => console.error(`${MODULE_ID} | Command Companion failed:`, err));
 }
 
-/** pf1-new-script-hooks: stop before PF1's use dialog opens. */
+/** pf1-new-script-hooks: stop before PF1's use dialog opens (`shared.reject` cancels the use). */
 function onPreAttackDialog(actionUse) {
   const item = actionUse?.item;
   const role = item ? roleOf(item) : null;
@@ -203,7 +212,7 @@ function onPreAttackDialog(actionUse) {
 }
 
 /** The presence action on Familiar Bonus: toggle away instead of a normal use. Command
- *  Companion without pf1-new-script-hooks lands here after PF1's dialog. */
+ *  Companion without pf1-new-script-hooks lands here after PF1's dialog. Fires once per use. */
 function onPreActionUse(actionUse) {
   const item = actionUse?.item;
   const role = item ? roleOf(item) : null;
@@ -257,14 +266,14 @@ function onItemChanged(item) {
 /** Token moves change adjacency for masters and their familiars. */
 function onTokenChange(token, changed) {
   if (!isBuilt() || !token.actorLink || !token.actor) return;
-  if (changed && !["x", "y", "width", "height"].some((k) => k in changed)) return;
+  if (changed && !["x", "y", "width", "height", "level"].some((k) => k in changed)) return;
   const actor = token.actor;
   scheduleMasters([actor, getMaster(actor)].filter((a) => a && grantItems(a, "familiar").length));
 }
 
 export function registerHooks() {
   Hooks.on("pf1PreAttackDialog", onPreAttackDialog);
-  Hooks.on("pf1PreActionUse", onPreActionUse);
+  Hooks.on("pf1.action.prepared", onPreActionUse);
   Hooks.on("preDeleteItem", onPreDelete);
   Hooks.on("updateItem", onItemUpdate);
   Hooks.on("createItem", onItemChanged);

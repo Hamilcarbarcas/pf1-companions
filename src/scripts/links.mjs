@@ -214,9 +214,10 @@ export async function unlink(item, { quiet = false } = {}) {
   const master = item.parent;
   const companion = fromUuidSync(grant.companion);
 
+  const { ForcedDeletion } = foundry.data.operators;
   await item.update({
-    [`flags.${MODULE_ID}.${GRANT_FLAG}.-=companion`]: null,
-    [`flags.${MODULE_ID}.${GRANT_FLAG}.-=master`]: null,
+    [`flags.${MODULE_ID}.${GRANT_FLAG}.companion`]: new ForcedDeletion(),
+    [`flags.${MODULE_ID}.${GRANT_FLAG}.master`]: new ForcedDeletion(),
   });
 
   if (companion instanceof Actor && companion.isOwner) await syncMirror(companion);

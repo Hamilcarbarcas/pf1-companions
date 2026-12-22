@@ -5,10 +5,22 @@ matching each release tag.
 
 ## [Unreleased]
 
+**Needs Foundry v14 and PF1 v12.1.** libWrapper is no longer needed. After PF1 has updated the
+world, a GM runs the update call in the README once.
+
+### Changed for Foundry v14 and PF1 v12
+- **Animal Companion and Bonded Mount use PF1's own Animal HD progression,** after the update call.
+  Hit Dice are the same at every level.
+- **Magical Beast uses PF1's own creature type field,** after the update call. Until then a familiar
+  has no creature type.
+- **No Feats from Levels and No Skill Ranks from Levels show as their own line** in the feat count's
+  and the skill rank count's tooltips, instead of a lower count.
+- **Alertness (Familiar) needs the familiar on the same Scene Level** as its master.
+
 ### Added
 - **No Feats from Levels** option on companion classes: the class's levels grant no feats (feats the
   class itself grants stay free). The Familiar and Living Shadow classes have it on, so their sheets no
-  longer report missing feats; companions built earlier pick it up when the world loads. Requires libWrapper.
+  longer report missing feats; companions built earlier pick it up when the world loads.
 - **No Skill Ranks from Levels** option on companion classes, on for Familiar and Living Shadow: their levels
   grant no skill ranks (familiars use their master's ranks instead).
 - Companion classes no longer grant background skill ranks; an animal companion keeps its normal ranks.

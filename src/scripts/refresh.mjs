@@ -21,7 +21,7 @@ export function scheduleReset(actorIds) {
 
 function rerender(actor) {
   for (const app of Object.values(actor?.apps ?? {})) {
-    if (app.rendered) app.render(false);
+    if (app.rendered) app.render();
   }
 }
 
@@ -74,7 +74,7 @@ function onActorUpdate(actor) {
 }
 
 export function registerHooks() {
-  Hooks.on("pf1PrepareDerivedActorData", onPrepared);
+  Hooks.on("pf1.actor.prepareDerivedData", onPrepared);
   Hooks.on("updateActor", onActorUpdate);
   Hooks.on("createItem", onClassChange);
   Hooks.on("deleteItem", onClassChange);

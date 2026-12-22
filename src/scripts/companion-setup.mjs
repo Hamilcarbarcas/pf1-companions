@@ -64,7 +64,8 @@ async function clearAbilities(actor) {
 /** Species races carry ability offsets from 10 (§6); other scores would double them. */
 function warnAbilities(actor) {
   const race = actor.race;
-  const offsets = (race?.system?.changes ?? []).some((c) => ABILITIES.includes(c.target));
+  // The prepared collection: `system.changes` is a record keyed by id.
+  const offsets = !!race?.changes?.some((c) => ABILITIES.includes(c.target));
   if (!offsets) return;
   const none = noAbilities(race);
   const off = ABILITIES.filter((a) => !none.includes(a) && actor.system.abilities?.[a]?.value !== 10);

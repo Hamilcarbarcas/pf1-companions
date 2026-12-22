@@ -10,8 +10,8 @@
   ],
   "version": "0.0.0",
   "compatibility": {
-    "minimum": "13",
-    "verified": "13"
+    "minimum": "14",
+    "verified": "14.371"
   },
   "relationships": {
     "systems": [
@@ -19,8 +19,8 @@
         "id": "pf1",
         "type": "system",
         "compatibility": {
-          "minimum": "11.10",
-          "verified": "11.11"
+          "minimum": "12.1",
+          "verified": "12.1"
         }
       }
     ],
@@ -31,10 +31,6 @@
       },
       {
         "id": "pf1-enhanced-links",
-        "type": "module"
-      },
-      {
-        "id": "lib-wrapper",
         "type": "module"
       }
     ]
@@ -76,7 +72,10 @@
     {
       "name": "PF1 Companions",
       "sorting": "m",
-      "packs": ["companions", "companion-features"]
+      "packs": [
+        "companions",
+        "companion-features"
+      ]
     }
   ],
   "languages": [

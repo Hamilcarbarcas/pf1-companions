@@ -1,49 +1,61 @@
 /**
  * Classes whose levels grant no feats or no skill ranks: familiars, the Living Shadow. DESIGN.md §18
  *
- * Feats: PF1 allows ceil(HD / 2). A class flagged `noLevelFeats` takes its hit dice out of that
- * count. The feats the class grants by level need nothing here: pf1-enhanced-links already adds
- * one bonus feat per class-association feat (Child Items). Wraps ActorPF#getFeatCount, which the
- * actor sheet, the level-up dialog, and Little Helper's warnings all read.
+ * Both are negative default Changes, so every reader of PF1's numbers (the sheet, the level-up
+ * dialog, Little Helper) sees them, and the sheet's tooltips list them as a line of their own.
  *
- * Skill ranks: PF1 allows max(1, skills per level + Int) per HD even at 0 per level, plus
- * background ranks for base and prestige classes. Companion classes are typed base but aren't PC
- * classes, so none of them adds background ranks (§18.3); a class flagged `noLevelSkills` adds no
- * adventure ranks either. Wraps ActorSheetPF#_prepareSkills, whose numbers the Skills tab and
- * Little Helper's skill mismatch read. The skill-rank tooltip still lists the class (its total is
- * PF1's own).
+ * Feats: PF1 allows `featsFromLevels` (ceil(HD / 2)) plus `bonusFeats` Changes. A class flagged
+ * `noLevelFeats` takes its hit dice out of that count. The feats the class grants by level need
+ * nothing here: pf1-enhanced-links already adds one bonus feat per class-association feat.
+ *
+ * Skill ranks: PF1 allows max(1, skills per level + Int) per HD, plus `bonusSkillRanks` Changes. A
+ * class flagged `noLevelSkills` gives its share back. Under astora-mod's rank rules (no 1-rank
+ * minimum, item Intelligence left out) the class's share is what those rules leave it, so the same
+ * rules take it off. Background ranks have no Change target: astora-mod's rank counters leave them
+ * out for classes `api.noBackgroundRanks` names (§18.3).
  */
 
 import { CLASS_FLAG, MODULE_ID, NO_LEVEL_FEATS_FLAG, NO_LEVEL_SKILLS_FLAG } from "./constants.mjs";
 import { classKind } from "./grants.mjs";
+import { registerSheetSection } from "../common/sheet/inject.mjs";
+import { bindFields } from "../common/sheet/field-bind.mjs";
 
 const LOG = `${MODULE_ID} | level-grants:`;
 const MARKER = "pfc-level-grants";
 
-const flagged = (cls, flag) => !!cls?.flags?.[MODULE_ID]?.[flag];
+/** Roll data key for the lazy rank value; see `onRollData`. */
+export const ROLL_KEY = "pf1Companions";
+
+const t = (key) => game.i18n.localize(key);
+
+export const flagged = (cls, flag) => !!cls?.flags?.[MODULE_ID]?.[flag];
 const flaggedClasses = (actor, flag) =>
   (actor.itemTypes?.class ?? []).filter((c) => c.system?.subType !== "mythic" && flagged(c, flag));
+
+const isMindless = (actor) => !!actor.system?.mindless;
 
 /* -------------------------------------------- */
 /*  Feats                                       */
 /* -------------------------------------------- */
 
+/** Feats PF1 gives for this many HD. */
+function pf1FeatsFromLevels(hd, tier) {
+  return pf1.dice.RollPF.safeRollSync(pf1.config.featsFromLevels, { hd, tier }).total ?? 0;
+}
+
 /**
- * Adjusts PF1's feat count in place for flagged classes.
- * @param {Actor} actor
- * @param {object} result  getFeatCount()'s result; its missing/excess getters read `max`.
- * @returns {object} result
+ * The change to PF1's feat count from flagged classes: feats for the unflagged HD less feats for
+ * all HD. 0 or less.
  */
-export function adjustFeatCount(actor, result) {
+export function featDelta(actor, featsFromLevels = pf1FeatsFromLevels) {
+  // PF1 gives mindless actors no feats from levels; nothing to take out.
+  if (isMindless(actor)) return 0;
   const classes = flaggedClasses(actor, NO_LEVEL_FEATS_FLAG);
-  // PF1 leaves levels at 0 for mindless actors; nothing to take out then.
-  if (!classes.length || result.levels <= 0) return result;
-  const exempt = classes.reduce((n, c) => n + (c.hitDice ?? 0), 0);
+  if (!classes.length) return 0;
+  const exempt = classes.reduce((n, c) => n + (c.system.hitDice ?? 0), 0);
   const total = actor.system?.attributes?.hd?.total ?? 0;
-  const levels = Math.ceil(Math.max(0, total - exempt) / 2);
-  result.max += levels - result.levels;
-  result.levels = levels;
-  return result;
+  const tier = actor.system?.details?.mythicTier ?? 0;
+  return featsFromLevels(Math.max(0, total - exempt), tier) - featsFromLevels(total, tier);
 }
 
 /* -------------------------------------------- */
@@ -53,40 +65,74 @@ export function adjustFeatCount(actor, result) {
 /** PF1's ranks per Hit Die for a class: at least 1, whatever the class and Int. */
 const pf1PerLevel = (perLevel, intMod) => Math.max(1, perLevel + intMod);
 
+/** The rank rules in force: astora-mod's when it is on, else PF1's. */
+function rankRules(actor) {
+  const astora = game.astoraMod?.skillRanks;
+  if (astora?.perLevel && astora?.budgetIntMod) {
+    return { perLevel: astora.perLevel, intMod: astora.budgetIntMod(actor) };
+  }
+  return { perLevel: pf1PerLevel, intMod: actor.system?.abilities?.int?.mod ?? 0 };
+}
+
 /**
- * Adjusts the sheet's skill rank counts in place for flagged classes.
- * @param {Actor} actor
- * @param {object} ranks  { allowed, used, bgAllowed, bgUsed, sentToBG } from _prepareSkills.
- * @param {object} cfg    { useBG, bgClasses, bgPerLevel, perLevel(skillsPerLevel, intMod) }
- * @returns {object} ranks
+ * The change to the rank budget from flagged classes: each one's ranks per HD, taken off. 0 or less.
+ * Reads the final Intelligence modifier, so it is evaluated after the other Changes.
  */
-export function adjustSkillRanks(actor, ranks, { useBG, bgClasses, bgPerLevel, perLevel = pf1PerLevel }) {
-  const classes = (actor.itemTypes?.class ?? []).filter(
-    (c) => c.system?.subType !== "mythic" && (flagged(c, NO_LEVEL_SKILLS_FLAG) || (useBG && classKind(c)))
-  );
-  const int = actor.system?.abilities?.int;
+export function rankDelta(actor, rules = rankRules(actor)) {
   // Mindless actors get nothing from classes in PF1's count already.
-  if (!classes.length || int?.value === null) return ranks;
-  const intMod = int?.mod ?? 0;
-
-  // Undo PF1's adventure-to-background transfer; redone below on the adjusted numbers.
-  ranks.allowed += ranks.sentToBG;
-  ranks.bgAllowed -= ranks.sentToBG;
-  ranks.sentToBG = 0;
-
-  for (const cls of classes) {
-    const hd = cls.hitDice ?? 0;
-    if (!hd) continue;
-    if (flagged(cls, NO_LEVEL_SKILLS_FLAG)) ranks.allowed -= perLevel(cls.system?.skillsPerLevel || 0, intMod) * hd;
-    if (useBG && bgClasses.includes(cls.subType)) ranks.bgAllowed -= hd * bgPerLevel;
+  if (isMindless(actor)) return 0;
+  let delta = 0;
+  for (const cls of flaggedClasses(actor, NO_LEVEL_SKILLS_FLAG)) {
+    const hd = cls.system.hitDice ?? 0;
+    if (hd) delta -= rules.perLevel(cls.system.skillsPerLevel || 0, rules.intMod) * hd;
   }
+  return delta;
+}
 
-  if (useBG && ranks.bgUsed > ranks.bgAllowed) {
-    ranks.sentToBG = ranks.bgUsed - ranks.bgAllowed;
-    ranks.allowed -= ranks.sentToBG;
-    ranks.bgAllowed += ranks.sentToBG;
+/** A class whose levels give no background ranks: a companion class, or one flagged by hand. §18.3 */
+export const noBackgroundRanks = (cls) => !!classKind(cls) || flagged(cls, NO_LEVEL_SKILLS_FLAG);
+
+/* -------------------------------------------- */
+/*  Changes                                     */
+/* -------------------------------------------- */
+
+function onDefaultChanges(actor, changes) {
+  if (!(actor instanceof Actor) || !["character", "npc"].includes(actor.type)) return;
+  try {
+    const feats = featDelta(actor);
+    if (feats) {
+      changes.push(
+        new pf1.models.components.MetaChange({
+          formula: String(feats),
+          value: feats,
+          target: "bonusFeats",
+          type: "untyped",
+          flavor: t("PF1COMP.LevelGrants.NoFeats"),
+        })
+      );
+    }
+    if (flaggedClasses(actor, NO_LEVEL_SKILLS_FLAG).length) {
+      changes.push(
+        new pf1.models.components.MetaChange({
+          formula: `@${ROLL_KEY}.levelRanks`,
+          target: "bonusSkillRanks",
+          type: "untyped",
+          flavor: t("PF1COMP.LevelGrants.NoSkills"),
+          // Last of all, so the Intelligence modifier is final when it evaluates.
+          priority: -1000,
+        })
+      );
+    }
+  } catch (err) {
+    console.error(LOG, `level grant changes failed for ${actor.name}`, err);
   }
-  return ranks;
+}
+
+/** Lazy: roll data is rebuilt once per applied Change, and only the final one counts. */
+function onRollData(doc, rollData) {
+  if (!(doc instanceof Actor) || !["character", "npc"].includes(doc.type)) return;
+  const ns = (rollData[ROLL_KEY] ??= {});
+  Object.defineProperty(ns, "levelRanks", { get: () => rankDelta(doc), enumerable: true, configurable: true });
 }
 
 /* -------------------------------------------- */
@@ -94,83 +140,51 @@ export function adjustSkillRanks(actor, ranks, { useBG, bgClasses, bgPerLevel, p
 /* -------------------------------------------- */
 
 const ROWS = [
-  { flag: NO_LEVEL_FEATS_FLAG, label: "No Feats from Levels", hint: "Levels in this class grant no feats. Feats the class itself grants stay free." },
-  { flag: NO_LEVEL_SKILLS_FLAG, label: "No Skill Ranks from Levels", hint: "Levels in this class grant no skill ranks." },
+  { flag: NO_LEVEL_FEATS_FLAG, label: "PF1COMP.LevelGrants.NoFeats", hint: "PF1COMP.LevelGrants.NoFeatsHint" },
+  { flag: NO_LEVEL_SKILLS_FLAG, label: "PF1COMP.LevelGrants.NoSkills", hint: "PF1COMP.LevelGrants.NoSkillsHint" },
 ];
 
-function drawCheckboxes(app, root) {
-  const cls = app.item;
-  if (cls.system?.subType === "mythic") return;
-  // Only companion classes, or one already flagged by hand.
-  if (!cls.flags?.[MODULE_ID]?.[CLASS_FLAG] && !ROWS.some((r) => flagged(cls, r.flag))) return;
-  const anchor = root.querySelector('input[name="system.customHD"]')?.closest(".form-group");
-  if (!anchor || anchor.parentElement.querySelector(`.${MARKER}`)) return;
+/** Only companion classes, or one already flagged by hand. */
+function showsRows(cls) {
+  if (cls?.type !== "class" || cls.system?.subType === "mythic") return false;
+  return !!cls.flags?.[MODULE_ID]?.[CLASS_FLAG] || ROWS.some((r) => flagged(cls, r.flag));
+}
 
-  // Inserted in reverse so they read in ROWS order after the anchor.
-  for (const { flag, label, hint } of [...ROWS].reverse()) {
-    const group = document.createElement("div");
-    group.className = `form-group ${MARKER}`;
-    group.dataset.tooltip = hint;
-    // No `name`: kept out of the sheet's form submit.
-    group.innerHTML = `
-      <label>${label}</label>
-      <div class="form-fields">
-        <input type="checkbox"${flagged(cls, flag) ? " checked" : ""}${app.isEditable ? "" : " disabled"}>
-      </div>`;
-    group.querySelector("input").addEventListener("change", (ev) => {
-      ev.stopPropagation();
-      cls.setFlag(MODULE_ID, flag, ev.currentTarget.checked).catch((err) => console.error(LOG, `saving ${flag} failed`, err));
-    });
-    anchor.after(group);
-  }
+function renderRows() {
+  const rows = ROWS.map(
+    ({ flag, label, hint }) => `
+  <div class="form-group" data-tooltip="${hint}">
+    <label>${t(label)}</label>
+    <div class="form-fields"><input type="checkbox" data-field="${flag}"></div>
+  </div>`
+  ).join("");
+  return `<div class="${MARKER}">${rows}</div>`;
+}
+
+function activateRows(app, el) {
+  const cls = app.item;
+  const own = cls.flags?.[MODULE_ID] ?? {};
+  bindFields(el, {
+    doc: cls,
+    base: `flags.${MODULE_ID}`,
+    values: Object.fromEntries(ROWS.map((r) => [r.flag, !!own[r.flag]])),
+    fields: Object.fromEntries(ROWS.map((r) => [r.flag, { type: "checkbox" }])),
+  });
 }
 
 export function registerHooks() {
-  libWrapper.register(
-    MODULE_ID,
-    "pf1.documents.actor.ActorPF.prototype.getFeatCount",
-    function (wrapped, ...args) {
-      const result = wrapped(...args);
-      try {
-        adjustFeatCount(this, result);
-      } catch (err) {
-        console.error(LOG, `adjusting the feat count failed for ${this?.name}`, err);
-      }
-      return result;
-    },
-    "WRAPPER",
-  );
+  Hooks.on("pf1.change.defaults", onDefaultChanges);
+  Hooks.on("pf1.rollData", onRollData);
 
-  libWrapper.register(
-    MODULE_ID,
-    "pf1.applications.actor.ActorSheetPF.prototype._prepareSkills",
-    function (wrapped, context, ...args) {
-      const result = wrapped(context, ...args);
-      try {
-        if (context?.skillRanks) {
-          adjustSkillRanks(this.actor, context.skillRanks, {
-            useBG: !!context.useBGSkills,
-            bgClasses: pf1.config.backgroundSkillClasses,
-            bgPerLevel: pf1.config.backgroundSkillsPerLevel,
-            // astora-mod's house rule (no 1-rank minimum for 0-rank classes) has already
-            // shaped the budget, so the class's share is taken off by the same rule.
-            perLevel: game.modules.get("astora-mod")?.api?.skillRanks?.perLevel ?? pf1PerLevel,
-          });
-        }
-      } catch (err) {
-        console.error(LOG, `adjusting skill ranks failed for ${this?.actor?.name}`, err);
-      }
-      return result;
-    },
-    "WRAPPER",
-  );
-
-  Hooks.on("renderItemSheetPF", (app, html) => {
-    if (app.item?.type !== "class") return;
-    try {
-      drawCheckboxes(app, html?.[0] ?? html);
-    } catch (err) {
-      console.error(LOG, "class sheet checkboxes failed", err);
-    }
+  registerSheetSection({
+    id: `${MODULE_ID}.level-grants`,
+    host: "item",
+    part: "details",
+    // After HD Progression, whichever progression is picked; mythic classes have none.
+    anchor: '.form-group:has(> .form-fields > select[name="system.progression"])',
+    required: true,
+    when: (app) => showsRows(app.item),
+    render: renderRows,
+    activate: activateRows,
   });
 }

@@ -225,6 +225,6 @@ export function pickCompanion(item) {
     return Promise.resolve(null);
   }
   return new Promise((resolve) => {
-    new CompanionPicker({ item, resolve }).render(true);
+    new CompanionPicker({ item, resolve }).render({ force: true });
   });
 }

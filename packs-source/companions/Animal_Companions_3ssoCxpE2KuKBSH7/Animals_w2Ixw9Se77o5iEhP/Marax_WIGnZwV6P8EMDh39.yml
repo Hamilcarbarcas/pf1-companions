@@ -101,8 +101,8 @@ system:
       name: Secondary attack
       type: script
       value: |-
-        const actions = item.toObject().system.actions.map((a) => foundry.utils.mergeObject(a, { naturalAttack: { primary: false } }));
-        await item.update({ "system.actions": actions });
+        const ids = Object.keys(item.toObject().system.actions ?? {});
+        await item.update(Object.fromEntries(ids.map((id) => [`system.actions.${id}.naturalAttack.primary`, false])));
   size: med
   speeds:
     burrow: null

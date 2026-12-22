@@ -90,6 +90,12 @@
       "Name": "Command {name}",
       "Plural": "Command Companion",
       "NoEngine": "Command Companion needs astora-mod's Handle Animal feature."
+    },
+    "LevelGrants": {
+      "NoFeats": "No Feats from Levels",
+      "NoFeatsHint": "Levels in this class grant no feats. Feats the class itself grants stay free.",
+      "NoSkills": "No Skill Ranks from Levels",
+      "NoSkillsHint": "Levels in this class grant no skill ranks."
     }
   }
 }

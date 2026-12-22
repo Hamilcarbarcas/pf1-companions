@@ -7,6 +7,7 @@ import { grantItems, isWorldActor, readGrant } from "../grants.mjs";
 import { cannotPick, companionLevel, getCompanionLinks, link, unlink } from "../links.mjs";
 import { pickCompanion } from "./picker.mjs";
 import { setAway } from "../master-items.mjs";
+import { registerSheetSection } from "../../common/sheet/inject.mjs";
 
 const MARKER = "pfcomp-companions";
 
@@ -90,7 +91,7 @@ function pan(companion) {
   if (token.isOwner) token.control({ releaseOthers: true });
 }
 
-function bind(section, actor) {
+function bind(section, actor, signal) {
   section.addEventListener("click", async (event) => {
     const el = event.target.closest(`[data-pfcomp], .${MARKER}-open, .${MARKER}-feature`);
     if (!el || !section.contains(el)) return;
@@ -99,8 +100,8 @@ function bind(section, actor) {
 
     const item = el.dataset.itemId ? actor.items.get(el.dataset.itemId) : null;
     try {
-      if (el.classList.contains(`${MARKER}-open`)) return void fromUuidSync(el.dataset.uuid)?.sheet?.render(true, { focus: true });
-      if (el.classList.contains(`${MARKER}-feature`)) return void item?.sheet?.render(true, { focus: true });
+      if (el.classList.contains(`${MARKER}-open`)) return void fromUuidSync(el.dataset.uuid)?.sheet?.render({ force: true });
+      if (el.classList.contains(`${MARKER}-feature`)) return void item?.sheet?.render({ force: true });
       switch (el.dataset.pfcomp) {
         case "choose": {
           const picked = item ? await pickCompanion(item) : null;
@@ -122,37 +123,31 @@ function bind(section, actor) {
     } catch (err) {
       console.error(`${MODULE_ID} | companions section action failed:`, err);
     }
-  });
+  }, { signal });
 }
 
-/** renderActorSheetPF handler. Shows only on actors with a granting feature. */
-export function inject(sheet, html) {
+/** Shows only on world actors with a granting feature. */
+function render(sheet) {
   const actor = sheet.actor;
-  if (!isWorldActor(actor)) return;
+  if (!isWorldActor(actor)) return null;
   const items = grantItems(actor);
-  if (!items.length) return;
-
-  const root = html instanceof jQuery ? html[0] : html;
-  const groups = root?.querySelector('.tab[data-tab="feats"] .item-groups-list');
-  if (!groups || groups.querySelector(`.${MARKER}`)) return;
-
+  if (!items.length) return null;
   const linked = new Map(getCompanionLinks(actor).map((l) => [l.item.id, l.companion]));
   const owner = actor.isOwner;
-  const rows = items.map((item) => rowMarkup(actor, item, linked.get(item.id) ?? null, owner));
-
-  const holder = document.createElement("div");
-  holder.innerHTML = markup(actor, rows);
-  const section = holder.firstElementChild;
-  groups.prepend(section);
-  bind(section, actor);
+  return markup(actor, items.map((item) => rowMarkup(actor, item, linked.get(item.id) ?? null, owner)));
 }
 
 export function registerHooks() {
-  Hooks.on("renderActorSheetPF", (sheet, html) => {
-    try {
-      inject(sheet, html);
-    } catch (err) {
-      console.error(`${MODULE_ID} | companions section failed:`, err);
-    }
+  registerSheetSection({
+    id: `${MODULE_ID}.companions`,
+    host: "actor",
+    part: "features",
+    anchor: ".item-groups-list",
+    position: "afterbegin",
+    required: true,
+    // Choosing, releasing and marking a familiar away are table actions; the rows check ownership.
+    play: "interactive",
+    render,
+    activate: (sheet, el, { signal }) => bind(el, sheet.actor, signal),
   });
 }

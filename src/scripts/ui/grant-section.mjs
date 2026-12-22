@@ -10,6 +10,7 @@ import { pickCompanion } from "./picker.mjs";
 import { makeCollapsible, setBadge } from "../../common/sheet/collapse.mjs";
 import { attachFormulaPreview } from "../../common/sheet/formula-preview.mjs";
 import { bindFields } from "../../common/sheet/field-bind.mjs";
+import { registerSheetSection } from "../../common/sheet/inject.mjs";
 
 const MARKER = "pfcomp-grant";
 const ICON = "fa-solid fa-paw";
@@ -136,22 +137,16 @@ async function onClassDrop(event, item) {
   await item.update({ [`flags.${MODULE_ID}.${GRANT_FLAG}.class`]: cls.uuid });
 }
 
-/** renderItemSheetPF handler. */
-export async function inject(sheet, html, options) {
-  const root = html instanceof jQuery ? html[0] : html;
+function render(sheet) {
   const item = sheet.document;
-  if (item?.type !== "feat" || !options?.editable) return;
+  return markup(item, readGrant(item));
+}
 
-  const tab = root?.querySelector('.tab[data-tab="advanced"]');
-  if (!tab || tab.querySelector(`.${MARKER}`)) return;
-
+function activate(sheet, section, { signal }) {
+  const item = sheet.document;
   const stored = item.flags?.[MODULE_ID]?.[GRANT_FLAG] ?? {};
   const grant = readGrant(item);
-
-  const holder = document.createElement("div");
-  holder.innerHTML = markup(item, grant);
-  const section = holder.firstElementChild;
-  tab.append(section);
+  const on = (el, type, fn) => el?.addEventListener(type, fn, { signal });
 
   const levelInput = section.querySelector('[data-field="level"]');
   const refreshPreview = attachFormulaPreview(levelInput, item.getRollData());
@@ -161,45 +156,39 @@ export async function inject(sheet, html, options) {
     base: `flags.${MODULE_ID}.${GRANT_FLAG}`,
     values: { kind: stored.kind ?? "", level: stored.level ?? "" },
     fields: {
-      // The companion row depends on the kind and an actor; a re-render shows or hides it.
-      kind: { type: "text", onChange: () => sheet.render(false) },
+      // The class and companion rows depend on the kind; redrawing the part shows or hides them.
+      kind: { type: "text", onChange: () => sheet.render({ parts: ["advanced"] }) },
       level: { type: "text", onChange: () => refreshPreview?.() },
     },
   });
 
-  section.querySelector('[data-pfcomp="choose"]')?.addEventListener("click", (event) => {
+  on(section.querySelector('[data-pfcomp="choose"]'), "click", (event) => {
     event.preventDefault();
     choose(item).catch((err) => console.error(`${MODULE_ID} | choose failed:`, err));
   });
-  section.querySelector('[data-pfcomp="clear"]')?.addEventListener("click", (event) => {
+  on(section.querySelector('[data-pfcomp="clear"]'), "click", (event) => {
     event.preventDefault();
     unlink(item).catch((err) => console.error(`${MODULE_ID} | clear failed:`, err));
   });
   for (const a of section.querySelectorAll(`.${MARKER}-open, .${MARKER}-class`)) {
-    a.addEventListener("click", async (event) => {
+    on(a, "click", async (event) => {
       event.preventDefault();
-      (await fromUuid(event.currentTarget.dataset.uuid))?.sheet?.render(true, { focus: true });
+      (await fromUuid(event.currentTarget.dataset.uuid))?.sheet?.render({ force: true });
     });
   }
-  section.querySelector('[data-pfcomp="clear-class"]')?.addEventListener("click", (event) => {
+  on(section.querySelector('[data-pfcomp="clear-class"]'), "click", (event) => {
     event.preventDefault();
-    item.update({ [`flags.${MODULE_ID}.${GRANT_FLAG}.-=class`]: null });
+    item.update({ [`flags.${MODULE_ID}.${GRANT_FLAG}.class`]: new foundry.data.operators.ForcedDeletion() });
   });
   const classRowEl = section.querySelector(`.${MARKER}-classrow`);
-  if (classRowEl) {
-    classRowEl.addEventListener("dragover", (event) => event.preventDefault());
-    classRowEl.addEventListener("drop", (event) =>
-      onClassDrop(event, item).catch((err) => console.error(`${MODULE_ID} | class drop failed:`, err))
-    );
-  }
+  on(classRowEl, "dragover", (event) => event.preventDefault());
+  on(classRowEl, "drop", (event) =>
+    onClassDrop(event, item).catch((err) => console.error(`${MODULE_ID} | class drop failed:`, err))
+  );
 
   const dropZone = section.querySelector(`.${MARKER}-companion`);
-  if (dropZone) {
-    dropZone.addEventListener("dragover", (event) => event.preventDefault());
-    dropZone.addEventListener("drop", (event) =>
-      onDrop(event, item).catch((err) => console.error(`${MODULE_ID} | drop failed:`, err))
-    );
-  }
+  on(dropZone, "dragover", (event) => event.preventDefault());
+  on(dropZone, "drop", (event) => onDrop(event, item).catch((err) => console.error(`${MODULE_ID} | drop failed:`, err)));
 
   makeCollapsible(sheet, section, {
     key: "grant",
@@ -213,7 +202,13 @@ export async function inject(sheet, html, options) {
 }
 
 export function registerHooks() {
-  Hooks.on("renderItemSheetPF", (sheet, html, options) => {
-    inject(sheet, html, options).catch((err) => console.error(`${MODULE_ID} | grant section failed:`, err));
+  registerSheetSection({
+    id: `${MODULE_ID}.grant`,
+    host: "item",
+    part: "advanced",
+    // Configuration, so only for those who may edit the feature (as on v13).
+    when: (sheet) => sheet.document?.type === "feat" && sheet.isEditable,
+    render,
+    activate,
   });
 }

@@ -4,6 +4,7 @@
     "PREFIX": "pfcomp-"
   },
   "files": [
+    "sheet/inject.mjs",
     "sheet/collapse.mjs",
     "sheet/field-bind.mjs",
     "sheet/formula-preview.mjs",

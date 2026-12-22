@@ -23,11 +23,17 @@ export function isWriter(actor) {
   return owners[0]?.isSelf ?? false;
 }
 
-/** Hit dice a class has at a level: its customHD formula, else the level. */
+/**
+ * Hit dice a class has at a level, as PF1 works them out (ClassModel's HD progression): blank is
+ * the level, `custom` its customHD formula, else the progression's formula. A function of the
+ * level because HP is written in the same update as the new level.
+ */
 export function hitDiceAt(cls, level) {
-  const formula = cls.system.customHD;
-  if (!formula) return level;
-  const roll = pf1.dice.RollPF.safeRollSync(formula, { item: { level } }, MODULE_ID);
+  const progression = cls.system.progression;
+  if (!progression) return level;
+  const formula = progression === "custom" ? cls.system.customHD : pf1.config.hitDieProgression[progression]?.formula;
+  if (!formula) return 0;
+  const roll = pf1.dice.RollPF.safeRollSync(formula, { item: { level }, level }, MODULE_ID);
   const total = Number(roll?.total);
   return Number.isFinite(total) ? total : level;
 }

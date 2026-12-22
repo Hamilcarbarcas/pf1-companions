@@ -48,7 +48,7 @@ export function evalLevel(formula, rollData) {
  * Actor roll data plus the item-level keys ItemPF#getRollData adds (`@item`, and `@class` from
  * the item's class association), so a grant resolves as its sheet preview shows. Built from the
  * actor data passed in rather than item.getRollData(): this runs inside the actor's own
- * pf1GetRollData hook, where asking the actor for roll data again would re-enter it.
+ * pf1.rollData hook, where asking the actor for roll data again would re-enter it.
  */
 function itemRollData(item, rollData) {
   const data = { ...rollData, item: item.system };

@@ -1,8 +1,8 @@
 /**
  * `@master`, `@companion` and `@companions` roll data. DESIGN.md §4.3
  *
- * PF1 fires pf1GetRollData only when it rebuilds an actor's roll data, and caches the object
- * the hook added to, so these keys persist until the actor's next prep.
+ * PF1 fires pf1.rollData when it builds an actor's roll data and again when it hands out the
+ * cached object, so the handler must give the same result run twice; it overwrites its keys.
  */
 
 import { KINDS } from "./constants.mjs";
@@ -47,5 +47,5 @@ function onGetRollData(doc, rollData) {
 }
 
 export function registerHooks() {
-  Hooks.on("pf1GetRollData", onGetRollData);
+  Hooks.on("pf1.rollData", onGetRollData);
 }

@@ -2,8 +2,8 @@
  * Master-derived companion numbers, added as default Changes during the companion's prep.
  * DESIGN.md §5.2 (familiar), §17.1 (profiles)
  *
- * PF1 calls pf1AddDefaultChanges in `_prepareTypeChanges`, after base prep has summed class BAB
- * and before max HP is calculated, so an `mhp` set here applies.
+ * PF1 fires pf1.change.defaults inside `_prepareChanges`, after skills, class skills, HD and BAB
+ * are collected and before max HP is calculated, so an `mhp` set here applies.
  *
  * Which numbers come from the master is a profile: the companion class's `derived` flag, else the
  * familiar's own (RAW) for kind familiar. Animal companions have none.
@@ -31,8 +31,9 @@ const t = (key) => game.i18n.localize(key);
 /** Set per prep in onDefaultChanges: "Familiar (master)" or "From master". */
 let flavor = "";
 
+/** A MetaChange: plain Changes don't keep `value` or `flavor`. */
 function make(target, value, { operator = "add", type = "untypedPerm", priority = 0 } = {}) {
-  return new pf1.components.ItemChange({ formula: String(value), target, type, operator, priority, flavor });
+  return new pf1.models.components.MetaChange({ formula: String(value), value, target, type, operator, priority, flavor });
 }
 
 /** The profile in force: the kind class's flag, else the familiar default. Null: nothing derived. */
@@ -46,16 +47,17 @@ export function profileOf(actor, kind) {
 const classBaseSave = (actor, save) =>
   actor.itemTypes.class.reduce((sum, cls) => sum + (cls.system.savingThrows?.[save]?.base ?? 0), 0);
 
-const isClassSkill = (actor, key) => actor.itemTypes.class.some((cls) => cls.system.classSkills?.[key]);
-
 function hpChanges(master, fraction, out) {
   const max = master.system.attributes?.hp?.max ?? 0;
   // Last, so Con per HD and other adds don't land on top of the set.
   out.push(make("mhp", Math.floor(max * fraction), { operator: "set", type: "untyped", priority: -100 }));
 }
 
+/** Class BAB, summed from the classes rather than read from a total that depends on prep order. */
+const classBab = (actor) => Math.floor(actor.itemTypes.class.reduce((sum, cls) => sum + (cls.system.babBase ?? 0), 0));
+
 function babChanges(actor, master, out) {
-  const diff = (master.system.attributes?.bab?.total ?? 0) - (actor.system.attributes?.bab?.total ?? 0);
+  const diff = classBab(master) - classBab(actor);
   if (diff > 0) out.push(make("bab", diff));
 }
 
@@ -77,18 +79,14 @@ function skillChange(target, masterRank, ownRank, classSkill, out) {
   out.push(make(target, bonus, { type: "untyped" }));
 }
 
+/** Skills are items keyed by full identifier; subskills are entries of their own. */
 function skillChanges(actor, master, out) {
-  const own = actor.system.skills ?? {};
-  for (const [key, skill] of Object.entries(master.system.skills ?? {})) {
-    if (!skill || !own[key]) continue;
-    const cs = isClassSkill(actor, key);
-    // `skill.~key` targets the skill without its sub-skills.
-    skillChange(`skill.~${key}`, skill.rank ?? 0, own[key].rank ?? 0, cs, out);
-    for (const [sub, subSkill] of Object.entries(skill.subSkills ?? {})) {
-      const ownSub = own[key].subSkills?.[sub];
-      if (!ownSub) continue;
-      skillChange(`skill.${key}.${sub}`, subSkill?.rank ?? 0, ownSub.rank ?? 0, cs, out);
-    }
+  for (const [id, skill] of master.skills?.entries() ?? []) {
+    const own = actor.skills?.get(id);
+    if (!own) continue;
+    // PF1's own rule: `skill.~id` targets a parent without its subskills.
+    const target = skill.system.grouping ? `skill.${id}` : `skill.~${id}`;
+    skillChange(target, skill.system.rank ?? 0, own.system.rank ?? 0, own.system.isClassSkill, out);
   }
 }
 
@@ -117,5 +115,5 @@ export function derivedChanges(actor, master, profile, kind) {
 }
 
 export function registerHooks() {
-  Hooks.on("pf1AddDefaultChanges", onDefaultChanges);
+  Hooks.on("pf1.change.defaults", onDefaultChanges);
 }
