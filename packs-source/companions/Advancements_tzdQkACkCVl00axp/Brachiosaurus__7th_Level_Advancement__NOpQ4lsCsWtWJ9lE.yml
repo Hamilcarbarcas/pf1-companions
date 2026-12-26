@@ -2,14 +2,14 @@ _id: NOpQ4lsCsWtWJ9lE
 _key: '!items!NOpQ4lsCsWtWJ9lE'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335779
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 5100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: NISKq5e4
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 3asklu1J
+    3asklu1J:
+      _id: 3asklu1J
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: 574SCvXe
+    574SCvXe:
+      _id: 574SCvXe
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: e3BVu0q1
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: 757YY1XA
+    757YY1XA:
+      _id: 757YY1XA
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    NISKq5e4:
+      _id: NISKq5e4
+      formula: '1'
+      target: size
+      type: untyped
+    e3BVu0q1:
+      _id: e3BVu0q1
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The brachiosaurus's 7th-level advancement.</p><p><strong>Gains:</strong> Trample (1d8)</p>
   subType: companion

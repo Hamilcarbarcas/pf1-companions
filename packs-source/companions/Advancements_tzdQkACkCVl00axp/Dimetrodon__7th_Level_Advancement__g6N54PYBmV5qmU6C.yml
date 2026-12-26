@@ -2,14 +2,14 @@ _id: g6N54PYBmV5qmU6C
 _key: '!items!g6N54PYBmV5qmU6C'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340750
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 11300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: 1hood52o
+    1hood52o:
+      _id: 1hood52o
       formula: '1'
-      operator: add
-      priority: 0
       target: size
       type: untyped
-    - _id: CGxaEF2r
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 5pU6WRbQ
+    5pU6WRbQ:
+      _id: 5pU6WRbQ
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: Drbs24Ai
+    CGxaEF2r:
+      _id: CGxaEF2r
+      formula: '8'
+      target: str
+      type: untypedPerm
+    Drbs24Ai:
+      _id: Drbs24Ai
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: u3yJktHG
+    u3yJktHG:
+      _id: u3yJktHG
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: <p>The dimetrodon's 7th-level advancement.</p>
   subType: companion

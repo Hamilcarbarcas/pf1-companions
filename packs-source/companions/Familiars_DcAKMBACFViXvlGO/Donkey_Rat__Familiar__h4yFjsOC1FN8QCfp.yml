@@ -2,14 +2,14 @@ _id: h4yFjsOC1FN8QCfp
 _key: '!items!h4yFjsOC1FN8QCfp'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340756
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 1700000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: zyxfXZPr
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: VWAtB5Po
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: P1Oeb0GP
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: OMA84ubA
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: gruXaLft
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 9h1vdas3
+    9h1vdas3:
+      _id: 9h1vdas3
       formula: '-6'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: ypjIUhju
+    OMA84ubA:
+      _id: OMA84ubA
+      formula: '-8'
+      target: int
+      type: base
+    P1Oeb0GP:
+      _id: P1Oeb0GP
+      formula: '3'
+      target: con
+      type: base
+    VWAtB5Po:
+      _id: VWAtB5Po
+      formula: '7'
+      target: dex
+      type: base
+    gruXaLft:
+      _id: gruXaLft
+      formula: '3'
+      target: wis
+      type: base
+    ypjIUhju:
+      _id: ypjIUhju
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    zyxfXZPr:
+      _id: zyxfXZPr
+      formula: '-4'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -84,10 +74,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.1a067ZQ9GIahlB6u
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
     swim: 20
   tags:

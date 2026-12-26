@@ -2,14 +2,14 @@ _id: mVfTdVADwzGQA6TX
 _key: '!items!mVfTdVADwzGQA6TX'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342789
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 35500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: RsdVCY2N
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: YJpGybL1
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 4mNNlVM7
+    4mNNlVM7:
+      _id: 4mNNlVM7
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: 8ECDJUYk
+    8ECDJUYk:
+      _id: 8ECDJUYk
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: Wx5RQZd9
+    RsdVCY2N:
+      _id: RsdVCY2N
+      formula: '1'
+      target: size
+      type: untyped
+    Wx5RQZd9:
+      _id: Wx5RQZd9
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    YJpGybL1:
+      _id: YJpGybL1
+      formula: '8'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The wasp, giant tarantula hawk's 7th-level advancement.</p>
   subType: companion

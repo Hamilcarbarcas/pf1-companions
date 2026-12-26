@@ -2,14 +2,14 @@ _id: rBvgGSwrwOep4KlA
 _key: '!items!rBvgGSwrwOep4KlA'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343809
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 6200000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: MRKMjGqu
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: J4E5rcoF
+    J4E5rcoF:
+      _id: J4E5rcoF
       formula: '5'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: dyTFWBIo
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: Jq55PmKL
+    Jq55PmKL:
+      _id: Jq55PmKL
       formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: nrV3wcKC
-      formula: '5'
-      operator: add
-      priority: 0
-      target: wis
+    MRKMjGqu:
+      _id: MRKMjGqu
+      formula: '-9'
+      target: str
       type: base
-    - _id: bNXyhB4n
+    bNXyhB4n:
+      _id: bNXyhB4n
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    dyTFWBIo:
+      _id: dyTFWBIo
+      formula: '-4'
+      target: con
+      type: base
+    nrV3wcKC:
+      _id: nrV3wcKC
+      formula: '5'
+      target: wis
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d2)</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Stealth checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,12 +67,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.dRH9pFkE4SHY3Qy1
   size: dim
   speeds:
-    burrow: null
-    climb: null
     fly: 40
     flyManeuverability: average
     land: 10
-    swim: null
   tags:
     - Familiar Species
 type: race

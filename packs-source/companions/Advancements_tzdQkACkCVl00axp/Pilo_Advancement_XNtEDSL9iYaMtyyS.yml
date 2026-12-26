@@ -2,20 +2,17 @@ _id: XNtEDSL9iYaMtyyS
 _key: '!items!XNtEDSL9iYaMtyyS'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238969144
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
-  pf1-enhanced-links:
-    classFeatures:
-      - level: 4
-        uuid: Compendium.pf1-companions.companions.Item.htfcm3CJm6ZhqBKl
+  pf1-enhanced-links: {}
 folder: tzdQkACkCVl00axp
 img: icons/magic/control/buff-strength-muscle-damage-orange.webp
 name: Pilo Advancement
@@ -23,14 +20,16 @@ ownership:
   default: 0
 sort: 23800000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
-  changes: []
-  contextNotes: []
   description:
     value: '<p>Grants the pilo''s 4th-level advancement when its companion class reaches level 4:</p><ul><li>+2 natural armor</li><li>+2 Str, +2 Con</li><li>New attacks: tail slap (1d4)</li><li>Gains Poison, Quills</li></ul>'
+  links:
+    supplements:
+      - level: 4
+        uuid: Compendium.pf1-companions.companions.Item.htfcm3CJm6ZhqBKl
   subType: archetype
 type: feat

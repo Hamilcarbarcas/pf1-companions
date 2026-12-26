@@ -2,14 +2,14 @@ _id: aP5ioR3n8aJ2RnAj
 _key: '!items!aP5ioR3n8aJ2RnAj'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338668
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 2500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 7cm7flyL
-      formula: '3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: CxUUgXaW
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: u0eoKSop
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: t9S8nhiH
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: yvCcISXy
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: rBymyiem
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: 5mIR9KAD
+    5mIR9KAD:
+      _id: 5mIR9KAD
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: eOTrWELR
+    7cm7flyL:
+      _id: 7cm7flyL
+      formula: '3'
+      target: str
+      type: base
+    CxUUgXaW:
+      _id: CxUUgXaW
+      formula: '7'
+      target: dex
+      type: base
+    eOTrWELR:
+      _id: eOTrWELR
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    rBymyiem:
+      _id: rBymyiem
+      formula: '-3'
+      target: cha
+      type: base
+    t9S8nhiH:
+      _id: t9S8nhiH
+      formula: '-8'
+      target: int
+      type: base
+    u0eoKSop:
+      _id: u0eoKSop
+      formula: '2'
+      target: con
+      type: base
+    yvCcISXy:
+      _id: yvCcISXy
+      formula: '2'
+      target: wis
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This small primate is more dangerous than its size suggests.</p><p><strong>Natural Attacks:</strong> bite (1d4), slam (1d3 plus grab)</p><p><strong>Special Attacks:</strong> Grab</p><p><strong>4th-Level Advancement:</strong> size Medium; +4 Str, -2 Dex, +2 Con.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -90,12 +79,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.QX3puxZYeXaOYitP
   size: sm
   speeds:
-    burrow: null
     climb: 30
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

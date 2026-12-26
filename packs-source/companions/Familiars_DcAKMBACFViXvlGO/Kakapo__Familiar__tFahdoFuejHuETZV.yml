@@ -2,14 +2,14 @@ _id: tFahdoFuejHuETZV
 _key: '!items!tFahdoFuejHuETZV'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343823
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,57 +23,45 @@ ownership:
 sort: 3500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 0B83A0io
+    0B83A0io:
+      _id: 0B83A0io
       formula: '-7'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: ZJypLC8F
-      formula: '3'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: RwddrFj2
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 5DLrl1LR
+    5DLrl1LR:
+      _id: 5DLrl1LR
       formula: '-2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: OBrSeeaC
+    OBrSeeaC:
+      _id: OBrSeeaC
       formula: '2'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    RwddrFj2:
+      _id: RwddrFj2
+      formula: '-8'
+      target: int
+      type: base
+    ZJypLC8F:
+      _id: ZJypLC8F
+      formula: '3'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +3 bonus on Climb checks</p>
   links:
-    children: []
     supplements:
       - name: Kakapo Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.fH9mL6qemZnVNmJG
   size: tiny
   speeds:
-    burrow: null
     climb: 10
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Familiar Species
 type: race

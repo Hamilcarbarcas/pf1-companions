@@ -5,6 +5,9 @@ matching each release tag.
 
 ## [Unreleased]
 
+### Fixed
+- The companion row's hit points tooltip shows its text instead of a raw key.
+
 **Needs Foundry v14 and PF1 v12.1.** libWrapper is no longer needed. After PF1 has updated the
 world, a GM runs the update call in the README once.
 

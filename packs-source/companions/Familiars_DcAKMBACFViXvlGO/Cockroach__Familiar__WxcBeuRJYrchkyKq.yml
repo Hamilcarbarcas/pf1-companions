@@ -2,14 +2,14 @@ _id: WxcBeuRJYrchkyKq
 _key: '!items!WxcBeuRJYrchkyKq'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238337713
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,69 +23,57 @@ ownership:
 sort: 1100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 5JdZgx6w
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: yVcyBYn6
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 1DGkv5cg
+    1DGkv5cg:
+      _id: 1DGkv5cg
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: uCZxIktT
-      formula: '-10'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 2nLfF1Bm
+    2nLfF1Bm:
+      _id: 2nLfF1Bm
       formula: '1'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: VKnF5vwR
+    5JdZgx6w:
+      _id: 5JdZgx6w
+      formula: '-9'
+      target: str
+      type: base
+    VKnF5vwR:
+      _id: VKnF5vwR
       formula: '-8'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: s5kdwrG0
+    s5kdwrG0:
+      _id: s5kdwrG0
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    uCZxIktT:
+      _id: uCZxIktT
+      formula: '-10'
+      target: int
+      type: base
+    yVcyBYn6:
+      _id: yVcyBYn6
+      formula: '5'
+      target: dex
+      type: base
   creatureTypes:
     - vermin
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +3 hit points</p>
   links:
-    children: []
     supplements:
       - name: Cockroach Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.HHsvZfFCXTjCU2Cj
   size: dim
   speeds:
-    burrow: null
     climb: 20
     fly: 30
     flyManeuverability: poor
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

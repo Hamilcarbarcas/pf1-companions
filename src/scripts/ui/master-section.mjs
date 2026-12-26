@@ -60,7 +60,7 @@ function rowMarkup(actor, item, companion, owner) {
   </div>
   <div class="${MARKER}-detail">${feature} · ${kind}</div>
   <div class="${MARKER}-detail ${MARKER}-level" data-tooltip="PF1COMP.Master.LevelTip">${level}</div>
-  <div class="${MARKER}-detail ${MARKER}-hp" data-tooltip="PF1.HitPoints">${hpText(companion)}</div>
+  <div class="${MARKER}-detail ${MARKER}-hp" data-tooltip="PF1.Health.HitPoints.Label">${hpText(companion)}</div>
   <div class="${MARKER}-controls">
     <a class="${MARKER}-control" data-pfcomp="pan" data-uuid="${esc(companion.uuid)}" data-tooltip="PF1COMP.Master.Pan">
       <i class="fa-solid fa-crosshairs"></i></a>

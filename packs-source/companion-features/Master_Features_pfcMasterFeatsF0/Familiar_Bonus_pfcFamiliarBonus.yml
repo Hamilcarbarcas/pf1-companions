@@ -2,14 +2,14 @@ _id: pfcFamiliarBonus
 _key: '!items!pfcFamiliarBonus'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345670
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcMasterFeatsF0
@@ -19,19 +19,18 @@ ownership:
   default: 0
 sort: 100000
 system:
-  abilityType: na
   actions:
-    - _id: pfcPresenceAct00
-      actionType: other
+    pfcPresenceAct00:
+      _id: pfcPresenceAct00
       activation:
-        cost: 1
         type: nonaction
         unchained:
           cost: 1
           type: nonaction
+      duration: {}
       name: Toggle Familiar Presence
-  changes: []
-  contextNotes: []
+      sort: 0
+  alignments: {}
   description:
     value: <p>The bonus this character gains from their familiar, kept in step with the linked familiar. It applies while the familiar is within 1 mile; use this feature to mark the familiar away or back.</p>
   subType: misc

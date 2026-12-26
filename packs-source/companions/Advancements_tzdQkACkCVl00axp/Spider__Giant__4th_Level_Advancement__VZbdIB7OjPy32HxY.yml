@@ -2,14 +2,14 @@ _id: VZbdIB7OjPy32HxY
 _key: '!items!VZbdIB7OjPy32HxY'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238337707
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 30300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: DuPDQiZo
+    DuPDQiZo:
+      _id: DuPDQiZo
       formula: '1'
-      operator: add
-      priority: 0
       target: size
       type: untyped
-    - _id: qW595RK2
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: dAIcRH1D
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: WJvahaAY
+    WJvahaAY:
+      _id: WJvahaAY
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: yQDWR0b4
+    dAIcRH1D:
+      _id: dAIcRH1D
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    qW595RK2:
+      _id: qW595RK2
+      formula: '4'
+      target: str
+      type: untypedPerm
+    yQDWR0b4:
+      _id: yQDWR0b4
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: <p>The spider, giant's 4th-level advancement.</p>
   subType: companion

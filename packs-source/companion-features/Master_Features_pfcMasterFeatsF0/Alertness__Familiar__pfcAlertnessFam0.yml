@@ -2,14 +2,14 @@ _id: pfcAlertnessFam0
 _key: '!items!pfcAlertnessFam0'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239055892
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcMasterFeatsF0
@@ -19,22 +19,18 @@ ownership:
   default: 0
 sort: 200000
 system:
-  abilityType: na
-  actions: []
+  alignments: {}
   changes:
-    - _id: pfcAlrt01
-      formula: 2 + if(gte(@skills.sen.rank, 10), 2)
-      operator: add
-      priority: 0
-      target: skill.sen
+    pfcAlrt01:
+      _id: pfcAlrt01
+      formula: 2 + if(gte(@skills.senseMotive.rank, 10), 2)
+      target: skill.senseMotive
       type: untyped
-    - _id: pfcAlrt02
-      formula: 2 + if(gte(@skills.per.rank, 10), 2)
-      operator: add
-      priority: 0
-      target: skill.per
+    pfcAlrt02:
+      _id: pfcAlrt02
+      formula: 2 + if(gte(@skills.perception.rank, 10), 2)
+      target: skill.perception
       type: untyped
-  contextNotes: []
   description:
     value: '<p>While a familiar is within arm''s reach, the master gains the Alertness feat: a +2 bonus on Perception and Sense Motive checks, +4 for a skill with 10 or more ranks.</p>'
   subType: misc

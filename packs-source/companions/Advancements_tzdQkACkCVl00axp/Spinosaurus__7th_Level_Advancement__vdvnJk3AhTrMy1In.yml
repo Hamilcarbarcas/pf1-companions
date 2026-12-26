@@ -2,14 +2,14 @@ _id: vdvnJk3AhTrMy1In
 _key: '!items!vdvnJk3AhTrMy1In'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344835
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 30700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: fm2PZt6F
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: GDmwBsGB
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 2CErEGXz
+    2CErEGXz:
+      _id: 2CErEGXz
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: ewl0sONJ
+    GDmwBsGB:
+      _id: GDmwBsGB
+      formula: '8'
+      target: str
+      type: untypedPerm
+    ewl0sONJ:
+      _id: ewl0sONJ
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: pTL1tmzh
+    fm2PZt6F:
+      _id: fm2PZt6F
+      formula: '1'
+      target: size
+      type: untyped
+    pTL1tmzh:
+      _id: pTL1tmzh
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: <p>The spinosaurus's 7th-level advancement.</p>
   subType: companion

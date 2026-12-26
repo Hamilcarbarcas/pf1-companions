@@ -2,14 +2,14 @@ _id: ASui61WgLOmerfv7
 _key: '!items!ASui61WgLOmerfv7'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332749
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,69 +23,54 @@ ownership:
 sort: 9100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: FfL7L5qM
+    0ZZ9sgbx:
+      _id: 0ZZ9sgbx
       formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: Os7RYQoY
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: tMSt7kSG
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: 0ZZ9sgbx
-      formula: '-9'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: nl6aoaNR
-      formula: '5'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: HyMRkXpf
-      formula: '-6'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: 8W8Rpl7Y
+    8W8Rpl7Y:
+      _id: 8W8Rpl7Y
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    FfL7L5qM:
+      _id: FfL7L5qM
+      formula: '-9'
+      target: str
+      type: base
+    HyMRkXpf:
+      _id: HyMRkXpf
+      formula: '-6'
+      target: cha
+      type: base
+    Os7RYQoY:
+      _id: Os7RYQoY
+      formula: '2'
+      target: dex
+      type: base
+    nl6aoaNR:
+      _id: nl6aoaNR
+      formula: '5'
+      target: wis
+      type: base
+    tMSt7kSG:
+      _id: tMSt7kSG
+      formula: '-4'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains 3 hit points</p>
   links:
-    children: []
     supplements:
       - name: Toad Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.loP7mF2xMcbKIHgS
   size: dim
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 5
-    swim: null
   tags:
     - Familiar Species
 type: race

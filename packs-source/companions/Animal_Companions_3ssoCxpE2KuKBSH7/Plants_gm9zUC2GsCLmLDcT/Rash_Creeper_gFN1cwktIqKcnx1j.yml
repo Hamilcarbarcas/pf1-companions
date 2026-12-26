@@ -2,14 +2,14 @@ _id: gFN1cwktIqKcnx1j
 _key: '!items!gFN1cwktIqKcnx1j'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340751
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 1000000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: MPukyP2G
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: HP3VykZX
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: PEvEDvlF
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: j9BgpgEk
+    FlhePt3r:
+      _id: FlhePt3r
       formula: '1'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: vpHkWg97
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: FlhePt3r
-      formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    HP3VykZX:
+      _id: HP3VykZX
+      formula: '3'
+      target: con
+      type: base
+    MPukyP2G:
+      _id: MPukyP2G
+      formula: '5'
+      target: dex
+      type: base
+    PEvEDvlF:
+      _id: PEvEDvlF
+      formula: '-9'
+      target: int
+      type: base
+    j9BgpgEk:
+      _id: j9BgpgEk
+      formula: '1'
+      target: wis
+      type: base
+    vpHkWg97:
+      _id: vpHkWg97
+      formula: '-8'
+      target: cha
+      type: base
   creatureTypes:
     - plant
   description:
     value: <p>This mass of creeping vines and leaves slithers almost like a snake. Contact with this predatory plant causes a sickening and sometimes debilitating rash.</p><p><strong>Natural Attacks:</strong> slam (1d4 plus poison)</p><p><strong>Special Qualities:</strong> Cannot be Tripped</p><p><strong>Special Attacks:</strong> Poison</p><p><strong>4th-Level Advancement:</strong> size Medium; +2 natural armor; +4 Str, -2 Dex, +2 Con; Poison (upgraded).</p><p>Poison (Ex):</p><p>Injury, DC = 10 + 1/2 HD + Constitution modifier, 1/round for 4 rounds, mild Dexterity, Sickened 1 round on each failed save, 1 save to cure. At 4th level, the poison follows the moderate Dexterity track, and requires 2 saves to cure</p>
   links:
-    children: []
     supplements:
       - name: Slam
         uuid: Compendium.astora-mod.combat-items.Item.wnU54KDe7dLaJJMc
@@ -78,12 +69,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.eTcjg8wV39y3JY2m
   size: sm
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Animal Companion Species
     - Plant

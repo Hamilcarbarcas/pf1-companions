@@ -2,20 +2,17 @@ _id: Zu4VrgnfIqv9a7eT
 _key: '!items!Zu4VrgnfIqv9a7eT'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238969355
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
-  pf1-enhanced-links:
-    classFeatures:
-      - level: 9
-        uuid: Compendium.pf1-companions.companions.Item.RWuAaTKpnnIh2KtG
+  pf1-enhanced-links: {}
 folder: tzdQkACkCVl00axp
 img: icons/magic/control/buff-strength-muscle-damage-orange.webp
 name: Sun Falcon Advancement
@@ -23,14 +20,16 @@ ownership:
   default: 0
 sort: 31800000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
-  changes: []
-  contextNotes: []
   description:
     value: <p>Grants the sun falcon's 9th-level advancement when its companion class reaches level 9:</p><ul><li>Size Small</li><li>+4 natural armor</li><li>+2 Str, +4 Con</li><li>Gains Breath Weapon (upgraded), Burn (1d6)</li></ul>
+  links:
+    supplements:
+      - level: 9
+        uuid: Compendium.pf1-companions.companions.Item.RWuAaTKpnnIh2KtG
   subType: archetype
 type: feat

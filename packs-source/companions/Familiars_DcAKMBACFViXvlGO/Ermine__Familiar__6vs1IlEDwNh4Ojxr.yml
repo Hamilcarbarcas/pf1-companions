@@ -2,14 +2,14 @@ _id: 6vs1IlEDwNh4Ojxr
 _key: '!items!6vs1IlEDwNh4Ojxr'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238331751
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 2000000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: iqTqCDg4
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: iu0KSwhF
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: V8irjiTm
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: GK2WWJej
+    GK2WWJej:
+      _id: GK2WWJej
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: QuxM1kp5
+    QuxM1kp5:
+      _id: QuxM1kp5
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: xYLxftXx
-      formula: '1'
-      operator: add
-      priority: 0
-      target: nac
+    V8irjiTm:
+      _id: V8irjiTm
+      formula: '-8'
+      target: int
       type: base
-    - _id: WXf3rltW
+    WXf3rltW:
+      _id: WXf3rltW
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    iqTqCDg4:
+      _id: iqTqCDg4
+      formula: '-7'
+      target: str
+      type: base
+    iu0KSwhF:
+      _id: iu0KSwhF
+      formula: '5'
+      target: dex
+      type: base
+    xYLxftXx:
+      _id: xYLxftXx
+      formula: '1'
+      target: nac
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3 plus Attach)</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Reflex saves (use weasal statistics, +4 Stealth to blend into snow)</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -82,12 +72,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.kaqrNhcJBuwo6E2V
   size: tiny
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

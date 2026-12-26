@@ -2,14 +2,14 @@ _id: IaWDTDNJeIWuBNLt
 _key: '!items!IaWDTDNJeIWuBNLt'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334763
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 23100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: mN0ikIPw
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: grDuIJs7
+    1VnCOGBr:
+      _id: 1VnCOGBr
       formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: xil9yLBE
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: 1VnCOGBr
-      formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: 3zYNaj4N
+    3zYNaj4N:
+      _id: 3zYNaj4N
       formula: '3'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    grDuIJs7:
+      _id: grDuIJs7
+      formula: '4'
+      target: str
+      type: untypedPerm
+    mN0ikIPw:
+      _id: mN0ikIPw
+      formula: '1'
+      target: size
+      type: untyped
+    xil9yLBE:
+      _id: xil9yLBE
+      formula: '-2'
+      target: dex
+      type: untypedPerm
   description:
     value: <p>The panda's 7th-level advancement.</p><p><strong>Gains:</strong> Powerful Bite</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: RCVGwYzSfI3UPGqC
 _key: '!items!RCVGwYzSfI3UPGqC'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336760
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 12300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: XSBnyJux
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 3mjPdxfs
+    3mjPdxfs:
+      _id: 3mjPdxfs
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: DojnAIy9
+    DojnAIy9:
+      _id: DojnAIy9
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: Q49CIBrC
+    Q49CIBrC:
+      _id: Q49CIBrC
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: bj1Il7k7
+    XSBnyJux:
+      _id: XSBnyJux
+      formula: '1'
+      target: size
+      type: untyped
+    bj1Il7k7:
+      _id: bj1Il7k7
       formula: '3'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: '<p>The dragonfly, giant''s 4th-level advancement.</p><p><strong>Gains:</strong> Bonus Feat: Fly-by Attack</p>'
   subType: companion

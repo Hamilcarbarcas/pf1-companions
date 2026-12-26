@@ -2,14 +2,14 @@ _id: pk6URNKVNF10jeBz
 _key: '!items!pk6URNKVNF10jeBz'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342798
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 700000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: G2RX3Rxs
+    30EhgqLt:
+      _id: 30EhgqLt
       formula: '3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: RTHS1geE
-      formula: '4'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: egWOnNcl
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: iiHWl07s
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 30EhgqLt
-      formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: hecYIv9y
+    G2RX3Rxs:
+      _id: G2RX3Rxs
       formula: '3'
-      operator: add
-      priority: 0
-      target: nac
+      target: str
       type: base
-    - _id: beuj2pYP
+    RTHS1geE:
+      _id: RTHS1geE
+      formula: '4'
+      target: dex
+      type: base
+    beuj2pYP:
+      _id: beuj2pYP
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    egWOnNcl:
+      _id: egWOnNcl
+      formula: '1'
+      target: con
+      type: base
+    hecYIv9y:
+      _id: hecYIv9y
+      formula: '3'
+      target: nac
+      type: base
+    iiHWl07s:
+      _id: iiHWl07s
+      formula: '-8'
+      target: int
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>A long tail counterbalances this reptile’s equally long neck, at the end of which a relatively small head pulls food from the treetop.</p><p><strong>Natural Attacks:</strong> tail (1d8)</p><p><strong>7th-Level Advancement:</strong> size Large; +2 natural armor; +8 Str, -2 Dex, +4 Con; Trample (1d8).</p>
   links:
-    children: []
     supplements:
       - name: Tail Slap
         uuid: Compendium.astora-mod.combat-items.Item.i7tJJDuZm51q8JWf
@@ -84,12 +74,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.wGV3xGauCnow5zNd
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Dinosaur

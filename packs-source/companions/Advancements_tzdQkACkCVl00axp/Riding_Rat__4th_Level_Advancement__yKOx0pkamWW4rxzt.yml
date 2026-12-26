@@ -2,14 +2,14 @@ _id: yKOx0pkamWW4rxzt
 _key: '!items!yKOx0pkamWW4rxzt'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344848
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,31 +19,27 @@ ownership:
   default: 0
 sort: 26700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: ZO6ZUxNL
+    Min9Gwmp:
+      _id: Min9Gwmp
       formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: h5MOWNCk
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: Min9Gwmp
-      formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    ZO6ZUxNL:
+      _id: ZO6ZUxNL
+      formula: '2'
+      target: str
+      type: untypedPerm
+    h5MOWNCk:
+      _id: h5MOWNCk
+      formula: '2'
+      target: dex
+      type: untypedPerm
   description:
     value: '<p>The riding rat''s 4th-level advancement.</p><p><strong>Gains:</strong> Bonus Feat: Endurance</p>'
   subType: companion

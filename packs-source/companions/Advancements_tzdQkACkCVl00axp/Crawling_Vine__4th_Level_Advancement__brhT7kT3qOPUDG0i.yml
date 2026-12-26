@@ -2,14 +2,14 @@ _id: brhT7kT3qOPUDG0i
 _key: '!items!brhT7kT3qOPUDG0i'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339678
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 9500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: GXdTCH0u
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 8sID9mKH
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 7GKDgrac
+    7GKDgrac:
+      _id: 7GKDgrac
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: sdmehitS
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
+    8sID9mKH:
+      _id: 8sID9mKH
+      formula: '8'
+      target: str
       type: untypedPerm
-    - _id: PGG8LzxG
+    GXdTCH0u:
+      _id: GXdTCH0u
       formula: '1'
-      operator: add
-      priority: 0
+      target: size
+      type: untyped
+    PGG8LzxG:
+      _id: PGG8LzxG
+      formula: '1'
       target: nac
       type: untyped
-  contextNotes: []
+    sdmehitS:
+      _id: sdmehitS
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The crawling vine's 4th-level advancement.</p><p><strong>Gains:</strong> Constrict (1d6)</p>
   subType: companion

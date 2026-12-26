@@ -2,14 +2,14 @@ _id: GLDfS7pxXTBySowL
 _key: '!items!GLDfS7pxXTBySowL'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333761
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 35700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: yBidvbaZ
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: kdTFHaby
+    kdTFHaby:
+      _id: kdTFHaby
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: tojQuTn2
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: mPSzzspL
+    mPSzzspL:
+      _id: mPSzzspL
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    tojQuTn2:
+      _id: tojQuTn2
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    yBidvbaZ:
+      _id: yBidvbaZ
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The weasel, giant's 4th-level advancement.</p>
   subType: companion

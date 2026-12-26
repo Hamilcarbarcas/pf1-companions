@@ -2,14 +2,14 @@ _id: mo1zcP3clam1azJo
 _key: '!items!mo1zcP3clam1azJo'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342790
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -22,64 +22,52 @@ ownership:
   default: 0
 sort: 700000
 system:
-  changeFlags: {}
   changes:
-    - _id: thCMDjEe
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: FwV8L3Ty
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 1GlV34ia
+    1GlV34ia:
+      _id: 1GlV34ia
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: OxdNT3gb
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
+    FwV8L3Ty:
+      _id: FwV8L3Ty
+      formula: '5'
+      target: dex
       type: base
-    - _id: w6FP2rgG
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: IG4Qfgvc
+    IG4Qfgvc:
+      _id: IG4Qfgvc
       formula: '-1'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: gaw3AbLv
-      formula: '1'
-      operator: add
-      priority: 0
-      target: nac
+    OxdNT3gb:
+      _id: OxdNT3gb
+      formula: '-9'
+      target: int
       type: base
-    - _id: aVL5ACzH
+    aVL5ACzH:
+      _id: aVL5ACzH
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    gaw3AbLv:
+      _id: gaw3AbLv
+      formula: '1'
+      target: nac
+      type: base
+    thCMDjEe:
+      _id: thCMDjEe
+      formula: '2'
+      target: str
+      type: base
+    w6FP2rgG:
+      _id: w6FP2rgG
+      formula: '2'
+      target: wis
+      type: base
   creatureTypes:
     - plant
   description:
     value: <p>This surprisingly mobile, multicolored ball of fungus crawls around on a nest of dozens of little filament-like “legs.” Its poisonous spores cause those affected to endure bright, dazzling spots of color.</p><p><strong>Natural Attacks:</strong> slam (1d4 plus poison)</p><p><strong>Special Qualities:</strong> Defensive Puff, Cannot be Tripped</p><p><strong>Special Attacks:</strong> Poison</p><p><strong>4th-Level Advancement:</strong> size Medium; +1 natural armor; +4 Str, -2 Dex, +2 Con.</p><p>Poison (Ex):</p><p>Injury, DC = 10 + 1/2 HD + Constitution modifier, 1/round for 4 rounds, moderate Wisdom, Dazzled 1 round on each failed save, 1 save to cure.</p><p>Defensive Puff (Ex):</p><p>Once per minute as an Immediate Action when hit, the fungus can expose one adjacent creature to its poison.</p>
   links:
-    children: []
     supplements:
       - name: Slam
         uuid: Compendium.astora-mod.combat-items.Item.wnU54KDe7dLaJJMc
@@ -89,12 +77,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.SBdngBrDrbWdneh0
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Plant

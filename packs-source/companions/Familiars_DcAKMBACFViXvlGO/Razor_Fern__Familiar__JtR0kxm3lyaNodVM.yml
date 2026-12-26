@@ -2,14 +2,14 @@ _id: JtR0kxm3lyaNodVM
 _key: '!items!JtR0kxm3lyaNodVM'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334769
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,63 +23,49 @@ ownership:
 sort: 6800000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: fHvMjrGv
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: qq4o9SKP
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: nAmsAEWa
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: fZAz8KHc
-      formula: '-10'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: fTOxamE8
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: VF00u8eD
+    VF00u8eD:
+      _id: VF00u8eD
       formula: '15'
-      operator: add
-      priority: 0
       target: sensets
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    fHvMjrGv:
+      _id: fHvMjrGv
+      formula: '-5'
+      target: str
+      type: base
+    fTOxamE8:
+      _id: fTOxamE8
+      formula: '-4'
+      target: cha
+      type: base
+    fZAz8KHc:
+      _id: fZAz8KHc
+      formula: '-10'
+      target: int
+      type: base
+    nAmsAEWa:
+      _id: nAmsAEWa
+      formula: '1'
+      target: con
+      type: base
+    qq4o9SKP:
+      _id: qq4o9SKP
+      formula: '5'
+      target: dex
+      type: base
   creatureTypes:
     - plant
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +3 bonus on Stealth checks</p>
   links:
-    children: []
     supplements:
       - name: Razor Fern Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.2d7wSy1glBblQg7B
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 15
-    swim: null
   tags:
     - Familiar Species
 type: race

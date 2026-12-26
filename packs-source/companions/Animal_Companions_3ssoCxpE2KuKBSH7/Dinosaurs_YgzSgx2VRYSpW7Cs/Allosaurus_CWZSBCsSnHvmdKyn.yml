@@ -2,14 +2,14 @@ _id: CWZSBCsSnHvmdKyn
 _key: '!items!CWZSBCsSnHvmdKyn'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332759
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: Zldzn2hp
+    EPRN8NIP:
+      _id: EPRN8NIP
       formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: jnAzcA4T
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: O4dkoYlC
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: hKFfN0Bq
-      formula: '5'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: EPRN8NIP
-      formula: '4'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: dbce93xK
+    O4dkoYlC:
+      _id: O4dkoYlC
+      formula: '-8'
+      target: int
+      type: base
+    Zldzn2hp:
+      _id: Zldzn2hp
+      formula: '4'
+      target: str
+      type: base
+    dbce93xK:
+      _id: dbce93xK
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    hKFfN0Bq:
+      _id: hKFfN0Bq
+      formula: '5'
+      target: wis
+      type: base
+    jnAzcA4T:
+      _id: jnAzcA4T
+      formula: '6'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This bipedal dinosaur has a mouth filled with sharp teeth and short, powerful arms that end in sharp claws.</p><p><strong>Natural Attacks:</strong> bite (1d6), 2 claws (1d4)</p><p><strong>7th-Level Advancement:</strong> size Large; +2 natural armor; +8 Str, -2 Dex, +4 Con; Grab, Pounce.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -77,23 +68,18 @@ system:
       - name: Allosaurus Advancement
         uuid: Compendium.pf1-companions.companions.Item.iPblFSc6sb65mHaa
   scriptCalls:
-    - _id: dsNxBIWEiqlnjlka
+    dsNxBIWEiqlnjlka:
+      _id: dsNxBIWEiqlnjlka
       category: pf1el:create:supplements:Compendium.astora-mod.combat-items.Item.sBUmg9SWqtmcxnuA
       hidden: false
       img: icons/svg/dice-target.svg
       name: Secondary attack
-      type: script
       value: |-
         const ids = Object.keys(item.toObject().system.actions ?? {});
         await item.update(Object.fromEntries(ids.map((id) => [`system.actions.${id}.naturalAttack.primary`, false])));
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 40
-    swim: null
   tags:
     - Animal Companion Species
     - Dinosaur

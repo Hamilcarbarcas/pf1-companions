@@ -2,14 +2,14 @@ _id: KqXZQ8J88KzX4jQd
 _key: '!items!KqXZQ8J88KzX4jQd'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334772
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,63 +23,50 @@ ownership:
 sort: 3600000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: fKCYREUr
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: Ai4idqMv
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 6E69bnmS
+    6E69bnmS:
+      _id: 6E69bnmS
       formula: '1'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: CWBrwsHB
+    Ai4idqMv:
+      _id: Ai4idqMv
+      formula: '2'
+      target: dex
+      type: base
+    CWBrwsHB:
+      _id: CWBrwsHB
       formula: '-9'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: DBbVmH3a
+    DBbVmH3a:
+      _id: DBbVmH3a
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: nTHt1r7j
+    fKCYREUr:
+      _id: fKCYREUr
+      formula: '-5'
+      target: str
+      type: base
+    nTHt1r7j:
+      _id: nTHt1r7j
       formula: '-3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +3 bonus to Disguise checks</p>
   links:
-    children: []
     supplements:
       - name: Keulia Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.I0leaV1R4qGnl4My
   size: tiny
   speeds:
     burrow: 5
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

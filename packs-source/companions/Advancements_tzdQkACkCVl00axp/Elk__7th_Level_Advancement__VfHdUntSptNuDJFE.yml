@@ -2,14 +2,14 @@ _id: VfHdUntSptNuDJFE
 _key: '!items!VfHdUntSptNuDJFE'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238337708
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 12900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: z0Er1WZP
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 0AiDkofk
+    0AiDkofk:
+      _id: 0AiDkofk
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: 2vvLE8z1
+    2vvLE8z1:
+      _id: 2vvLE8z1
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: FCfd1vAm
+    FCfd1vAm:
+      _id: FCfd1vAm
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: mGRqI6s2
+    mGRqI6s2:
+      _id: mGRqI6s2
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    z0Er1WZP:
+      _id: z0Er1WZP
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The elk's 7th-level advancement.</p>
   subType: companion

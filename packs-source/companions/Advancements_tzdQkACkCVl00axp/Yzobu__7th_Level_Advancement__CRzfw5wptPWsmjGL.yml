@@ -2,14 +2,14 @@ _id: CRzfw5wptPWsmjGL
 _key: '!items!CRzfw5wptPWsmjGL'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332759
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 37100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: rqgXEUcL
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 1OTfGKMF
+    1OTfGKMF:
+      _id: 1OTfGKMF
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: XeMAIwfn
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: GWWrYQmu
+    GWWrYQmu:
+      _id: GWWrYQmu
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: zECob96o
+    XeMAIwfn:
+      _id: XeMAIwfn
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    rqgXEUcL:
+      _id: rqgXEUcL
+      formula: '1'
+      target: size
+      type: untyped
+    zECob96o:
+      _id: zECob96o
       formula: '3'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: <p>The yzobu's 7th-level advancement.</p><p><strong>Gains:</strong> Stench, Stampede, Trample</p>
   subType: companion

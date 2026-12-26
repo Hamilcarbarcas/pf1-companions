@@ -2,14 +2,14 @@ _id: o5FHqxBK8vcbcorN
 _key: '!items!o5FHqxBK8vcbcorN'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342793
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 24500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: YJf6E1vP
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: qBlzoaAe
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: GJfqJQ1q
+    GJfqJQ1q:
+      _id: GJfqJQ1q
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: gZUr6C7O
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: SS5adQlN
+    SS5adQlN:
+      _id: SS5adQlN
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    YJf6E1vP:
+      _id: YJf6E1vP
+      formula: '1'
+      target: size
+      type: untyped
+    gZUr6C7O:
+      _id: gZUr6C7O
+      formula: '4'
+      target: con
+      type: untypedPerm
+    qBlzoaAe:
+      _id: qBlzoaAe
+      formula: '8'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The pteranodon's 7th-level advancement.</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: Mg81ZjdGV1CNZ9nq
 _key: '!items!Mg81ZjdGV1CNZ9nq'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335774
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,9 +21,7 @@ ownership:
   default: 0
 sort: 6700000
 system:
-  abilityType: na
-  changes: []
-  contextNotes: []
+  alignments: {}
   description:
     value: <p>Master gains a 10-foot bonus to speed when using the charge, run, or withdraw actions.</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>
   disabled: true

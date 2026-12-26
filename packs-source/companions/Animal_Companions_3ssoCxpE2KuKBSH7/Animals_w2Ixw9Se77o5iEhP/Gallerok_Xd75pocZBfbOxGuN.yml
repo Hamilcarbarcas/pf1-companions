@@ -2,14 +2,14 @@ _id: Xd75pocZBfbOxGuN
 _key: '!items!Xd75pocZBfbOxGuN'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338659
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 3900000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: MJi2inmb
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: pjbV6eRC
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: zulDOCKy
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: aGBmj6fe
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 9zrWvI8O
+    9zrWvI8O:
+      _id: 9zrWvI8O
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: WJiQsuWS
+    MJi2inmb:
+      _id: MJi2inmb
       formula: '2'
-      operator: add
-      priority: 0
-      target: nac
+      target: str
       type: base
-    - _id: VCgHC5Fg
+    VCgHC5Fg:
+      _id: VCgHC5Fg
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    WJiQsuWS:
+      _id: WJiQsuWS
+      formula: '2'
+      target: nac
+      type: base
+    aGBmj6fe:
+      _id: aGBmj6fe
+      formula: '-9'
+      target: int
+      type: base
+    pjbV6eRC:
+      _id: pjbV6eRC
+      formula: '6'
+      target: dex
+      type: base
+    zulDOCKy:
+      _id: zulDOCKy
+      formula: '3'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This stout, serpentine creature’s body ripples with muscle. Jagged fangs line its broad, powerful jaws.</p><p><strong>Natural Attacks:</strong> bite (1d4)</p><p><strong>4th-Level Advancement:</strong> size Large; +2 natural armor; +4 Str, -2 Dex, +2 Con; Grab, Constrict (1d6).</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -84,12 +74,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.g0gsL8W99zzlzNfq
   size: med
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

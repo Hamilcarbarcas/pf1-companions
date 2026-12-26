@@ -2,14 +2,14 @@ _id: PNA7UhrkqNEvfVEb
 _key: '!items!PNA7UhrkqNEvfVEb'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336752
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,25 +19,22 @@ ownership:
   default: 0
 sort: 2700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: iWENN413
+    NMHHplxi:
+      _id: NMHHplxi
       formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: NMHHplxi
-      formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    iWENN413:
+      _id: iWENN413
+      formula: '2'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The bacallia's 4th-level advancement.</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: XUUB12qDOe9vbHAh
 _key: '!items!XUUB12qDOe9vbHAh'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338658
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -22,58 +22,47 @@ ownership:
   default: 0
 sort: 8700000
 system:
-  changeFlags: {}
   changes:
-    - _id: 422iEhDA
+    422iEhDA:
+      _id: 422iEhDA
       formula: '-8'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: q3RgHTQ8
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: bGYfIvna
-      formula: '7'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: U2lTEwbQ
-      formula: '-10'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 9Cxtqqe5
+    9Cxtqqe5:
+      _id: 9Cxtqqe5
       formula: '-8'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: Sj5ShUea
+    Sj5ShUea:
+      _id: Sj5ShUea
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: hSPtYrRD
+    U2lTEwbQ:
+      _id: U2lTEwbQ
+      formula: '-10'
+      target: int
+      type: base
+    bGYfIvna:
+      _id: bGYfIvna
+      formula: '7'
+      target: con
+      type: base
+    hSPtYrRD:
+      _id: hSPtYrRD
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    q3RgHTQ8:
+      _id: q3RgHTQ8
+      formula: '2'
+      target: dex
+      type: base
   creatureTypes:
     - vermin
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d2)</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -81,10 +70,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.hxoxqcZYzmx84anB
   size: dim
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
     swim: 20
   tags:

@@ -2,14 +2,14 @@ _id: 3aRtIwoLjurvkXQ6
 _key: '!items!3aRtIwoLjurvkXQ6'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238330792
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 4600000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 5Zib0iTV
+    5Zib0iTV:
+      _id: 5Zib0iTV
       formula: '-7'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: nGoa8BNl
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: UttLfXno
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: Gg5UDpXT
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: DoK0glbT
+    DoK0glbT:
+      _id: DoK0glbT
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: Vi2RprDS
+    Gg5UDpXT:
+      _id: Gg5UDpXT
+      formula: '2'
+      target: wis
+      type: base
+    UttLfXno:
+      _id: UttLfXno
+      formula: '-8'
+      target: int
+      type: base
+    Vi2RprDS:
+      _id: Vi2RprDS
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: kjVGRTP7
+    kjVGRTP7:
+      _id: kjVGRTP7
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    nGoa8BNl:
+      _id: nGoa8BNl
+      formula: '5'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3 plus Attach)</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves (use weasel stats for mongooses)</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -82,12 +72,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.VDihAhub0oTLrAOI
   size: tiny
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

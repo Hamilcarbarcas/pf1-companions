@@ -2,14 +2,14 @@ _id: 4Z1jeO6T7KnGaa2w
 _key: '!items!4Z1jeO6T7KnGaa2w'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238330796
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 7900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: eI7hMlQh
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: XFFynclp
+    XFFynclp:
+      _id: XFFynclp
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: mwLOTqQ0
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: XJEisO99
+    XJEisO99:
+      _id: XJEisO99
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: vYXMTDAM
+    eI7hMlQh:
+      _id: eI7hMlQh
+      formula: '1'
+      target: size
+      type: untyped
+    mwLOTqQ0:
+      _id: mwLOTqQ0
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    vYXMTDAM:
+      _id: vYXMTDAM
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: <p>The cattle's 7th-level advancement.</p><p><strong>Gains:</strong> Powerful Charge (gore, 1d8), Trample</p>
   subType: companion

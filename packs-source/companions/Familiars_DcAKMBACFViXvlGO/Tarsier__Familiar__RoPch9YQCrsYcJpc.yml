@@ -2,14 +2,14 @@ _id: RoPch9YQCrsYcJpc
 _key: '!items!RoPch9YQCrsYcJpc'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336764
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,46 +23,38 @@ ownership:
 sort: 8800000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: L7yiNgHv
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: XzToGtpT
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: bO3r9cFi
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 0I9Jyzzu
+    0I9Jyzzu:
+      _id: 0I9Jyzzu
       formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: z4rVujay
+    L7yiNgHv:
+      _id: L7yiNgHv
+      formula: '-7'
+      target: str
+      type: base
+    XzToGtpT:
+      _id: XzToGtpT
+      formula: '6'
+      target: dex
+      type: base
+    bO3r9cFi:
+      _id: bO3r9cFi
+      formula: '-8'
+      target: int
+      type: base
+    z4rVujay:
+      _id: z4rVujay
       formula: '-3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d2)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Acrobatics checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -70,12 +62,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.D9Stf35QuaWkQpGG
   size: dim
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

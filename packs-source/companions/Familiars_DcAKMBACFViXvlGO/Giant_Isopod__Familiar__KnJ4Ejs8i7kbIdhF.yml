@@ -2,14 +2,14 @@ _id: KnJ4Ejs8i7kbIdhF
 _key: '!items!KnJ4Ejs8i7kbIdhF'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334771
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,73 +23,58 @@ ownership:
 sort: 2700000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: vjEY8wef
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: ZjlbknIL
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: eDGbFpkT
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: od175cH5
-      formula: '-10'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: SrZXq2D9
-      formula: '1'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 0KqNwnrQ
+    0KqNwnrQ:
+      _id: 0KqNwnrQ
       formula: '-8'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: f6wML3gc
-      formula: '3'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: 8AZxs8On
+    8AZxs8On:
+      _id: 8AZxs8On
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    SrZXq2D9:
+      _id: SrZXq2D9
+      formula: '1'
+      target: wis
+      type: base
+    ZjlbknIL:
+      _id: ZjlbknIL
+      formula: '-1'
+      target: dex
+      type: base
+    eDGbFpkT:
+      _id: eDGbFpkT
+      formula: '4'
+      target: con
+      type: base
+    f6wML3gc:
+      _id: f6wML3gc
+      formula: '3'
+      target: nac
+      type: base
+    od175cH5:
+      _id: od175cH5
+      formula: '-10'
+      target: int
+      type: base
+    vjEY8wef:
+      _id: vjEY8wef
+      formula: '-5'
+      target: str
+      type: base
   creatureTypes:
     - vermin
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +1 natural armor bonus to AC</p>
   links:
-    children: []
     supplements:
       - name: Giant Isopod Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.r9bbGKfGsnrrkbN2
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
     swim: 10
   tags:

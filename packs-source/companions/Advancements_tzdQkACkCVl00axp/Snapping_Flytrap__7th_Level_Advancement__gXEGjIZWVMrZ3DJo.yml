@@ -2,14 +2,14 @@ _id: gXEGjIZWVMrZ3DJo
 _key: '!items!gXEGjIZWVMrZ3DJo'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340753
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   ckl-roll-bonuses:
@@ -23,48 +23,42 @@ ownership:
   default: 0
 sort: 29500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: x8YBKvJ4
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: Lm8MDEIO
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: Ko45uLR5
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: RjKr6quU
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: 1wG6bDFX
+    1wG6bDFX:
+      _id: 1wG6bDFX
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    Ko45uLR5:
+      _id: Ko45uLR5
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    Lm8MDEIO:
+      _id: Lm8MDEIO
+      formula: '8'
+      target: str
+      type: untypedPerm
+    RjKr6quU:
+      _id: RjKr6quU
+      formula: '4'
+      target: con
+      type: untypedPerm
+    x8YBKvJ4:
+      _id: x8YBKvJ4
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The snapping flytrap's 7th-level advancement.</p>
   flags:
     boolean:
-      bonus_astora-attack-count: true
-      target_weapon-type: true
+      - bonus_astora-attack-count
+      - target_weapon-type
   subType: companion
 type: feat

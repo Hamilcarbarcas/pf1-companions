@@ -2,14 +2,14 @@ _id: F2aC2thLhJDfbxH3
 _key: '!items!F2aC2thLhJDfbxH3'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333758
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,63 +23,49 @@ ownership:
 sort: 3900000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: MWiKCeCD
+    MWiKCeCD:
+      _id: MWiKCeCD
       formula: '-9'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: h3RLxgwT
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: rmLMPE4J
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: NdPWD5Ln
+    NdPWD5Ln:
+      _id: NdPWD5Ln
       formula: '-9'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: mBm8UYW1
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: WpUizIFT
+    WpUizIFT:
+      _id: WpUizIFT
       formula: '-6'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    h3RLxgwT:
+      _id: h3RLxgwT
+      formula: '2'
+      target: dex
+      type: base
+    mBm8UYW1:
+      _id: mBm8UYW1
+      formula: '3'
+      target: wis
+      type: base
+    rmLMPE4J:
+      _id: rmLMPE4J
+      formula: '-4'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves</p>
   links:
-    children: []
     supplements:
       - name: Lemming Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.Zp0Cwx6Y8E77VXfu
   size: dim
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 15
-    swim: null
   tags:
     - Familiar Species
 type: race

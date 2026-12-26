@@ -2,14 +2,14 @@ _id: o9BHUH8m6hMh82V1
 _key: '!items!o9BHUH8m6hMh82V1'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342793
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 15300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: hDcRalAb
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: PeOy7SxO
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: AHWVwLdC
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: 3KL2YTW6
+    3KL2YTW6:
+      _id: 3KL2YTW6
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: fS07FlRB
+    AHWVwLdC:
+      _id: AHWVwLdC
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    PeOy7SxO:
+      _id: PeOy7SxO
+      formula: '8'
+      target: str
+      type: untypedPerm
+    fS07FlRB:
+      _id: fS07FlRB
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    hDcRalAb:
+      _id: hDcRalAb
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The glyptodon's 7th-level advancement.</p>
   subType: companion

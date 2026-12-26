@@ -2,14 +2,14 @@ _id: mBCrHVSAISv63T0s
 _key: '!items!mBCrHVSAISv63T0s'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342786
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 6300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: XcQ3pdn4
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 1oT25ql0
+    1oT25ql0:
+      _id: 1oT25ql0
       formula: '2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: kbXrTem6
+    XcQ3pdn4:
+      _id: XcQ3pdn4
+      formula: '1'
+      target: size
+      type: untyped
+    kAXKcpwc:
+      _id: kAXKcpwc
       formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: kAXKcpwc
-      formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    kbXrTem6:
+      _id: kbXrTem6
+      formula: '2'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The cactus, sniper's 4th-level advancement.</p><p><strong>Gains:</strong> Thorns (upgraded)</p>
   subType: companion

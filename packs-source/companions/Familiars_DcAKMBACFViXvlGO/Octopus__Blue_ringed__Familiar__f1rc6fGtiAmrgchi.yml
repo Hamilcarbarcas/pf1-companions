@@ -2,14 +2,14 @@ _id: f1rc6fGtiAmrgchi
 _key: '!items!f1rc6fGtiAmrgchi'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339699
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,46 +23,38 @@ ownership:
 sort: 4800000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: ucthseYj
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: JRg43hNk
-      formula: '11'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: etysO08j
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: GWBAIHyP
+    GWBAIHyP:
+      _id: GWBAIHyP
       formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: Y9QKuJE8
+    JRg43hNk:
+      _id: JRg43hNk
+      formula: '11'
+      target: dex
+      type: base
+    Y9QKuJE8:
+      _id: Y9QKuJE8
       formula: '-7'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    etysO08j:
+      _id: etysO08j
+      formula: '-8'
+      target: int
+      type: base
+    ucthseYj:
+      _id: ucthseYj
+      formula: '-2'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d2 plus Poison)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Swim checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -72,10 +64,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.ZuZezYMn2QHwEKIb
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
     swim: 30
   tags:

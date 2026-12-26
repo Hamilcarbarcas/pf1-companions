@@ -2,14 +2,14 @@ _id: UZ70UvBmrCKZSRKp
 _key: '!items!UZ70UvBmrCKZSRKp'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238337703
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,69 +23,54 @@ ownership:
 sort: 3000000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: JjFOchd8
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: r2CQMOGQ
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: NbEFFZOa
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: olWVwuMC
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: rOZTJkZb
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: K1zAuGtL
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: AR4SNm4D
+    AR4SNm4D:
+      _id: AR4SNm4D
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    JjFOchd8:
+      _id: JjFOchd8
+      formula: '-9'
+      target: str
+      type: base
+    K1zAuGtL:
+      _id: K1zAuGtL
+      formula: '-3'
+      target: cha
+      type: base
+    NbEFFZOa:
+      _id: NbEFFZOa
+      formula: '-4'
+      target: con
+      type: base
+    olWVwuMC:
+      _id: olWVwuMC
+      formula: '-8'
+      target: int
+      type: base
+    r2CQMOGQ:
+      _id: r2CQMOGQ
+      formula: '6'
+      target: dex
+      type: base
+    rOZTJkZb:
+      _id: rOZTJkZb
+      formula: '2'
+      target: wis
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +2 bonus on Will saves</p>
   links:
-    children: []
     supplements:
       - name: Hedgehog Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.aboI37OxH60PsVxK
   size: dim
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

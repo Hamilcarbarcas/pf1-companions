@@ -2,14 +2,14 @@ _id: PsUba5JuBdl3WHDH
 _key: '!items!PsUba5JuBdl3WHDH'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336754
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,15 +21,13 @@ ownership:
   default: 0
 sort: 7300000
 system:
-  abilityType: na
+  alignments: {}
   changes:
-    - _id: PsUba5Ju
+    PsUba5Ju:
+      _id: PsUba5Ju
       formula: '4'
-      operator: add
-      priority: 0
       target: init
       type: untyped
-  contextNotes: []
   description:
     value: <p>Master gains a +4 bonus on initiative checks (if familiar is within 1 mile).</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>
   disabled: true

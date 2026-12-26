@@ -2,14 +2,14 @@ _id: WIGnZwV6P8EMDh39
 _key: '!items!WIGnZwV6P8EMDh39'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238337710
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -28,64 +28,53 @@ ownership:
 sort: 5300000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: XorewVmf
-      formula: '6'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: gUIh8IcX
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 6kPUMAiu
+    6kPUMAiu:
+      _id: 6kPUMAiu
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: Z4s4mlIQ
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: WnCc5EKC
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: Skio1LuX
+    Skio1LuX:
+      _id: Skio1LuX
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: xMVruoXT
-      formula: '3'
-      operator: add
-      priority: 0
-      target: nac
+    WnCc5EKC:
+      _id: WnCc5EKC
+      formula: '2'
+      target: wis
       type: base
-    - _id: vBMdXUlb
+    XorewVmf:
+      _id: XorewVmf
+      formula: '6'
+      target: str
+      type: base
+    Z4s4mlIQ:
+      _id: Z4s4mlIQ
+      formula: '-8'
+      target: int
+      type: base
+    gUIh8IcX:
+      _id: gUIh8IcX
+      formula: '5'
+      target: dex
+      type: base
+    vBMdXUlb:
+      _id: vBMdXUlb
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    xMVruoXT:
+      _id: xMVruoXT
+      formula: '3'
+      target: nac
+      type: base
   creatureTypes:
     - animal
   description:
     value: '<p>Dense, bony growths line the back of this bipedal predator. Between its gnashing, toothy underbite, scythe-like claws, and spiked tail, no part of this beast offers mercy.</p><p><strong>Natural Attacks:</strong> bite (1d6), tail barb (1d4 plus poison)</p><p><strong>Special Attacks:</strong> Poison</p><p><strong>7th-Level Advancement:</strong> size Large; +2 natural armor; +6 Str, -2 Dex, +2 Con; new attacks: 2 claws (1d4); Pounce.</p><p>Poison (Ex):</p><p>Injury, DC = 10 + 1/2 HD + Constitution modifier, 1/round for 4 rounds, moderate Dexterity, 1 save to cure.</p><p>*This is a secondary natural attack that deals piercing damage, and takes a -5 penalty to hit, see Natural Weapon for more information on how secondary attacks work.</p>'
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -94,23 +83,18 @@ system:
       - name: Marax Advancement
         uuid: Compendium.pf1-companions.companions.Item.UEhaxITmgj4csnq8
   scriptCalls:
-    - _id: WKwQ1JAHHOtsgpYo
+    WKwQ1JAHHOtsgpYo:
+      _id: WKwQ1JAHHOtsgpYo
       category: pf1el:create:supplements:Compendium.astora-mod.combat-items.Item.dH03htL0QtUCDEBi
       hidden: false
       img: icons/svg/dice-target.svg
       name: Secondary attack
-      type: script
       value: |-
         const ids = Object.keys(item.toObject().system.actions ?? {});
         await item.update(Object.fromEntries(ids.map((id) => [`system.actions.${id}.naturalAttack.primary`, false])));
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

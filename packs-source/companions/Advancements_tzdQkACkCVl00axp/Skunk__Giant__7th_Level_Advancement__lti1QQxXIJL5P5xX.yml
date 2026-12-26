@@ -2,14 +2,14 @@ _id: lti1QQxXIJL5P5xX
 _key: '!items!lti1QQxXIJL5P5xX'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238341788
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 28500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: 02Gffs3k
+    02Gffs3k:
+      _id: 02Gffs3k
       formula: '1'
-      operator: add
-      priority: 0
       target: size
       type: untyped
-    - _id: mbA8EXgl
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: AI4ljtHA
+    AI4ljtHA:
+      _id: AI4ljtHA
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: UWsqF7ou
+    UWsqF7ou:
+      _id: UWsqF7ou
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: krulayw8
+    krulayw8:
+      _id: krulayw8
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    mbA8EXgl:
+      _id: mbA8EXgl
+      formula: '8'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The skunk, giant's 7th-level advancement.</p><p><strong>Gains:</strong> Musk (upgraded), Spray (2/day)</p>
   subType: companion

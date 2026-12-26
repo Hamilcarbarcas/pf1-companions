@@ -2,14 +2,14 @@ _id: B7lUlm4cgilfiBuZ
 _key: '!items!B7lUlm4cgilfiBuZ'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332752
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,15 +21,13 @@ ownership:
   default: 0
 sort: 3300000
 system:
-  abilityType: na
+  alignments: {}
   changes:
-    - _id: B7lUlm4c
+    B7lUlm4c:
+      _id: B7lUlm4c
       formula: '2'
-      operator: add
-      priority: 0
       target: ref
       type: untyped
-  contextNotes: []
   description:
     value: <p>Master gains a +2 bonus on Reflex saves.</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>
   disabled: true

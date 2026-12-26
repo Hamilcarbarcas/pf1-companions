@@ -2,14 +2,14 @@ _id: qreSKVq9Ye2ixGRs
 _key: '!items!qreSKVq9Ye2ixGRs'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343806
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 32100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: HQqhcGRE
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: J9fci0oQ
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: ojB9zYjf
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: 5FtKyDK4
+    5FtKyDK4:
+      _id: 5FtKyDK4
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: I2DTz2J5
+    HQqhcGRE:
+      _id: HQqhcGRE
+      formula: '1'
+      target: size
+      type: untyped
+    I2DTz2J5:
+      _id: I2DTz2J5
       formula: '3'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    J9fci0oQ:
+      _id: J9fci0oQ
+      formula: '8'
+      target: str
+      type: untypedPerm
+    ojB9zYjf:
+      _id: ojB9zYjf
+      formula: '-2'
+      target: dex
+      type: untypedPerm
   description:
     value: <p>The therizinosaurus's 7th-level advancement.</p><p><strong>Gains:</strong> Bleed (1d6), Sweeping Strike</p>
   subType: companion

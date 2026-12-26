@@ -2,14 +2,14 @@ _id: uC4f5XAbejBo8Ppk
 _key: '!items!uC4f5XAbejBo8Ppk'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344830
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,31 +19,27 @@ ownership:
   default: 0
 sort: 900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: SdNBcEaQ
+    J9bY012J:
+      _id: J9bY012J
       formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: J9bY012J
-      formula: '2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: zQDRLAAb
+    SdNBcEaQ:
+      _id: SdNBcEaQ
       formula: '2'
-      operator: add
-      priority: 0
+      target: str
+      type: untypedPerm
+    zQDRLAAb:
+      _id: zQDRLAAb
+      formula: '2'
       target: con
       type: untypedPerm
-  contextNotes: []
   description:
     value: <p>The antelope's 4th-level advancement.</p>
   subType: companion

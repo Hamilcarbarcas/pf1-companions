@@ -2,14 +2,14 @@ _id: 2xWZOcbZZH1xZwlk
 _key: '!items!2xWZOcbZZH1xZwlk'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238330790
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 9500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: nPiJl85s
+    7kdB0a78:
+      _id: 7kdB0a78
       formula: '-5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: Az8Ciejf
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: uVuuVDjA
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: agmGqMNr
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 7kdB0a78
-      formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: pCCxCHE8
+    Az8Ciejf:
+      _id: Az8Ciejf
+      formula: '6'
+      target: dex
+      type: base
+    agmGqMNr:
+      _id: agmGqMNr
+      formula: '-9'
+      target: int
+      type: base
+    nPiJl85s:
+      _id: nPiJl85s
+      formula: '-5'
+      target: str
+      type: base
+    pCCxCHE8:
+      _id: pCCxCHE8
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    uVuuVDjA:
+      _id: uVuuVDjA
+      formula: '2'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Perception checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,11 +67,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.ggoHFdzDi8Qr9VXe
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
-    land: null
     swim: 30
   tags:
     - Familiar Species

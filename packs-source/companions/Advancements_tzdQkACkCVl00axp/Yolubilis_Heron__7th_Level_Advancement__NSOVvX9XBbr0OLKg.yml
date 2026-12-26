@@ -2,14 +2,14 @@ _id: NSOVvX9XBbr0OLKg
 _key: '!items!NSOVvX9XBbr0OLKg'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335780
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 36900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: yCfZTLjz
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: TzZ5MBUt
+    TzZ5MBUt:
+      _id: TzZ5MBUt
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: Uxr0dMhG
+    Uxr0dMhG:
+      _id: Uxr0dMhG
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: YA6JZWKV
+    WXSt7HmD:
+      _id: WXSt7HmD
       formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: WXSt7HmD
-      formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    YA6JZWKV:
+      _id: YA6JZWKV
+      formula: '2'
+      target: con
+      type: untypedPerm
+    yCfZTLjz:
+      _id: yCfZTLjz
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The yolubilis heron's 7th-level advancement.</p><p><strong>Gains:</strong> Still Predator</p>
   subType: companion

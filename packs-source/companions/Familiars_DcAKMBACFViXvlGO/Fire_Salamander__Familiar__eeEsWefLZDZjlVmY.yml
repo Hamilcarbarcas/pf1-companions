@@ -2,14 +2,14 @@ _id: eeEsWefLZDZjlVmY
 _key: '!items!eeEsWefLZDZjlVmY'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339696
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 2100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 3NOZ58xM
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: u4nOFm93
-      formula: '4'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 8od5aPd6
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: Xmg5AdbM
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 7mcz7Aqp
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: qiFlJ8oV
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: 0pPCvPVp
+    0pPCvPVp:
+      _id: 0pPCvPVp
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    3NOZ58xM:
+      _id: 3NOZ58xM
+      formula: '-8'
+      target: str
+      type: base
+    7mcz7Aqp:
+      _id: 7mcz7Aqp
+      formula: '-2'
+      target: wis
+      type: base
+    8od5aPd6:
+      _id: 8od5aPd6
+      formula: '-2'
+      target: con
+      type: base
+    Xmg5AdbM:
+      _id: Xmg5AdbM
+      formula: '-9'
+      target: int
+      type: base
+    qiFlJ8oV:
+      _id: qiFlJ8oV
+      formula: '-4'
+      target: cha
+      type: base
+    u4nOFm93:
+      _id: u4nOFm93
+      formula: '4'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d2)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Escape Artist checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -82,10 +72,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.QuCiIPc8fzbmyndV
   size: dim
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 10
     swim: 20
   tags:

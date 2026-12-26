@@ -2,14 +2,14 @@ _id: pfcBondMountInt0
 _key: '!items!pfcBondMountInt0'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345665
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcBondedMountFt
@@ -19,18 +19,17 @@ ownership:
   default: 0
 sort: 100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Bonded Mount
   changes:
-    - _id: pfcInt601
+    pfcInt601:
+      _id: pfcInt601
       formula: max(0, 6 - @abilities.int.base)
-      operator: add
       priority: -100
       target: int
       type: untypedPerm
-  contextNotes: []
   description:
     value: <p>Bonded mounts have an Intelligence of at least 6.</p>
   subType: companion

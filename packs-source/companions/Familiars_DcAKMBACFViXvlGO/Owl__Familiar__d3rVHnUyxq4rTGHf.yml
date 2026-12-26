@@ -2,14 +2,14 @@ _id: d3rVHnUyxq4rTGHf
 _key: '!items!d3rVHnUyxq4rTGHf'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339689
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 5100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: yLutWoRG
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: gkpjf2eB
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: IPijbHrN
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: CuhXeekq
+    CuhXeekq:
+      _id: CuhXeekq
       formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: Ub24X8sj
-      formula: '5'
-      operator: add
-      priority: 0
-      target: wis
+    IPijbHrN:
+      _id: IPijbHrN
+      formula: '1'
+      target: con
       type: base
-    - _id: TikPF1pK
+    TikPF1pK:
+      _id: TikPF1pK
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    Ub24X8sj:
+      _id: Ub24X8sj
+      formula: '5'
+      target: wis
+      type: base
+    gkpjf2eB:
+      _id: gkpjf2eB
+      formula: '7'
+      target: dex
+      type: base
+    yLutWoRG:
+      _id: yLutWoRG
+      formula: '-4'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> 2 talons (1d4)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on sight-based and opposed Perception checks in shadows or darkness</p>
   links:
-    children: []
     supplements:
       - name: Talon
         uuid: Compendium.astora-mod.combat-items.Item.ezGScCCUNJ1TdGB7
@@ -78,12 +69,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.WbQXrVqnMaGN7PEU
   size: tiny
   speeds:
-    burrow: null
-    climb: null
     fly: 60
     flyManeuverability: average
     land: 10
-    swim: null
   tags:
     - Familiar Species
 type: race

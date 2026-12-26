@@ -2,14 +2,14 @@ _id: MULnTGlbKi05BjCM
 _key: '!items!MULnTGlbKi05BjCM'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335774
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 6700000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: JrdvQIpk
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: YEw7Dipd
-      formula: '3'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 19C4fUGm
+    19C4fUGm:
+      _id: 19C4fUGm
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: bM7bVVuB
-      formula: '-10'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: quI3kMlk
-      formula: '1'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 7Yt9dS2X
+    7Yt9dS2X:
+      _id: 7Yt9dS2X
       formula: '-6'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: Br7xwiWK
+    Br7xwiWK:
+      _id: Br7xwiWK
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    JrdvQIpk:
+      _id: JrdvQIpk
+      formula: '-4'
+      target: str
+      type: base
+    YEw7Dipd:
+      _id: YEw7Dipd
+      formula: '3'
+      target: dex
+      type: base
+    bM7bVVuB:
+      _id: bM7bVVuB
+      formula: '-10'
+      target: int
+      type: base
+    quI3kMlk:
+      _id: quI3kMlk
+      formula: '1'
+      target: wis
+      type: base
   creatureTypes:
     - plant
   description:
     value: <p><strong>Natural Attacks:</strong> slam (1d4)</p><p><strong>Master bonus:</strong> Master gains a 10-foot bonus to speed when using the charge, run, or withdraw actions</p>
   links:
-    children: []
     supplements:
       - name: Slam
         uuid: Compendium.astora-mod.combat-items.Item.wnU54KDe7dLaJJMc
@@ -84,12 +74,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.Mg81ZjdGV1CNZ9nq
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Familiar Species
 type: race

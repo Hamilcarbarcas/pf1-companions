@@ -2,14 +2,14 @@ _id: AnOhXWFNjeCW9TxA
 _key: '!items!AnOhXWFNjeCW9TxA'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332752
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 17500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: yNbnIKh1
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: WSnQXOiB
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 7iF3t45X
+    7iF3t45X:
+      _id: 7iF3t45X
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: B2DQYAcg
+    B2DQYAcg:
+      _id: B2DQYAcg
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: hQd8UXuA
+    WSnQXOiB:
+      _id: WSnQXOiB
+      formula: '8'
+      target: str
+      type: untypedPerm
+    hQd8UXuA:
+      _id: hQd8UXuA
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    yNbnIKh1:
+      _id: yNbnIKh1
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The iguanodon's 7th-level advancement.</p><p><strong>Gains:</strong> Thumb Spikes</p>
   subType: companion

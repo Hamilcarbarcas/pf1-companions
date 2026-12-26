@@ -2,14 +2,14 @@ _id: CblKJBfdmWszjEDF
 _key: '!items!CblKJBfdmWszjEDF'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332760
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 7500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: uV8nm1JM
-      formula: '3'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: hXiU7V2Q
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: QazW1PsS
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: vMTb0Mcm
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 1qHUY1qI
+    1qHUY1qI:
+      _id: 1qHUY1qI
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: 6JDxuF1y
+    6JDxuF1y:
+      _id: 6JDxuF1y
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    QazW1PsS:
+      _id: QazW1PsS
+      formula: '-8'
+      target: int
+      type: base
+    hXiU7V2Q:
+      _id: hXiU7V2Q
+      formula: '1'
+      target: con
+      type: base
+    uV8nm1JM:
+      _id: uV8nm1JM
+      formula: '3'
+      target: dex
+      type: base
+    vMTb0Mcm:
+      _id: vMTb0Mcm
+      formula: '3'
+      target: wis
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d4)</p><p><strong>Special Qualities:</strong> Hold Breath</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Swim checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,10 +67,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.ChuEdj2cxzbykjqK
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 10
     swim: 60
   tags:

@@ -2,14 +2,14 @@ _id: uUfww9dpRLxXrWFT
 _key: '!items!uUfww9dpRLxXrWFT'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344832
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 5200000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: wuMuR6Nm
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: DWWXugyZ
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: eqpUYzfZ
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: Ygu4Vv6D
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: fPbxwf3P
-      formula: '5'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 6w4bAZYR
+    6w4bAZYR:
+      _id: 6w4bAZYR
       formula: '-3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    DWWXugyZ:
+      _id: DWWXugyZ
+      formula: '5'
+      target: dex
+      type: base
+    Ygu4Vv6D:
+      _id: Ygu4Vv6D
+      formula: '-8'
+      target: int
+      type: base
+    eqpUYzfZ:
+      _id: eqpUYzfZ
+      formula: '-2'
+      target: con
+      type: base
+    fPbxwf3P:
+      _id: fPbxwf3P
+      formula: '5'
+      target: wis
+      type: base
+    wuMuR6Nm:
+      _id: wuMuR6Nm
+      formula: '-8'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Linguistics checks (use raven stats for parrots)</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,12 +67,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.I9shKH580w1GZhDz
   size: tiny
   speeds:
-    burrow: null
-    climb: null
     fly: 40
     flyManeuverability: average
     land: 10
-    swim: null
   tags:
     - Familiar Species
 type: race

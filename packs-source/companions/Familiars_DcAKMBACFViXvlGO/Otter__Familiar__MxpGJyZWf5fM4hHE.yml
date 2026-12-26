@@ -2,14 +2,14 @@ _id: MxpGJyZWf5fM4hHE
 _key: '!items!MxpGJyZWf5fM4hHE'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335776
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,46 +23,38 @@ ownership:
 sort: 5000000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 9O6qW3BM
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: cpXAb4kB
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: WhF7BpwZ
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 5rvZ4fXm
+    5rvZ4fXm:
+      _id: 5rvZ4fXm
       formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: cr3I8bUD
+    9O6qW3BM:
+      _id: 9O6qW3BM
+      formula: '-7'
+      target: str
+      type: base
+    WhF7BpwZ:
+      _id: WhF7BpwZ
+      formula: '-8'
+      target: int
+      type: base
+    cpXAb4kB:
+      _id: cpXAb4kB
+      formula: '6'
+      target: dex
+      type: base
+    cr3I8bUD:
+      _id: cr3I8bUD
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Swim checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -70,10 +62,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.DmSioP87iKBtuGdD
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
     swim: 30
   tags:

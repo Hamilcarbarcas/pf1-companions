@@ -2,14 +2,14 @@ _id: yGCVnmLeqtC46naP
 _key: '!items!yGCVnmLeqtC46naP'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344847
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 6300000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: CElPThOg
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: BzcU6OcJ
+    BzcU6OcJ:
+      _id: BzcU6OcJ
       formula: '6'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: sH9QLSPS
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: con
+    CElPThOg:
+      _id: CElPThOg
+      formula: '-7'
+      target: str
       type: base
-    - _id: Mm3AzzME
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: MLTTcJgf
+    MLTTcJgf:
+      _id: MLTTcJgf
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: keqWb4FM
+    Mm3AzzME:
+      _id: Mm3AzzME
+      formula: '-8'
+      target: int
+      type: base
+    keqWb4FM:
+      _id: keqWb4FM
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    sH9QLSPS:
+      _id: sH9QLSPS
+      formula: '-1'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +4 bonus on initiative checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,12 +67,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.tdAJ5pBEW1qP6CvV
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 50
-    swim: null
   tags:
     - Familiar Species
 type: race

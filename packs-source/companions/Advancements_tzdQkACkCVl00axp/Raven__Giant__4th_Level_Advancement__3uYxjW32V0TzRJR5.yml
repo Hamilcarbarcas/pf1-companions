@@ -2,14 +2,14 @@ _id: 3uYxjW32V0TzRJR5
 _key: '!items!3uYxjW32V0TzRJR5'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238330793
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 26100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: W3gehDAE
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 7GDzqvlc
+    7GDzqvlc:
+      _id: 7GDzqvlc
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: jpSCJult
+    W3gehDAE:
+      _id: W3gehDAE
+      formula: '1'
+      target: size
+      type: untyped
+    fnrPgf4H:
+      _id: fnrPgf4H
       formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: nk6dxNyb
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: fnrPgf4H
-      formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    jpSCJult:
+      _id: jpSCJult
+      formula: '2'
+      target: dex
+      type: untypedPerm
+    nk6dxNyb:
+      _id: nk6dxNyb
+      formula: '2'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The raven, giant's 4th-level advancement.</p>
   subType: companion

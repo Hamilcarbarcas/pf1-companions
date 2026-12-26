@@ -2,14 +2,14 @@ _id: u57SwnSpBgLCatP0
 _key: '!items!u57SwnSpBgLCatP0'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344829
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 1800000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: zBghw2o5
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: iaYMSroM
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: cmijLc4E
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: RjPxFImP
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: KWoeDAYd
-      formula: '1'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: nuhBCcdl
-      formula: '-6'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: hs0eF3nF
-      formula: '1'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: ChytOSX1
+    ChytOSX1:
+      _id: ChytOSX1
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    KWoeDAYd:
+      _id: KWoeDAYd
+      formula: '1'
+      target: wis
+      type: base
+    RjPxFImP:
+      _id: RjPxFImP
+      formula: '-8'
+      target: int
+      type: base
+    cmijLc4E:
+      _id: cmijLc4E
+      formula: '4'
+      target: con
+      type: base
+    hs0eF3nF:
+      _id: hs0eF3nF
+      formula: '1'
+      target: nac
+      type: base
+    iaYMSroM:
+      _id: iaYMSroM
+      formula: '6'
+      target: dex
+      type: base
+    nuhBCcdl:
+      _id: nuhBCcdl
+      formula: '-6'
+      target: cha
+      type: base
+    zBghw2o5:
+      _id: zBghw2o5
+      formula: '8'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This somewhat irritated-looking, one-humped camel has been outfitted with a bridle and saddle.</p><p><strong>Natural Attacks:</strong> bite (1d4)</p><p><strong>Special Attacks:</strong> Spit</p><p><strong>4th-Level Advancement:</strong> +2 Str, +2 Con.</p><p>Spit (Ex):</p><p>As a ranged Touch Attack, a camel can spit on a target within 10 feet. On hit, the target is Sickened for 1d4 rounds.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -90,12 +79,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.KGJIHVNUCDdBUnFT
   size: lg
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 50
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

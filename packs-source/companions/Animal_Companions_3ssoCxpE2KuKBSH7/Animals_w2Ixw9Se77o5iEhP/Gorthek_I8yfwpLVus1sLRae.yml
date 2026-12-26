@@ -2,14 +2,14 @@ _id: I8yfwpLVus1sLRae
 _key: '!items!I8yfwpLVus1sLRae'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334761
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 4300000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: KzXyic7X
-      formula: '6'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: Kx62I2Zh
-      formula: '1'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: ZAGj0Lv9
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: P0TV0ghH
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: ueqRR1da
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: FMmL4lbQ
-      formula: '4'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: 3oTNuNTu
+    3oTNuNTu:
+      _id: 3oTNuNTu
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    FMmL4lbQ:
+      _id: FMmL4lbQ
+      formula: '4'
+      target: nac
+      type: base
+    Kx62I2Zh:
+      _id: Kx62I2Zh
+      formula: '1'
+      target: dex
+      type: base
+    KzXyic7X:
+      _id: KzXyic7X
+      formula: '6'
+      target: str
+      type: base
+    P0TV0ghH:
+      _id: P0TV0ghH
+      formula: '-8'
+      target: int
+      type: base
+    ZAGj0Lv9:
+      _id: ZAGj0Lv9
+      formula: '3'
+      target: con
+      type: base
+    ueqRR1da:
+      _id: ueqRR1da
+      formula: '-5'
+      target: cha
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This massive quadruped has a thick, wrinkled hide, curving horns, and shaggy hair that frames its leonine face.</p><p><strong>Natural Attacks:</strong> gore (1d8)</p><p><strong>7th-Level Advancement:</strong> size Large; +3 natural armor; +8 Str, -2 Dex, +4 Con; Powerful Charge (gore, 4d6 + 2x Strength modifier).</p>
   links:
-    children: []
     supplements:
       - name: Gore
         uuid: Compendium.astora-mod.combat-items.Item.VVUMw3SsiPQGAxy3
@@ -84,12 +74,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.7cFOocIzwk5t5M1U
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 40
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

@@ -2,14 +2,14 @@ _id: epS2s63uGpHk4gad
 _key: '!items!epS2s63uGpHk4gad'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339698
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,25 +19,22 @@ ownership:
   default: 0
 sort: 29100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: KQqwUDz7
+    4Du8HjRl:
+      _id: 4Du8HjRl
       formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: 4Du8HjRl
-      formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    KQqwUDz7:
+      _id: KQqwUDz7
+      formula: '2'
+      target: dex
+      type: untypedPerm
   description:
     value: <p>The snake, spitting cobra's 7th-level advancement.</p><p><strong>Gains:</strong> Poison (upgraded)</p>
   subType: companion

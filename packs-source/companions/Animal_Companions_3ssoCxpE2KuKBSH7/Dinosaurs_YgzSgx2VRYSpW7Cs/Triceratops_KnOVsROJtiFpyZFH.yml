@@ -2,14 +2,14 @@ _id: KnOVsROJtiFpyZFH
 _key: '!items!KnOVsROJtiFpyZFH'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334772
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -22,52 +22,42 @@ ownership:
   default: 0
 sort: 3500000
 system:
-  changeFlags: {}
   changes:
-    - _id: 7KwzR7T2
-      formula: '3'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 217317rv
+    217317rv:
+      _id: 217317rv
       formula: '1'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: D1j0x548
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 7F5L6FEF
+    7F5L6FEF:
+      _id: 7F5L6FEF
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: k17wbmqT
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: cha
+    7KwzR7T2:
+      _id: 7KwzR7T2
+      formula: '3'
+      target: dex
       type: base
-    - _id: TlnziFzF
+    D1j0x548:
+      _id: D1j0x548
+      formula: '-8'
+      target: int
+      type: base
+    TlnziFzF:
+      _id: TlnziFzF
       formula: '6'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    k17wbmqT:
+      _id: k17wbmqT
+      formula: '-3'
+      target: cha
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This beast’s armored head has three sharp horns decorating its face and a large round crest angling back over its neck from its skull.</p><p><strong>Natural Attacks:</strong> gore (1d8)</p><p><strong>7th-Level Advancement:</strong> size Large; +3 natural armor; +8 Str, -2 Dex, +4 Con; Powerful Charge (gore, 2d8).</p>
   links:
-    children: []
     supplements:
       - name: Gore
         uuid: Compendium.astora-mod.combat-items.Item.VVUMw3SsiPQGAxy3
@@ -77,12 +67,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.g3EsCX2PzH0mYei5
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Dinosaur

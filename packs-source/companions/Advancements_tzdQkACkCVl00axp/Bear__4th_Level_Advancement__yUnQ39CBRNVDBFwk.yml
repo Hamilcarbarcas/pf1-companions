@@ -2,14 +2,14 @@ _id: yUnQ39CBRNVDBFwk
 _key: '!items!yUnQ39CBRNVDBFwk'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344848
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 3700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: N9hCKIKT
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: nuPXZumY
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: eIY1zY3p
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: Gi2tSawV
+    Gi2tSawV:
+      _id: Gi2tSawV
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    N9hCKIKT:
+      _id: N9hCKIKT
+      formula: '1'
+      target: size
+      type: untyped
+    eIY1zY3p:
+      _id: eIY1zY3p
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    nuPXZumY:
+      _id: nuPXZumY
+      formula: '4'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The bear's 4th-level advancement.</p>
   subType: companion

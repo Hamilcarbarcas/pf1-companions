@@ -2,14 +2,14 @@ _id: dRH9pFkE4SHY3Qy1
 _key: '!items!dRH9pFkE4SHY3Qy1'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239055816
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,15 +21,13 @@ ownership:
   default: 0
 sort: 6200000
 system:
-  abilityType: na
+  alignments: {}
   changes:
-    - _id: dRH9pFkE
+    dRH9pFkE:
+      _id: dRH9pFkE
       formula: '2'
-      operator: add
-      priority: 0
-      target: skill.ste
+      target: skill.stealth
       type: untyped
-  contextNotes: []
   description:
     value: <p>Master gains a +2 bonus on Stealth checks.</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>
   disabled: true

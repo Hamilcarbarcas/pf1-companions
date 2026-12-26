@@ -2,14 +2,14 @@ _id: 5MAFVoVVQx6PYyNB
 _key: '!items!5MAFVoVVQx6PYyNB'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238331741
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 600000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: nTiipn3X
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: h7bs7fpk
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 96cPW2OM
+    96cPW2OM:
+      _id: 96cPW2OM
       formula: '-4'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: RWNpdGRv
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: YeKoN810
-      formula: '4'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: Ffi4HKFN
+    Ffi4HKFN:
+      _id: Ffi4HKFN
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: fqKhfR1m
+    RWNpdGRv:
+      _id: RWNpdGRv
+      formula: '-8'
+      target: int
+      type: base
+    YeKoN810:
+      _id: YeKoN810
+      formula: '4'
+      target: wis
+      type: base
+    fqKhfR1m:
+      _id: fqKhfR1m
       formula: '20'
-      operator: add
-      priority: 0
       target: sensebse
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    h7bs7fpk:
+      _id: h7bs7fpk
+      formula: '5'
+      target: dex
+      type: base
+    nTiipn3X:
+      _id: nTiipn3X
+      formula: '-9'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Fly checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -84,12 +74,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.qztlD53vcfLImRts
   size: dim
   speeds:
-    burrow: null
-    climb: null
     fly: 40
     flyManeuverability: good
     land: 5
-    swim: null
   tags:
     - Familiar Species
 type: race

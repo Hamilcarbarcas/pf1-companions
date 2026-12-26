@@ -2,20 +2,17 @@ _id: trVS36T9U7hgszWa
 _key: '!items!trVS36T9U7hgszWa'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238970652
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
-  pf1-enhanced-links:
-    classFeatures:
-      - level: 7
-        uuid: Compendium.pf1-companions.companions.Item.5Xy5PSqQmWGPOnaU
+  pf1-enhanced-links: {}
 folder: tzdQkACkCVl00axp
 img: icons/magic/control/buff-strength-muscle-damage-orange.webp
 name: Brontotherium Advancement
@@ -23,14 +20,16 @@ ownership:
   default: 0
 sort: 5600000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
-  changes: []
-  contextNotes: []
   description:
     value: <p>Grants the brontotherium's 7th-level advancement when its companion class reaches level 7:</p><ul><li>Size Large</li><li>+2 natural armor</li><li>+8 Str, -2 Dex, +4 Con</li><li>Gains Powerful Charge (slam), Trample</li></ul>
+  links:
+    supplements:
+      - level: 7
+        uuid: Compendium.pf1-companions.companions.Item.5Xy5PSqQmWGPOnaU
   subType: archetype
 type: feat

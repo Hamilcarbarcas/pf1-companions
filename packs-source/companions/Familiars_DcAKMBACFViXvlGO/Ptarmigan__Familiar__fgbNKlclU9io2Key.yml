@@ -2,14 +2,14 @@ _id: fgbNKlclU9io2Key
 _key: '!items!fgbNKlclU9io2Key'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340747
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 6000000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: ZUlNhkAP
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: egKiOels
-      formula: '4'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: aEgZEX37
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: 9LyXRZdb
+    9LyXRZdb:
+      _id: 9LyXRZdb
       formula: '-9'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: I5rl9oYE
+    I5rl9oYE:
+      _id: I5rl9oYE
       formula: '4'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: RGxY7aqG
+    RGxY7aqG:
+      _id: RGxY7aqG
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    ZUlNhkAP:
+      _id: ZUlNhkAP
+      formula: '-8'
+      target: str
+      type: base
+    aEgZEX37:
+      _id: aEgZEX37
+      formula: '-3'
+      target: con
+      type: base
+    egKiOels:
+      _id: egKiOels
+      formula: '4'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d2)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Stealth checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -78,12 +69,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.RUM6Prk3nRWshso3
   size: tiny
   speeds:
-    burrow: null
-    climb: null
     fly: 40
     flyManeuverability: poor
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

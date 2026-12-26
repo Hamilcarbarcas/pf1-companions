@@ -2,14 +2,14 @@ _id: 0cvppHnAIKgDsHpw
 _key: '!items!0cvppHnAIKgDsHpw'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239055814
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,10 +21,10 @@ ownership:
   default: 0
 sort: 2900000
 system:
-  abilityType: na
-  changes: []
+  alignments: {}
   contextNotes:
-    - target: skill.per
+    PjgizQklLCBheajS:
+      target: skill.perception
       text: +3 sight-based and opposed Perception checks in bright light
   description:
     value: <p>Master gains a +3 bonus on sight-based and opposed Perception checks in bright light.</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>

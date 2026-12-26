@@ -2,14 +2,14 @@ _id: gSIrE0mczpgeaIzR
 _key: '!items!gSIrE0mczpgeaIzR'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340752
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 4400000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 1pc1ymg7
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: m8sfYAsS
-      formula: '4'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: CZxaWaRU
+    0nx6IAqM:
+      _id: 0nx6IAqM
       formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: m735MieD
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: md9yH0Ps
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 0nx6IAqM
-      formula: '3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: DM0fYvRf
+    1pc1ymg7:
+      _id: 1pc1ymg7
+      formula: '-5'
+      target: str
+      type: base
+    CZxaWaRU:
+      _id: CZxaWaRU
+      formula: '3'
+      target: con
+      type: base
+    DM0fYvRf:
+      _id: DM0fYvRf
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    m735MieD:
+      _id: m735MieD
+      formula: '-8'
+      target: int
+      type: base
+    m8sfYAsS:
+      _id: m8sfYAsS
+      formula: '4'
+      target: dex
+      type: base
+    md9yH0Ps:
+      _id: md9yH0Ps
+      formula: '3'
+      target: wis
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Escape Artist checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -83,11 +73,7 @@ system:
   size: tiny
   speeds:
     burrow: 5
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Familiar Species
 type: race

@@ -2,14 +2,14 @@ _id: QJUeIA02rUt6bSYm
 _key: '!items!QJUeIA02rUt6bSYm'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336755
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 27500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: 71yyO0b2
+    71yyO0b2:
+      _id: 71yyO0b2
       formula: '2'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: KOq5WuHZ
+    KOq5WuHZ:
+      _id: KOq5WuHZ
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: uzF2z35R
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: QT896K0f
+    QT896K0f:
+      _id: QT896K0f
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    uzF2z35R:
+      _id: uzF2z35R
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The salamander, giant's 4th-level advancement.</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: riy8mh9KNsYtatoz
 _key: '!items!riy8mh9KNsYtatoz'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343816
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 9500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: ZPgDkbTP
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: yGIPvk8x
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: oM3dfAJU
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: JSrKuOXZ
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 7ZBX9dV0
+    7ZBX9dV0:
+      _id: 7ZBX9dV0
       formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: fDFOh9Hf
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: cha
+    JSrKuOXZ:
+      _id: JSrKuOXZ
+      formula: '-8'
+      target: int
       type: base
-    - _id: JfRRI34W
+    JfRRI34W:
+      _id: JfRRI34W
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: xmn4SWWe
+    ZPgDkbTP:
+      _id: ZPgDkbTP
+      formula: '2'
+      target: str
+      type: base
+    fDFOh9Hf:
+      _id: fDFOh9Hf
+      formula: '-3'
+      target: cha
+      type: base
+    oM3dfAJU:
+      _id: oM3dfAJU
+      formula: '2'
+      target: con
+      type: base
+    xmn4SWWe:
+      _id: xmn4SWWe
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    yGIPvk8x:
+      _id: yGIPvk8x
+      formula: '5'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This dark-winged vulture has a wickedly hooked beak stained with bright red blood.</p><p><strong>Natural Attacks:</strong> bite (1d6)</p><p><strong>4th-Level Advancement:</strong> +2 Str, +2 Con.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -90,12 +79,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.7X9PnlrSEjDBGqOH
   size: sm
   speeds:
-    burrow: null
-    climb: null
     fly: 60
     flyManeuverability: average
     land: 10
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

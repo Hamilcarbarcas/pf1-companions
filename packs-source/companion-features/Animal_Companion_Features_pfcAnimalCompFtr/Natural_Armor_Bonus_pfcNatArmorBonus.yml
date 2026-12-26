@@ -2,14 +2,14 @@ _id: pfcNatArmorBonus
 _key: '!items!pfcNatArmorBonus'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345675
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcAnimalCompFtr
@@ -19,18 +19,16 @@ ownership:
   default: 0
 sort: 300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
   changes:
-    - _id: pfcNac01
+    pfcNac01:
+      _id: pfcNac01
       formula: floor(@class.level / 3) * 2
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: '<p>An improvement to the animal companion''s existing natural armor bonus: +[[floor(@class.level / 3) * 2]].</p>'
   subType: companion

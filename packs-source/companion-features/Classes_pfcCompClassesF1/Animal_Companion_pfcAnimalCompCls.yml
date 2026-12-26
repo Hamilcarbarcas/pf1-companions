@@ -2,14 +2,14 @@ _id: pfcAnimalCompCls
 _key: '!items!pfcAnimalCompCls'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239102979
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,21 +23,19 @@ sort: 100000
 system:
   bab: med
   classSkills:
-    acr: true
-    clm: true
-    fly: true
-    per: true
-    ste: true
-    swm: true
-  customHD: ceil((@item.level + 1) * 0.75)
+    - acr
+    - clm
+    - fly
+    - per
+    - ste
+    - swm
+  customHD: ''
   description:
     value: <p>An animal companion's abilities are determined by the master's level and its animal racial traits. They remain creatures of the animal type for purposes of determining which spells can affect them.</p><p><strong>Level</strong> is the master's effective level; PF1 Companions keeps it in step with the master. Hit Dice, base attack bonus, saves, skill ranks and feats follow the animal companion table from it.</p><h3>Skills</h3><p>Animal companions can have ranks in Acrobatics* (Dex), Climb* (Str), Escape Artist (Dex), Fly* (Dex), Intimidate (Cha), Perception* (Wis), Stealth* (Dex), Survival (Wis), and Swim* (Str). Skills marked * are class skills. An animal companion cannot have more ranks in a skill than it has Hit Dice; with Intelligence 3 or higher it can put ranks into any skill.</p><h3>Feats</h3><p>Animal companions select feats from the animal feat list; with Intelligence 3 or higher they can select any feat they are physically capable of using. They cannot select a feat requiring base attack bonus +1 until their second feat at 3 Hit Dice.</p>
   hd: 8
-  hp: 0
   level: 1
   links:
-    children: []
-    classAssociations:
+    supplements:
       - level: 1
         name: Link
         uuid: Compendium.pf1-companions.companion-features.Item.pfcLinkAnimComp0
@@ -65,6 +63,7 @@ system:
       - level: 15
         name: Improved Evasion
         uuid: Compendium.pf1-companions.companion-features.Item.pfcImpEvasionAnC
+  progression: animal
   savingThrows:
     fort:
       value: high

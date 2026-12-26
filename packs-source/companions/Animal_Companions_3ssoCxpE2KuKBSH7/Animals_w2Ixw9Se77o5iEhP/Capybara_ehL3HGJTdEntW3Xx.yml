@@ -2,14 +2,14 @@ _id: ehL3HGJTdEntW3Xx
 _key: '!items!ehL3HGJTdEntW3Xx'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339697
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 1900000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: SI0gotvt
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: dBXUFcQl
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: QiqGUvj8
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: VpSCH5oE
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: GEYcACib
+    GEYcACib:
+      _id: GEYcACib
       formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: IZyfxu3x
+    IZyfxu3x:
+      _id: IZyfxu3x
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: os9H5XIu
-      formula: '1'
-      operator: add
-      priority: 0
-      target: nac
+    QiqGUvj8:
+      _id: QiqGUvj8
+      formula: '2'
+      target: con
       type: base
-    - _id: aaKwCAs3
+    SI0gotvt:
+      _id: SI0gotvt
+      formula: '2'
+      target: str
+      type: base
+    VpSCH5oE:
+      _id: VpSCH5oE
+      formula: '-8'
+      target: int
+      type: base
+    aaKwCAs3:
+      _id: aaKwCAs3
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    dBXUFcQl:
+      _id: dBXUFcQl
+      formula: '5'
+      target: dex
+      type: base
+    os9H5XIu:
+      _id: os9H5XIu
+      formula: '1'
+      target: nac
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This large, brown-furred rodent is equally at home on land or in the water, and is often found near lakes and rivers.</p><p><strong>Natural Attacks:</strong> bite (1d6)</p><p><strong>4th-Level Advancement:</strong> +2 Str, +2 Con.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -88,10 +77,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.WemID64uCYIB9sF6
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
     swim: 20
   tags:

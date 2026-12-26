@@ -2,14 +2,14 @@ _id: hzOAvC5tY81PdRDu
 _key: '!items!hzOAvC5tY81PdRDu'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340760
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 29900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: s1XKnO6E
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: AUtO9mBI
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 99HknX2a
+    99HknX2a:
+      _id: 99HknX2a
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: hSrwfD5Q
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
+    AUtO9mBI:
+      _id: AUtO9mBI
+      formula: '4'
+      target: str
       type: untypedPerm
-    - _id: OBGzEAwI
+    OBGzEAwI:
+      _id: OBGzEAwI
       formula: '3'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    hSrwfD5Q:
+      _id: hSrwfD5Q
+      formula: '2'
+      target: con
+      type: untypedPerm
+    s1XKnO6E:
+      _id: s1XKnO6E
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The solifugid, giant's 4th-level advancement.</p><p><strong>Gains:</strong> Pounce, Rend (2 claws, 1d4)</p>
   subType: companion

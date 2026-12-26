@@ -2,14 +2,14 @@ _id: QPAdtpFZDdKJZMbN
 _key: '!items!QPAdtpFZDdKJZMbN'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336756
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 10500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: gEIcT7Cr
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: zpMyWNoV
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: IJF02mgX
+    IJF02mgX:
+      _id: IJF02mgX
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: jCQmU6bF
+    gEIcT7Cr:
+      _id: gEIcT7Cr
+      formula: '1'
+      target: size
+      type: untyped
+    jCQmU6bF:
+      _id: jCQmU6bF
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    zpMyWNoV:
+      _id: zpMyWNoV
+      formula: '2'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The deer, ringhorn's 4th-level advancement.</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: jJNat54GizCJty42
 _key: '!items!jJNat54GizCJty42'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238341777
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 10900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: hfyGHxVy
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: IXWWx5xf
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 8QcxeoJv
+    8QcxeoJv:
+      _id: 8QcxeoJv
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: DASyY6Wv
+    DASyY6Wv:
+      _id: DASyY6Wv
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: ZC9oSWf3
+    IXWWx5xf:
+      _id: IXWWx5xf
+      formula: '8'
+      target: str
+      type: untypedPerm
+    ZC9oSWf3:
+      _id: ZC9oSWf3
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    hfyGHxVy:
+      _id: hfyGHxVy
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The deinotherium's 7th-level advancement.</p><p><strong>Gains:</strong> Sweep, Trample</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: MjYS6wur6n6tARyd
 _key: '!items!MjYS6wur6n6tARyd'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335775
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,31 +19,27 @@ ownership:
   default: 0
 sort: 26500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: xqc0bbbN
+    IfMQA4sm:
+      _id: IfMQA4sm
       formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: IfMQA4sm
-      formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: qieN3pPy
+    qieN3pPy:
+      _id: qieN3pPy
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    xqc0bbbN:
+      _id: xqc0bbbN
+      formula: '2'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The ridge flier's 4th-level advancement.</p>
   subType: companion

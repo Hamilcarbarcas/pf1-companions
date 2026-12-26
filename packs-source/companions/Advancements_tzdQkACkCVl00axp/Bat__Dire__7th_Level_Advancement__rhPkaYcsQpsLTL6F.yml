@@ -2,14 +2,14 @@ _id: rhPkaYcsQpsLTL6F
 _key: '!items!rhPkaYcsQpsLTL6F'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343815
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 3500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: WX5YstAC
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: QTeORmQ1
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: nt4Y5U0c
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: TXPU5QV4
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: 5ecDsp3h
+    5ecDsp3h:
+      _id: 5ecDsp3h
       formula: '3'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    QTeORmQ1:
+      _id: QTeORmQ1
+      formula: '8'
+      target: str
+      type: untypedPerm
+    TXPU5QV4:
+      _id: TXPU5QV4
+      formula: '4'
+      target: con
+      type: untypedPerm
+    WX5YstAC:
+      _id: WX5YstAC
+      formula: '1'
+      target: size
+      type: untyped
+    nt4Y5U0c:
+      _id: nt4Y5U0c
+      formula: '-2'
+      target: dex
+      type: untypedPerm
   description:
     value: <p>The bat, dire's 7th-level advancement.</p>
   subType: companion

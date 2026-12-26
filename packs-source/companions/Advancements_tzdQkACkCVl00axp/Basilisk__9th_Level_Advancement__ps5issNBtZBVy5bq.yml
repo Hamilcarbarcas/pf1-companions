@@ -2,14 +2,14 @@ _id: ps5issNBtZBVy5bq
 _key: '!items!ps5issNBtZBVy5bq'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342798
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,31 +19,27 @@ ownership:
   default: 0
 sort: 3300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: RXZX4Sad
+    8Bit4bbq:
+      _id: 8Bit4bbq
       formula: '4'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: 8Bit4bbq
-      formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: w6EU9FrQ
+    RXZX4Sad:
+      _id: RXZX4Sad
+      formula: '4'
+      target: dex
+      type: untypedPerm
+    w6EU9FrQ:
+      _id: w6EU9FrQ
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: <p>The basilisk's 9th-level advancement.</p>
   subType: companion

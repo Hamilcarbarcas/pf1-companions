@@ -2,14 +2,14 @@ _id: Znr3a68RUOqZ8XZd
 _key: '!items!Znr3a68RUOqZ8XZd'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338665
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 5200000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: EE6E1XFM
+    EE6E1XFM:
+      _id: EE6E1XFM
       formula: '1'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: kZ2gVNF5
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: YAykMzrY
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: u17ZHL6y
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: pJi0Xzar
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: Vf5jgx7W
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: QbFEJXu3
+    QbFEJXu3:
+      _id: QbFEJXu3
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    Vf5jgx7W:
+      _id: Vf5jgx7W
+      formula: '-1'
+      target: cha
+      type: base
+    YAykMzrY:
+      _id: YAykMzrY
+      formula: '2'
+      target: con
+      type: base
+    kZ2gVNF5:
+      _id: kZ2gVNF5
+      formula: '6'
+      target: dex
+      type: base
+    pJi0Xzar:
+      _id: pJi0Xzar
+      formula: '3'
+      target: wis
+      type: base
+    u17ZHL6y:
+      _id: u17ZHL6y
+      formula: '-8'
+      target: int
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>While some value it for its hair, the llama makes a fine animal companion as well, and it has traditionally been used as a beast of burden in mountainous regions.</p><p><strong>Natural Attacks:</strong> bite (1d4)</p><p><strong>4th-Level Advancement:</strong> size Medium; +4 Str, -2 Dex, +4 Con.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -82,12 +72,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.MubHSusNQoTvFgxx
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 40
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

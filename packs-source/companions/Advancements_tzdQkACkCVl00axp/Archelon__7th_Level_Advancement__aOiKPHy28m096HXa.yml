@@ -2,14 +2,14 @@ _id: aOiKPHy28m096HXa
 _key: '!items!aOiKPHy28m096HXa'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338668
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 1500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: q2PtFAZd
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: BPJScH4U
+    BPJScH4U:
+      _id: BPJScH4U
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: pys2lVRs
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: cJMY93ah
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: Pg5pbwp7
+    Pg5pbwp7:
+      _id: Pg5pbwp7
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    cJMY93ah:
+      _id: cJMY93ah
+      formula: '4'
+      target: con
+      type: untypedPerm
+    pys2lVRs:
+      _id: pys2lVRs
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    q2PtFAZd:
+      _id: q2PtFAZd
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The archelon's 7th-level advancement.</p>
   subType: companion

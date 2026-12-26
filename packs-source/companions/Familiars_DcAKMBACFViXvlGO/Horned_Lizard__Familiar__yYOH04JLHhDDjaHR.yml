@@ -2,14 +2,14 @@ _id: yYOH04JLHhDDjaHR
 _key: '!items!yYOH04JLHhDDjaHR'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344848
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,69 +23,54 @@ ownership:
 sort: 3100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: m4RRjH0Y
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: InfaOFkx
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: Bc506dnQ
+    Bc506dnQ:
+      _id: Bc506dnQ
       formula: '-2'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: De3nNcJ9
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: CRhrmGkz
+    CRhrmGkz:
+      _id: CRhrmGkz
       formula: '-7'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: zJ17kyOx
-      formula: '1'
-      operator: add
-      priority: 0
-      target: nac
+    De3nNcJ9:
+      _id: De3nNcJ9
+      formula: '-9'
+      target: int
       type: base
-    - _id: dAmkwftZ
+    InfaOFkx:
+      _id: InfaOFkx
+      formula: '2'
+      target: dex
+      type: base
+    dAmkwftZ:
+      _id: dAmkwftZ
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    m4RRjH0Y:
+      _id: m4RRjH0Y
+      formula: '-9'
+      target: str
+      type: base
+    zJ17kyOx:
+      _id: zJ17kyOx
+      formula: '1'
+      target: nac
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves</p>
   links:
-    children: []
     supplements:
       - name: Horned Lizard Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.pbfc3IYwhUqSSZD8
   size: dim
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

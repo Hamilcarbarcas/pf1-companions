@@ -2,14 +2,14 @@ _id: XOhEr4HeW7DvsaHK
 _key: '!items!XOhEr4HeW7DvsaHK'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338657
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 1000000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: sAmSCkVT
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: wCi5Lw87
-      formula: '4'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: QR4BQwi9
+    4n8rj16d:
+      _id: 4n8rj16d
       formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: auj7p883
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 4n8rj16d
-      formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: ekl5g5X1
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: Ie0ZSDxf
+    Ie0ZSDxf:
+      _id: Ie0ZSDxf
       formula: '4'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: ZamZjTef
+    QR4BQwi9:
+      _id: QR4BQwi9
+      formula: '3'
+      target: con
+      type: base
+    ZamZjTef:
+      _id: ZamZjTef
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    auj7p883:
+      _id: auj7p883
+      formula: '-8'
+      target: int
+      type: base
+    ekl5g5X1:
+      _id: ekl5g5X1
+      formula: '-7'
+      target: cha
+      type: base
+    sAmSCkVT:
+      _id: sAmSCkVT
+      formula: '2'
+      target: str
+      type: base
+    wCi5Lw87:
+      _id: wCi5Lw87
+      formula: '4'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This huge, rather slow-moving and slothlike creature has long, clawed forelimbs and short rear legs.</p><p><strong>Natural Attacks:</strong> 2 claws (1d4)</p><p><strong>7th-Level Advancement:</strong> size Large; +2 natural armor; +8 Str, -2 Dex, +4 Con; Rend (2 claws, 1d6).</p>
   links:
-    children: []
     supplements:
       - name: Claw
         uuid: Compendium.astora-mod.combat-items.Item.sBUmg9SWqtmcxnuA
@@ -88,12 +77,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.Xs3yjQHkqLMba8o0
   size: med
   speeds:
-    burrow: null
     climb: 30
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Dinosaur

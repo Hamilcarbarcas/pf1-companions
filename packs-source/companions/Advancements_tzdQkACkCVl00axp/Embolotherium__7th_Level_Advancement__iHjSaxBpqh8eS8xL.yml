@@ -2,14 +2,14 @@ _id: iHjSaxBpqh8eS8xL
 _key: '!items!iHjSaxBpqh8eS8xL'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238341771
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 13100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: 349qjuaP
+    349qjuaP:
+      _id: 349qjuaP
       formula: '1'
-      operator: add
-      priority: 0
       target: size
       type: untyped
-    - _id: GHv7Us6g
+    GHv7Us6g:
+      _id: GHv7Us6g
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: pRb5Rz53
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: dlB2kSxe
+    dlB2kSxe:
+      _id: dlB2kSxe
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: jfnIls32
+    jfnIls32:
+      _id: jfnIls32
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    pRb5Rz53:
+      _id: pRb5Rz53
+      formula: '-2'
+      target: dex
+      type: untypedPerm
   description:
     value: <p>The embolotherium's 7th-level advancement.</p><p><strong>Gains:</strong> Trample</p>
   subType: companion

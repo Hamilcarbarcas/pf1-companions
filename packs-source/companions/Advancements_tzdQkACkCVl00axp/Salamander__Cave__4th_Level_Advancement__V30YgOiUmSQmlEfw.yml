@@ -2,14 +2,14 @@ _id: V30YgOiUmSQmlEfw
 _key: '!items!V30YgOiUmSQmlEfw'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238337704
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,25 +19,22 @@ ownership:
   default: 0
 sort: 27300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: t4L05tmp
+    aq8obsvX:
+      _id: aq8obsvX
       formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: aq8obsvX
-      formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    t4L05tmp:
+      _id: t4L05tmp
+      formula: '2'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The salamander, cave's 4th-level advancement.</p><p><strong>Gains:</strong> Combat Trained</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: 5Xy5PSqQmWGPOnaU
 _key: '!items!5Xy5PSqQmWGPOnaU'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238331742
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 5500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: itiSHGgA
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 8G0AvjOT
+    8G0AvjOT:
+      _id: 8G0AvjOT
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: sFNpkmRK
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: IWpRCCqo
+    IWpRCCqo:
+      _id: IWpRCCqo
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: fl2ZbhPN
+    fl2ZbhPN:
+      _id: fl2ZbhPN
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    itiSHGgA:
+      _id: itiSHGgA
+      formula: '1'
+      target: size
+      type: untyped
+    sFNpkmRK:
+      _id: sFNpkmRK
+      formula: '-2'
+      target: dex
+      type: untypedPerm
   description:
     value: <p>The brontotherium's 7th-level advancement.</p><p><strong>Gains:</strong> Powerful Charge (slam), Trample</p>
   subType: companion

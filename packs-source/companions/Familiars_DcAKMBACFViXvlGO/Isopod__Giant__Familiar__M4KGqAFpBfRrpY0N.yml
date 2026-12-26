@@ -2,14 +2,14 @@ _id: M4KGqAFpBfRrpY0N
 _key: '!items!M4KGqAFpBfRrpY0N'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335771
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 3300000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: ODZYrmjC
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: iRakB3lP
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: W4t7YBPs
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: abcQ4uT6
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: FEALJLhl
-      formula: '3'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: 9L5jUsT2
+    9L5jUsT2:
+      _id: 9L5jUsT2
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    FEALJLhl:
+      _id: FEALJLhl
+      formula: '3'
+      target: nac
+      type: base
+    ODZYrmjC:
+      _id: ODZYrmjC
+      formula: '-5'
+      target: str
+      type: base
+    W4t7YBPs:
+      _id: W4t7YBPs
+      formula: '4'
+      target: con
+      type: base
+    abcQ4uT6:
+      _id: abcQ4uT6
+      formula: '-8'
+      target: cha
+      type: base
+    iRakB3lP:
+      _id: iRakB3lP
+      formula: '-1'
+      target: dex
+      type: base
   creatureTypes:
     - vermin
   description:
     value: '<p><strong>Natural Attacks:</strong> bite (1d3)</p><p><em>Mindless: no Intelligence score (set Intelligence to blank on the actor).</em></p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Reflex saves</p>'
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,10 +67,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.B7lUlm4cgilfiBuZ
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
     swim: 10
   tags:

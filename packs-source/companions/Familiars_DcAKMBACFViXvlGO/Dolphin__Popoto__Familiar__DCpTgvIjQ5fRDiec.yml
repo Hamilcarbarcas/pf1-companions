@@ -2,14 +2,14 @@ _id: DCpTgvIjQ5fRDiec
 _key: '!items!DCpTgvIjQ5fRDiec'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333749
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 1600000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: GlZn0kRD
+    GlZn0kRD:
+      _id: GlZn0kRD
       formula: '-2'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: t3JVCgIx
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: Zt2wGXGA
+    Q94298vF:
+      _id: Q94298vF
       formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: UUgRr9SB
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: fcQc2x0M
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: lKl5jiTZ
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: Q94298vF
-      formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: SrqLzcld
+    SrqLzcld:
+      _id: SrqLzcld
       formula: '30'
-      operator: add
-      priority: 0
       target: sensebse
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    UUgRr9SB:
+      _id: UUgRr9SB
+      formula: '-8'
+      target: int
+      type: base
+    Zt2wGXGA:
+      _id: Zt2wGXGA
+      formula: '1'
+      target: con
+      type: base
+    fcQc2x0M:
+      _id: fcQc2x0M
+      formula: '3'
+      target: wis
+      type: base
+    lKl5jiTZ:
+      _id: lKl5jiTZ
+      formula: '-4'
+      target: cha
+      type: base
+    t3JVCgIx:
+      _id: t3JVCgIx
+      formula: '7'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> slam (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Swim checks</p>
   links:
-    children: []
     supplements:
       - name: Slam
         uuid: Compendium.astora-mod.combat-items.Item.wnU54KDe7dLaJJMc
@@ -88,10 +77,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.blUL6A1A8TSWEmG3
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 60
     swim: 60
   tags:

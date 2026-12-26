@@ -2,14 +2,14 @@ _id: 7MT9L84aDBgaboL2
 _key: '!items!7MT9L84aDBgaboL2'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238331752
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 21100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: ujj3BU3P
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: KeWR4rQa
+    KeWR4rQa:
+      _id: KeWR4rQa
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: tuj23iu6
+    mJVPOjoa:
+      _id: mJVPOjoa
       formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: mJVPOjoa
-      formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    tuj23iu6:
+      _id: tuj23iu6
+      formula: '2'
+      target: con
+      type: untypedPerm
+    ujj3BU3P:
+      _id: ujj3BU3P
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The moa's 7th-level advancement.</p>
   subType: companion

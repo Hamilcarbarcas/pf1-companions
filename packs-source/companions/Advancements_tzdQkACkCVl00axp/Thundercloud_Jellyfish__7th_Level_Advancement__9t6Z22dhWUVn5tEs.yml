@@ -2,14 +2,14 @@ _id: 9t6Z22dhWUVn5tEs
 _key: '!items!9t6Z22dhWUVn5tEs'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332745
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 32300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: LA3KmqBb
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: Kr6r5J1O
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: GZAKs3xN
+    GZAKs3xN:
+      _id: GZAKs3xN
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: aBcokUvh
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
+    Kr6r5J1O:
+      _id: Kr6r5J1O
+      formula: '8'
+      target: str
       type: untypedPerm
-    - _id: ME0naoV3
+    LA3KmqBb:
+      _id: LA3KmqBb
+      formula: '1'
+      target: size
+      type: untyped
+    ME0naoV3:
+      _id: ME0naoV3
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    aBcokUvh:
+      _id: aBcokUvh
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The thundercloud jellyfish's 7th-level advancement.</p>
   subType: companion

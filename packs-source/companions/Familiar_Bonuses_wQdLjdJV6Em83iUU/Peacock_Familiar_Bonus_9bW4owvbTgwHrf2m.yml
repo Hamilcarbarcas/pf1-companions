@@ -2,14 +2,14 @@ _id: 9bW4owvbTgwHrf2m
 _key: '!items!9bW4owvbTgwHrf2m'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239055815
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,15 +21,13 @@ ownership:
   default: 0
 sort: 5300000
 system:
-  abilityType: na
+  alignments: {}
   changes:
-    - _id: 9bW4owvb
+    9bW4owvb:
+      _id: 9bW4owvb
       formula: '3'
-      operator: add
-      priority: 0
-      target: skill.int
+      target: skill.intimidate
       type: untyped
-  contextNotes: []
   description:
     value: <p>Master gains a +3 bonus on Intimidate checks.</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>
   disabled: true

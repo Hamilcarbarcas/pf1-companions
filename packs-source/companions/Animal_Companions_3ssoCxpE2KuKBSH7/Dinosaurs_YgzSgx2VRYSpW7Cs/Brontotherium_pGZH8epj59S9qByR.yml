@@ -2,14 +2,14 @@ _id: pGZH8epj59S9qByR
 _key: '!items!pGZH8epj59S9qByR'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342797
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 800000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: jjCQauYi
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: rmpPEVLR
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: WFKkMwr3
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: WJrvwEyi
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 2ECofflF
+    2ECofflF:
+      _id: 2ECofflF
       formula: '7'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: XHNeq1d3
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: 7XgYHnVh
+    7XgYHnVh:
+      _id: 7XgYHnVh
       formula: '8'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: yGa1xW4U
+    WFKkMwr3:
+      _id: WFKkMwr3
+      formula: '2'
+      target: con
+      type: base
+    WJrvwEyi:
+      _id: WJrvwEyi
+      formula: '-8'
+      target: int
+      type: base
+    XHNeq1d3:
+      _id: XHNeq1d3
+      formula: '-3'
+      target: cha
+      type: base
+    jjCQauYi:
+      _id: jjCQauYi
+      formula: '2'
+      target: str
+      type: base
+    rmpPEVLR:
+      _id: rmpPEVLR
+      formula: '5'
+      target: dex
+      type: base
+    yGa1xW4U:
+      _id: yGa1xW4U
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: <p>This stocky quadruped’s lowered head puts its intimidating Y-shaped horn on full display.</p><p><strong>Natural Attacks:</strong> slam (1d8)</p><p><strong>7th-Level Advancement:</strong> size Large; +2 natural armor; +8 Str, -2 Dex, +4 Con; Powerful Charge (slam), Trample.</p>
   links:
-    children: []
     supplements:
       - name: Slam
         uuid: Compendium.astora-mod.combat-items.Item.wnU54KDe7dLaJJMc
@@ -90,12 +79,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.trVS36T9U7hgszWa
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 40
-    swim: null
   tags:
     - Animal Companion Species
     - Dinosaur

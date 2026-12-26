@@ -2,14 +2,14 @@ _id: sUc1OOXqZQRi6uRh
 _key: '!items!sUc1OOXqZQRi6uRh'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343820
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,46 +23,38 @@ ownership:
 sort: 4500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: ZNs6E77e
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: W9KKkmjn
-      formula: '1'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: HTyFzRwL
+    HTyFzRwL:
+      _id: HTyFzRwL
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: base
-    - _id: un3YhdV7
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: IWilwk7N
+    IWilwk7N:
+      _id: IWilwk7N
       formula: '-3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    W9KKkmjn:
+      _id: W9KKkmjn
+      formula: '1'
+      target: dex
+      type: base
+    ZNs6E77e:
+      _id: ZNs6E77e
+      formula: '-5'
+      target: str
+      type: base
+    un3YhdV7:
+      _id: un3YhdV7
+      formula: '-8'
+      target: int
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> claw (1d2)</p><p><strong>Special Qualities:</strong> Hold Breath</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on smell-, taste-, and touch-based Perception checks</p>
   links:
-    children: []
     supplements:
       - name: Claw
         uuid: Compendium.astora-mod.combat-items.Item.sBUmg9SWqtmcxnuA
@@ -73,11 +65,7 @@ system:
   size: tiny
   speeds:
     burrow: 10
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

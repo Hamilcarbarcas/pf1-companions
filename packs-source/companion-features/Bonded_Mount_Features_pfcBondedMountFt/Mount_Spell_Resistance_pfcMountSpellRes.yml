@@ -2,14 +2,14 @@ _id: pfcMountSpellRes
 _key: '!items!pfcMountSpellRes'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345674
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcBondedMountFt
@@ -19,18 +19,18 @@ ownership:
   default: 0
 sort: 200000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Bonded Mount
   changes:
-    - _id: pfcSR1501
+    pfcSR1501:
+      _id: pfcSR1501
       formula: max(@attributes.sr.total, @class.level + 11)
       operator: set
       priority: -100
       target: spellResist
       type: untyped
-  contextNotes: []
   description:
     value: <p>The mount gains spell resistance equal to the paladin's level + 11 ([[@class.level + 11]]).</p>
   subType: companion

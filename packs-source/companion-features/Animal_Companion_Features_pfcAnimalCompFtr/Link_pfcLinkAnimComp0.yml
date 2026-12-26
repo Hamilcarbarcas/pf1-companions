@@ -2,14 +2,14 @@ _id: pfcLinkAnimComp0
 _key: '!items!pfcLinkAnimComp0'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345672
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcAnimalCompFtr
@@ -20,11 +20,10 @@ ownership:
 sort: 100000
 system:
   abilityType: ex
+  alignments: {}
   associations:
     classes:
       - Animal Companion
-  changes: []
-  contextNotes: []
   description:
     value: <p>The master can handle their animal companion as a free action, or push it as a move action, even without ranks in the Handle Animal skill. The master gains a +4 circumstance bonus on all wild empathy checks and Handle Animal checks made regarding an animal companion.</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: I87t2bDcou90VuU8
 _key: '!items!I87t2bDcou90VuU8'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334761
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 3500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: mYqPmoUQ
-      formula: '1'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: 6aGyLfEj
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: ee2YOAbv
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: 6Xsbp8TH
+    6Xsbp8TH:
+      _id: 6Xsbp8TH
       formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: XnDiTA7P
-      formula: '1'
-      operator: add
-      priority: 0
-      target: wis
+    6aGyLfEj:
+      _id: 6aGyLfEj
+      formula: '5'
+      target: dex
       type: base
-    - _id: dlCjuSwW
-      formula: '-6'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: cOlQEief
-      formula: '2'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: Br8s3KPo
+    Br8s3KPo:
+      _id: Br8s3KPo
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    XnDiTA7P:
+      _id: XnDiTA7P
+      formula: '1'
+      target: wis
+      type: base
+    cOlQEief:
+      _id: cOlQEief
+      formula: '2'
+      target: nac
+      type: base
+    dlCjuSwW:
+      _id: dlCjuSwW
+      formula: '-6'
+      target: cha
+      type: base
+    ee2YOAbv:
+      _id: ee2YOAbv
+      formula: '2'
+      target: con
+      type: base
+    mYqPmoUQ:
+      _id: mYqPmoUQ
+      formula: '1'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>The eohippus is a small, primeval ancestor of the modern horse. It has three-toed feet rather than hooves.</p><p><strong>Natural Attacks:</strong> bite (1d4)</p><p><strong>4th-Level Advancement:</strong> +2 Dex, +2 Con.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -88,12 +77,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.ydk1kh444AFlk5iq
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 40
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

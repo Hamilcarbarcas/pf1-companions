@@ -2,14 +2,14 @@ _id: ZHjkmgz8NqNL1jrE
 _key: '!items!ZHjkmgz8NqNL1jrE'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338663
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 8500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: rFoFMFjp
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: Ua0JWOn7
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 1vUNdfjj
+    1vUNdfjj:
+      _id: 1vUNdfjj
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: jqYwB7gO
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: Q5gYHB9D
+    Q5gYHB9D:
+      _id: Q5gYHB9D
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    Ua0JWOn7:
+      _id: Ua0JWOn7
+      formula: '8'
+      target: str
+      type: untypedPerm
+    jqYwB7gO:
+      _id: jqYwB7gO
+      formula: '4'
+      target: con
+      type: untypedPerm
+    rFoFMFjp:
+      _id: rFoFMFjp
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The chalicotherium's 7th-level advancement.</p><p><strong>Gains:</strong> Rend (2 claws, 1d6)</p>
   subType: companion

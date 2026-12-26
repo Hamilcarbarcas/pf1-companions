@@ -2,14 +2,14 @@ _id: RWuAaTKpnnIh2KtG
 _key: '!items!RWuAaTKpnnIh2KtG'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336762
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 31700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: xYlzo2g6
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: TSqb8kW1
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: BKhbl7mg
+    BKhbl7mg:
+      _id: BKhbl7mg
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: d9Hiq7FL
+    TSqb8kW1:
+      _id: TSqb8kW1
+      formula: '2'
+      target: str
+      type: untypedPerm
+    d9Hiq7FL:
+      _id: d9Hiq7FL
       formula: '4'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    xYlzo2g6:
+      _id: xYlzo2g6
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The sun falcon's 9th-level advancement.</p><p><strong>Gains:</strong> Breath Weapon (upgraded), Burn (1d6)</p>
   subType: companion

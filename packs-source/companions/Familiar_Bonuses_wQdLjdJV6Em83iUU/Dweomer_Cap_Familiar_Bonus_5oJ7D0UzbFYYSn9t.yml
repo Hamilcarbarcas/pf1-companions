@@ -2,14 +2,14 @@ _id: 5oJ7D0UzbFYYSn9t
 _key: '!items!5oJ7D0UzbFYYSn9t'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239055815
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,10 +21,10 @@ ownership:
   default: 0
 sort: 1900000
 system:
-  abilityType: na
-  changes: []
+  alignments: {}
   contextNotes:
-    - target: skill.spl
+    p3UhzsBKXoaMDy46:
+      target: skill.spellcraft
       text: +3 Spellcraft checks to identify magic items
   description:
     value: <p>Master gains a +3 bonus on Spellcraft checks to identify magic items.</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>

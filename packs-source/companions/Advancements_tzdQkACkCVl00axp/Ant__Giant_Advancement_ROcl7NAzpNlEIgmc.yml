@@ -2,20 +2,17 @@ _id: ROcl7NAzpNlEIgmc
 _key: '!items!ROcl7NAzpNlEIgmc'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238968669
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
-  pf1-enhanced-links:
-    classFeatures:
-      - level: 4
-        uuid: Compendium.pf1-companions.companions.Item.0Er8YCD5IG8bNaGJ
+  pf1-enhanced-links: {}
 folder: tzdQkACkCVl00axp
 img: icons/magic/control/buff-strength-muscle-damage-orange.webp
 name: Ant, Giant Advancement
@@ -23,14 +20,16 @@ ownership:
   default: 0
 sort: 800000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
-  changes: []
-  contextNotes: []
   description:
     value: '<p>Grants the ant, giant''s 4th-level advancement when its companion class reaches level 4:</p><ul><li>Size Medium</li><li>+4 Str, -2 Dex, +2 Con</li><li>New attacks: sting (1d4 plus poison)</li><li>Gains Poison</li></ul>'
+  links:
+    supplements:
+      - level: 4
+        uuid: Compendium.pf1-companions.companions.Item.0Er8YCD5IG8bNaGJ
   subType: archetype
 type: feat

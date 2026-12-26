@@ -2,14 +2,14 @@ _id: KRHZtR5a7ufcdtrw
 _key: '!items!KRHZtR5a7ufcdtrw'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334770
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 7500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: wDUL1pOT
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: B58Dkq5x
+    B58Dkq5x:
+      _id: B58Dkq5x
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: IfcvJMHr
+    IfcvJMHr:
+      _id: IfcvJMHr
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: MvwL3fNe
+    MvwL3fNe:
+      _id: MvwL3fNe
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    wDUL1pOT:
+      _id: wDUL1pOT
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The cat, small's 4th-level advancement.</p><p><strong>Gains:</strong> Sprint</p>
   subType: companion

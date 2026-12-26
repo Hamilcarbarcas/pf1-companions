@@ -2,14 +2,14 @@ _id: p3RyqrsYIAj8kv0a
 _key: '!items!p3RyqrsYIAj8kv0a'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342796
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 8300000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: XW3OHukv
-      formula: '5'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: YyZfIE9L
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: rWnydrcy
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: AM02RxHH
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: alK8zKop
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 1SaeO14R
+    1SaeO14R:
+      _id: 1SaeO14R
       formula: '-8'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: BfbqxeNL
+    AM02RxHH:
+      _id: AM02RxHH
+      formula: '-9'
+      target: int
+      type: base
+    BfbqxeNL:
+      _id: BfbqxeNL
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: e3l1cA0f
+    XW3OHukv:
+      _id: XW3OHukv
+      formula: '5'
+      target: str
+      type: base
+    YyZfIE9L:
+      _id: YyZfIE9L
+      formula: '7'
+      target: dex
+      type: base
+    alK8zKop:
+      _id: alK8zKop
+      formula: '2'
+      target: wis
+      type: base
+    e3l1cA0f:
+      _id: e3l1cA0f
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    rWnydrcy:
+      _id: rWnydrcy
+      formula: '3'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This large snake has a thick, muscular body and dull green scales decorated with dirty brown stripes.</p><p><strong>Natural Attacks:</strong> bite (1d3 plus grab)</p><p><strong>Special Attacks:</strong> Grab</p><p><strong>4th-Level Advancement:</strong> size Large; +1 natural armor; +8 Str, -2 Dex, +4 Con; Constrict 1d4.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -90,10 +79,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.NpTTYV13AKYDJjmk
   size: med
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
     swim: 20
   tags:

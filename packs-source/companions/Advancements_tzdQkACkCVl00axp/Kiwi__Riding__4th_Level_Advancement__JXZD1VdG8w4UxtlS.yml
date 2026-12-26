@@ -2,14 +2,14 @@ _id: JXZD1VdG8w4UxtlS
 _key: '!items!JXZD1VdG8w4UxtlS'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334767
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,25 +19,22 @@ ownership:
   default: 0
 sort: 18700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: xeIHZS4v
+    4Pqb4ZTS:
+      _id: 4Pqb4ZTS
       formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 4Pqb4ZTS
-      formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    xeIHZS4v:
+      _id: xeIHZS4v
+      formula: '2'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The kiwi, riding's 4th-level advancement.</p><p><strong>Gains:</strong> Combat Trained</p>
   subType: companion

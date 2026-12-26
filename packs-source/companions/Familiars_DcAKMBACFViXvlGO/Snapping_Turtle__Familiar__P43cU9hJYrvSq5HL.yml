@@ -2,14 +2,14 @@ _id: P43cU9hJYrvSq5HL
 _key: '!items!P43cU9hJYrvSq5HL'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335788
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 8000000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: v0mXpJiu
-      formula: '-6'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: 1UNv12BS
+    1UNv12BS:
+      _id: 1UNv12BS
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: vQPKwzCP
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: tx9KJw1Z
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: JQ5TlX1W
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: JkejzbLU
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: 49R9te2G
+    49R9te2G:
+      _id: 49R9te2G
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: n6z26XPu
+    JQ5TlX1W:
+      _id: JQ5TlX1W
+      formula: '3'
+      target: wis
+      type: base
+    JkejzbLU:
+      _id: JkejzbLU
+      formula: '-4'
+      target: cha
+      type: base
+    n6z26XPu:
+      _id: n6z26XPu
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    tx9KJw1Z:
+      _id: tx9KJw1Z
+      formula: '-9'
+      target: int
+      type: base
+    v0mXpJiu:
+      _id: v0mXpJiu
+      formula: '-6'
+      target: str
+      type: base
+    vQPKwzCP:
+      _id: vQPKwzCP
+      formula: '3'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Special Qualities:</strong> Hold Breath, Shell</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -88,10 +77,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.jMKCPVXXJALm1YBR
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 10
     swim: 20
   tags:

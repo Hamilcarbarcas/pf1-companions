@@ -2,14 +2,14 @@ _id: 5FoBW1GWnQhIJCCv
 _key: '!items!5FoBW1GWnQhIJCCv'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238331741
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 5900000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: T90qB5Pc
-      formula: '3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: PlDnh9N0
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: ZhRAio1A
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: dunPOM60
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: lESVsJfX
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: Oud0ZQ0f
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: mbTyj3uZ
-      formula: '1'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: IyUxBTDU
+    IyUxBTDU:
+      _id: IyUxBTDU
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    Oud0ZQ0f:
+      _id: Oud0ZQ0f
+      formula: '-4'
+      target: cha
+      type: base
+    PlDnh9N0:
+      _id: PlDnh9N0
+      formula: '7'
+      target: dex
+      type: base
+    T90qB5Pc:
+      _id: T90qB5Pc
+      formula: '3'
+      target: str
+      type: base
+    ZhRAio1A:
+      _id: ZhRAio1A
+      formula: '2'
+      target: con
+      type: base
+    dunPOM60:
+      _id: dunPOM60
+      formula: '-8'
+      target: int
+      type: base
+    lESVsJfX:
+      _id: lESVsJfX
+      formula: '2'
+      target: wis
+      type: base
+    mbTyj3uZ:
+      _id: mbTyj3uZ
+      formula: '1'
+      target: nac
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This immense lizard moves with a slow but relentless gait. Its feet end in large talons, and ropes of drool hang from its toothy maw.</p><p><strong>Natural Attacks:</strong> bite (1d6 plus grab)</p><p><strong>Special Attacks:</strong> Grab</p><p><strong>7th-Level Advancement:</strong> size Medium; +2 natural armor; +4 Str, -2 Dex, +4 Con; Poison.</p><p>Poison (Ex):</p><p>Injury, DC = 10 + 1/2 HD + Constitution modifier, 1/hour for 6 hours, Mild Dexterity, 1 save to cure</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -90,10 +79,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.kKn85ClDugAGnyFE
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
     swim: 30
   tags:

@@ -2,14 +2,14 @@ _id: OaAgD9fgZhxjwRQ5
 _key: '!items!OaAgD9fgZhxjwRQ5'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335785
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -27,58 +27,47 @@ ownership:
   default: 0
 sort: 1000000
 system:
-  changeFlags: {}
   changes:
-    - _id: 1u7oTqDJ
+    1u7oTqDJ:
+      _id: 1u7oTqDJ
       formula: '-4'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: VPGodv9e
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: tUE36CHT
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: opKFGR39
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: NerS0C0q
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: EygXlaCl
-      formula: '2'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: 2OsdLOD5
+    2OsdLOD5:
+      _id: 2OsdLOD5
       formula: '60'
-      operator: add
-      priority: 0
       target: sensebs
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    EygXlaCl:
+      _id: EygXlaCl
+      formula: '2'
+      target: nac
+      type: base
+    NerS0C0q:
+      _id: NerS0C0q
+      formula: '-9'
+      target: cha
+      type: base
+    VPGodv9e:
+      _id: VPGodv9e
+      formula: '2'
+      target: dex
+      type: base
+    opKFGR39:
+      _id: opKFGR39
+      formula: '2'
+      target: wis
+      type: base
+    tUE36CHT:
+      _id: tUE36CHT
+      formula: '4'
+      target: con
+      type: base
   creatureTypes:
     - magicalBeast
   description:
     value: '<p><strong>Natural Attacks:</strong> shocking tentacle (1d6 plus paralysis)</p><p><strong>Special Qualities:</strong> Blind, Amorphous, Damage Reduction 10/Slashing or Piercing, Cannot be Tripped</p><p><strong>Special Attacks:</strong> Shocking Tentacles, Paralysis</p><p><em>Mindless: no Intelligence score (set Intelligence to blank on the actor).</em></p><p><strong>7th-Level Advancement:</strong> size Large; +2 natural armor; +8 Str, -2 Dex, +4 Con.</p><p>Shocking Tentacles (Ex):</p><p>A thundercloud jellyfish’s arms deliver electricity damage and a Paralysis effect with a melee Touch Attack. The creature’s Strength modifier is used for the attack roll but is not added to damage. Additionally, when large size, the arms have a 10-foot reach. The arms are unable to Grapple unless the target creature is 3 size categories smaller than the thundercloud Jellyfish. The arms are predominantly for bringing plant material to the mouth within the bell, not for picking up or wrapping around larger foes.</p>'
   links:
-    children: []
     supplements:
       - name: Tentacle
         uuid: Compendium.astora-mod.combat-items.Item.ccqsxfkXDtV1teZM
@@ -88,12 +77,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.2DS8Wpxj9ZV65On0
   size: med
   speeds:
-    burrow: null
-    climb: null
     fly: 20
     flyManeuverability: perfect
-    land: null
-    swim: null
   tags:
     - Animal Companion Species
     - Magical Beast

@@ -2,14 +2,14 @@ _id: QkFwBSXspOhuCH0n
 _key: '!items!QkFwBSXspOhuCH0n'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336758
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 28700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: 6XQdwSVZ
+    6XQdwSVZ:
+      _id: 6XQdwSVZ
       formula: '1'
-      operator: add
-      priority: 0
       target: size
       type: untyped
-    - _id: UGUJT9tL
-      formula: '6'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: EeXQHO0j
+    EeXQHO0j:
+      _id: EeXQHO0j
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: it92QGhG
+    UGUJT9tL:
+      _id: UGUJT9tL
+      formula: '6'
+      target: str
+      type: untypedPerm
+    it92QGhG:
+      _id: it92QGhG
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: sL6alkRD
+    sL6alkRD:
+      _id: sL6alkRD
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
   description:
     value: <p>The slithering sundew's 7th-level advancement.</p><p><strong>Gains:</strong> Constrict (2d6 acid)</p>
   subType: companion

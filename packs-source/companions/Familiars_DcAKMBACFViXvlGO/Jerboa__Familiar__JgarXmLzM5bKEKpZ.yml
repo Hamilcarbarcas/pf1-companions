@@ -2,14 +2,14 @@ _id: JgarXmLzM5bKEKpZ
 _key: '!items!JgarXmLzM5bKEKpZ'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334768
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,69 +23,54 @@ ownership:
 sort: 3400000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: q2DFzfPc
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: zgoU6I2C
-      formula: '6'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: NqCVn1AW
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: lVDly1ym
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: iu98troT
-      formula: '5'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 17omq0HA
+    17omq0HA:
+      _id: 17omq0HA
       formula: '-7'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: 3OPBoGug
+    3OPBoGug:
+      _id: 3OPBoGug
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    NqCVn1AW:
+      _id: NqCVn1AW
+      formula: '-2'
+      target: con
+      type: base
+    iu98troT:
+      _id: iu98troT
+      formula: '5'
+      target: wis
+      type: base
+    lVDly1ym:
+      _id: lVDly1ym
+      formula: '-8'
+      target: int
+      type: base
+    q2DFzfPc:
+      _id: q2DFzfPc
+      formula: '-9'
+      target: str
+      type: base
+    zgoU6I2C:
+      _id: zgoU6I2C
+      formula: '6'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +4 bonus on initiative checks</p>
   links:
-    children: []
     supplements:
       - name: Jerboa Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.7tWfJpzPyt0qoSI8
   size: dim
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

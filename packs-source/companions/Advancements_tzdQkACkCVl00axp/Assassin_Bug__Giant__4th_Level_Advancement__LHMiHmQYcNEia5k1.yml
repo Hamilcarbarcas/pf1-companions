@@ -2,14 +2,14 @@ _id: LHMiHmQYcNEia5k1
 _key: '!items!LHMiHmQYcNEia5k1'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335769
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 1900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: fbFSJf0V
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: rqVp5LkM
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: HNxVSS8t
+    HNxVSS8t:
+      _id: HNxVSS8t
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: yRB12BVF
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: aw1kb7Dg
+    aw1kb7Dg:
+      _id: aw1kb7Dg
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    fbFSJf0V:
+      _id: fbFSJf0V
+      formula: '1'
+      target: size
+      type: untyped
+    rqVp5LkM:
+      _id: rqVp5LkM
+      formula: '4'
+      target: str
+      type: untypedPerm
+    yRB12BVF:
+      _id: yRB12BVF
+      formula: '2'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The assassin bug, giant's 4th-level advancement.</p><p><strong>Gains:</strong> Poison (upgraded)</p>
   subType: companion

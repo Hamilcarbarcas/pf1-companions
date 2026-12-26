@@ -2,14 +2,14 @@ _id: vqKw6PAKfzLzpffn
 _key: '!items!vqKw6PAKfzLzpffn'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344836
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 17300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: PghyYUVW
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 2Ii6ViMe
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 0W7SnmeD
+    0W7SnmeD:
+      _id: 0W7SnmeD
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: K48XkTRz
+    2Ii6ViMe:
+      _id: 2Ii6ViMe
+      formula: '4'
+      target: str
+      type: untypedPerm
+    K48XkTRz:
+      _id: K48XkTRz
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    PghyYUVW:
+      _id: PghyYUVW
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The hyena's 4th-level advancement.</p>
   subType: companion

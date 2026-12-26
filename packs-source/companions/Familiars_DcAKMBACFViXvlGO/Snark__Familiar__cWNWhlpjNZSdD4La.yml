@@ -2,14 +2,14 @@ _id: cWNWhlpjNZSdD4La
 _key: '!items!cWNWhlpjNZSdD4La'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339682
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 8100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 81runlEL
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: 1CLA15Qh
+    1CLA15Qh:
+      _id: 1CLA15Qh
       formula: '3'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: lxL6WxQv
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: 34OiGmvb
+    34OiGmvb:
+      _id: 34OiGmvb
       formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: zkJqNWOt
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
+    81runlEL:
+      _id: 81runlEL
+      formula: '-9'
+      target: str
       type: base
-    - _id: 9WF3d0K2
+    9WF3d0K2:
+      _id: 9WF3d0K2
       formula: '3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: A6M8TVtm
+    A6M8TVtm:
+      _id: A6M8TVtm
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    lxL6WxQv:
+      _id: lxL6WxQv
+      formula: '-2'
+      target: con
+      type: base
+    zkJqNWOt:
+      _id: zkJqNWOt
+      formula: '2'
+      target: wis
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> 2 claws (1d2)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Stealth checks</p>
   links:
-    children: []
     supplements:
       - name: Claw
         uuid: Compendium.astora-mod.combat-items.Item.sBUmg9SWqtmcxnuA
@@ -84,12 +74,10 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.cBT5UncDMfb0Ezh4
   size: dim
   speeds:
-    burrow: null
     climb: 15
     fly: 30
     flyManeuverability: poor
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

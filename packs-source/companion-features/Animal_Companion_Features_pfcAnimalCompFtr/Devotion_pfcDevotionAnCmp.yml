@@ -2,14 +2,14 @@ _id: pfcDevotionAnCmp
 _key: '!items!pfcDevotionAnCmp'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345668
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcAnimalCompFtr
@@ -19,13 +19,13 @@ ownership:
   default: 0
 sort: 700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
-  changes: []
   contextNotes:
-    - target: will
+    kVULAyaIoOxixXKC:
+      target: will
       text: +4 morale vs enchantment spells and effects
   description:
     value: <p>An animal companion gains a +4 morale bonus to its Will saving throw against enchantment spells and effects.</p>

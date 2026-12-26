@@ -2,14 +2,14 @@ _id: IZIh3TVVfg224etQ
 _key: '!items!IZIh3TVVfg224etQ'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334763
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 4800000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: tX05k9Ho
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: ieVlP7rH
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: 2mWAC7Xk
+    2mWAC7Xk:
+      _id: 2mWAC7Xk
       formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: lvqT2QpO
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: sO0KTCSh
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: fDExe9iM
-      formula: '2'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: ZS859ihz
+    ZS859ihz:
+      _id: ZS859ihz
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    fDExe9iM:
+      _id: fDExe9iM
+      formula: '2'
+      target: nac
+      type: base
+    ieVlP7rH:
+      _id: ieVlP7rH
+      formula: '3'
+      target: con
+      type: base
+    lvqT2QpO:
+      _id: lvqT2QpO
+      formula: '3'
+      target: wis
+      type: base
+    sO0KTCSh:
+      _id: sO0KTCSh
+      formula: '-4'
+      target: cha
+      type: base
+    tX05k9Ho:
+      _id: tX05k9Ho
+      formula: '7'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This hyena is covered in shaggy, tan-colored fur with black and brown stripes.</p><p><strong>Natural Attacks:</strong> bite (1d4 plus trip)</p><p><strong>4th-Level Advancement:</strong> size Medium; +4 Str, -2 Dex, +2 Con.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -82,12 +72,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.mRX57B82MWSbqskQ
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 50
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

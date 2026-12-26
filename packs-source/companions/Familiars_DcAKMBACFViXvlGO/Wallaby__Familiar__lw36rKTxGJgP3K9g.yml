@@ -2,14 +2,14 @@ _id: lw36rKTxGJgP3K9g
 _key: '!items!lw36rKTxGJgP3K9g'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342783
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -28,58 +28,48 @@ ownership:
 sort: 9800000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 8W9kunFN
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: ltp0eZB7
-      formula: '4'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: zGBK9Jop
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: vWB2LHmB
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: ZMo6WYOu
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 1Jqyvy8q
+    1Jqyvy8q:
+      _id: 1Jqyvy8q
       formula: '-6'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: POY5iFwK
+    8W9kunFN:
+      _id: 8W9kunFN
+      formula: '2'
+      target: str
+      type: base
+    POY5iFwK:
+      _id: POY5iFwK
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    ZMo6WYOu:
+      _id: ZMo6WYOu
+      formula: '-1'
+      target: wis
+      type: base
+    ltp0eZB7:
+      _id: ltp0eZB7
+      formula: '4'
+      target: dex
+      type: base
+    vWB2LHmB:
+      _id: vWB2LHmB
+      formula: '-9'
+      target: int
+      type: base
+    zGBK9Jop:
+      _id: zGBK9Jop
+      formula: '1'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> kick (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Acrobatics checks</p>
   links:
-    children: []
     supplements:
       - name: Slam
         uuid: Compendium.astora-mod.combat-items.Item.wnU54KDe7dLaJJMc
@@ -87,12 +77,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.i1k6r83rrl5XIZ4C
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 40
-    swim: null
   tags:
     - Familiar Species
 type: race

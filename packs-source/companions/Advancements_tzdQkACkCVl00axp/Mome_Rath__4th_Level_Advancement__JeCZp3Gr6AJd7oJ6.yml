@@ -2,14 +2,14 @@ _id: JeCZp3Gr6AJd7oJ6
 _key: '!items!JeCZp3Gr6AJd7oJ6'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334768
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 21500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: RG8auleZ
+    RG8auleZ:
+      _id: RG8auleZ
       formula: '1'
-      operator: add
-      priority: 0
       target: size
       type: untyped
-    - _id: gN5woV2b
-      formula: '2'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: ecfqM9Cl
+    ecfqM9Cl:
+      _id: ecfqM9Cl
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: sEfGSGn5
+    gN5woV2b:
+      _id: gN5woV2b
+      formula: '2'
+      target: str
+      type: untypedPerm
+    sEfGSGn5:
+      _id: sEfGSGn5
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
   description:
     value: <p>The mome rath's 4th-level advancement.</p><p><strong>Gains:</strong> Poison (upgraded)</p>
   subType: companion

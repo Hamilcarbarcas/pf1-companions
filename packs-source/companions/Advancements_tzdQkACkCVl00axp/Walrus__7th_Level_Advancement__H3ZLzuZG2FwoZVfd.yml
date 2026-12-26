@@ -2,14 +2,14 @@ _id: H3ZLzuZG2FwoZVfd
 _key: '!items!H3ZLzuZG2FwoZVfd'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333764
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 34900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: ogWpOWfr
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: F81LF62m
+    F81LF62m:
+      _id: F81LF62m
       formula: '8'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: YnH6oRAk
+    YnH6oRAk:
+      _id: YnH6oRAk
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: wHWV6V0n
+    ogWpOWfr:
+      _id: ogWpOWfr
+      formula: '1'
+      target: size
+      type: untyped
+    uQIUdJ0o:
+      _id: uQIUdJ0o
       formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: uQIUdJ0o
-      formula: '4'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    wHWV6V0n:
+      _id: wHWV6V0n
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The walrus's 7th-level advancement.</p><p><strong>Gains:</strong> Fatal Gore</p>
   subType: companion

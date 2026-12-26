@@ -2,14 +2,14 @@ _id: Pd8Y0zRBRqUt4f0b
 _key: '!items!Pd8Y0zRBRqUt4f0b'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336753
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,46 +23,38 @@ ownership:
 sort: 5700000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: cUGlJL4l
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: u0e8mhn3
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: aQqmz1d3
+    aQqmz1d3:
+      _id: aQqmz1d3
       formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: rGU1imUu
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
+    cUGlJL4l:
+      _id: cUGlJL4l
+      formula: '-7'
+      target: str
       type: base
-    - _id: oxYN5d6O
+    oxYN5d6O:
+      _id: oxYN5d6O
       formula: '-3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    rGU1imUu:
+      _id: rGU1imUu
+      formula: '2'
+      target: wis
+      type: base
+    u0e8mhn3:
+      _id: u0e8mhn3
+      formula: '5'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Special Qualities:</strong> Cloaked, Gliding Flight, Luminous</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Stealth checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -70,12 +62,10 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.kRkJXnQNZgUzzmmp
   size: tiny
   speeds:
-    burrow: null
     climb: 20
     fly: 40
     flyManeuverability: poor
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

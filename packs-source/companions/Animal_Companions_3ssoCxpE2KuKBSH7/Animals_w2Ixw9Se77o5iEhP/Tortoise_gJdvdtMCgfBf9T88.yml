@@ -2,14 +2,14 @@ _id: gJdvdtMCgfBf9T88
 _key: '!items!gJdvdtMCgfBf9T88'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340751
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -22,58 +22,47 @@ ownership:
   default: 0
 sort: 9200000
 system:
-  changeFlags: {}
   changes:
-    - _id: B92LC2A5
+    B92LC2A5:
+      _id: B92LC2A5
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: YA0QVePp
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: QCegZpf5
-      formula: '6'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: FM36RIDK
+    FM36RIDK:
+      _id: FM36RIDK
       formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: KeJ56YSy
+    KeJ56YSy:
+      _id: KeJ56YSy
       formula: '3'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: Lea8ARPo
+    Lea8ARPo:
+      _id: Lea8ARPo
       formula: '-1'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: hfe5o6kh
+    QCegZpf5:
+      _id: QCegZpf5
       formula: '6'
-      operator: add
-      priority: 0
+      target: con
+      type: base
+    YA0QVePp:
+      _id: YA0QVePp
+      formula: '-2'
+      target: dex
+      type: base
+    hfe5o6kh:
+      _id: hfe5o6kh
+      formula: '6'
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: '<p>This tortoise is half the height of a human, and has a domed shell, leathery skin, and a long neck.</p><p><strong>Natural Attacks:</strong> bite (1d4)</p><p><strong>7th-Level Advancement:</strong> size Large; +8 natural armor; +4 Str, -2 Dex, +2 Con; Bonus Feat: Great Fortitude.</p>'
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -83,12 +72,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.p1JTi045jPutAb0k
   size: med
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 10
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

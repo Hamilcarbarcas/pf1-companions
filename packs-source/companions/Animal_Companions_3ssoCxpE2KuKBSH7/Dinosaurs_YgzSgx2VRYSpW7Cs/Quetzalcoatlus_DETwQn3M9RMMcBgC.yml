@@ -2,14 +2,14 @@ _id: DETwQn3M9RMMcBgC
 _key: '!items!DETwQn3M9RMMcBgC'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333749
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 2900000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: QGSXf0Yl
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: lzRVFsqm
-      formula: '11'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: sXTnVrws
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 4RXTqF1f
-      formula: '4'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 2w9DUTpL
+    2w9DUTpL:
+      _id: 2w9DUTpL
       formula: '2'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: V2sQmaaW
+    4RXTqF1f:
+      _id: 4RXTqF1f
+      formula: '4'
+      target: wis
+      type: base
+    QGSXf0Yl:
+      _id: QGSXf0Yl
+      formula: '-1'
+      target: str
+      type: base
+    V2sQmaaW:
+      _id: V2sQmaaW
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: sfnSsMrN
+    lzRVFsqm:
+      _id: lzRVFsqm
+      formula: '11'
+      target: dex
+      type: base
+    sXTnVrws:
+      _id: sXTnVrws
+      formula: '-8'
+      target: int
+      type: base
+    sfnSsMrN:
+      _id: sfnSsMrN
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: '<p>This immense flying reptile has a staggering wingspan and a brightly colored head with a razor-sharp beak.</p><p><strong>Natural Attacks:</strong> bite (1d8)</p><p><strong>9th-Level Advancement:</strong> size Large; +3 natural armor; +8 Str, -2 Dex, +4 Con; new attacks: 2 wings (1d4); Razor-Sharp Beak.</p><p>Razor-Sharp Beak (Ex):</p><p>A quetzalcoatlus’s razor-sharp beak has a critical modifier of x3.</p>'
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -84,12 +74,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.wyTxKz2CkQkNOvux
   size: med
   speeds:
-    burrow: null
-    climb: null
     fly: 50
     flyManeuverability: clumsy
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Dinosaur

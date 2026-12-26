@@ -2,14 +2,14 @@ _id: Dhgl2vLcDVcGEVve
 _key: '!items!Dhgl2vLcDVcGEVve'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333752
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 20500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: otfymX1P
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 4RBk5SdF
+    4RBk5SdF:
+      _id: 4RBk5SdF
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: OiQTslrM
+    OiQTslrM:
+      _id: OiQTslrM
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: wolBeDIR
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: ekZoSuWC
+    ekZoSuWC:
+      _id: ekZoSuWC
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    otfymX1P:
+      _id: otfymX1P
+      formula: '1'
+      target: size
+      type: untyped
+    wolBeDIR:
+      _id: wolBeDIR
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The megalania's 7th-level advancement.</p>
   subType: companion

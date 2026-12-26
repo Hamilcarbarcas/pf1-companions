@@ -2,14 +2,14 @@ _id: t5kZrIInidj8hOFM
 _key: '!items!t5kZrIInidj8hOFM'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343822
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,61 +23,48 @@ ownership:
 sort: 4100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: FwvUi1wY
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: F1sEyXK5
+    F1sEyXK5:
+      _id: F1sEyXK5
       formula: '2'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: Tfs4XWfz
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
+    FwvUi1wY:
+      _id: FwvUi1wY
+      formula: '-8'
+      target: str
       type: base
-    - _id: y6ku6wec
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: x7uyQgih
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: TV62mVbv
+    TV62mVbv:
+      _id: TV62mVbv
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    Tfs4XWfz:
+      _id: Tfs4XWfz
+      formula: '3'
+      target: con
+      type: base
+    x7uyQgih:
+      _id: x7uyQgih
+      formula: '2'
+      target: wis
+      type: base
+    y6ku6wec:
+      _id: y6ku6wec
+      formula: '-9'
+      target: int
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves against disease and poison</p>
   links:
-    children: []
     supplements:
       - name: Lich Newt Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.8HqqslSdzxhiVxO2
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 15
     swim: 20
   tags:

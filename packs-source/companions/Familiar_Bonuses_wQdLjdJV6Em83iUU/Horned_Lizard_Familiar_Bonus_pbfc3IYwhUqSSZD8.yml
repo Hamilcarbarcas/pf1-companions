@@ -2,14 +2,14 @@ _id: pbfc3IYwhUqSSZD8
 _key: '!items!pbfc3IYwhUqSSZD8'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342798
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -21,15 +21,13 @@ ownership:
   default: 0
 sort: 3100000
 system:
-  abilityType: na
+  alignments: {}
   changes:
-    - _id: pbfc3IYw
+    pbfc3IYw:
+      _id: pbfc3IYw
       formula: '2'
-      operator: add
-      priority: 0
       target: fort
       type: untyped
-  contextNotes: []
   description:
     value: <p>Master gains a +2 bonus on Fortitude saves.</p><p>Applies to the master while this familiar is linked and present; inactive on the familiar.</p>
   disabled: true

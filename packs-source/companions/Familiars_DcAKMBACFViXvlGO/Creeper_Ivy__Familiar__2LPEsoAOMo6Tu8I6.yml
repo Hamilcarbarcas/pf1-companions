@@ -2,14 +2,14 @@ _id: 2LPEsoAOMo6Tu8I6
 _key: '!items!2LPEsoAOMo6Tu8I6'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238330789
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,46 +23,38 @@ ownership:
 sort: 1400000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: xv18zKy9
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: 79d8uPgs
+    79d8uPgs:
+      _id: 79d8uPgs
       formula: '4'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: OHWxMR5P
+    OHWxMR5P:
+      _id: OHWxMR5P
       formula: '-10'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: tpcVxJC0
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: fCBnFE6H
+    fCBnFE6H:
+      _id: fCBnFE6H
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    tpcVxJC0:
+      _id: tpcVxJC0
+      formula: '-5'
+      target: cha
+      type: base
+    xv18zKy9:
+      _id: xv18zKy9
+      formula: '-3'
+      target: str
+      type: base
   creatureTypes:
     - plant
   description:
     value: <p><strong>Natural Attacks:</strong> slam (1d2)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Climb checks</p>
   links:
-    children: []
     supplements:
       - name: Slam
         uuid: Compendium.astora-mod.combat-items.Item.wnU54KDe7dLaJJMc
@@ -70,12 +62,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.j0C6LxZlfNtKQDuw
   size: tiny
   speeds:
-    burrow: null
     climb: 15
-    fly: null
-    flyManeuverability: ''
     land: 15
-    swim: null
   tags:
     - Familiar Species
 type: race

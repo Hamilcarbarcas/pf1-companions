@@ -2,20 +2,17 @@ _id: xZiba8fdugzs8nst
 _key: '!items!xZiba8fdugzs8nst'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238970971
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
-  pf1-enhanced-links:
-    classFeatures:
-      - level: 4
-        uuid: Compendium.astora-mod.misc-features.Item.v1xpIH32aMQppGxS
+  pf1-enhanced-links: {}
 folder: tzdQkACkCVl00axp
 img: icons/magic/control/buff-strength-muscle-damage-orange.webp
 name: Mule-Lizard (4th-Level Advancement)
@@ -23,38 +20,37 @@ ownership:
   default: 0
 sort: 22300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: hyCWomXM
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: DRG9U90m
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 0yq3148v
+    0yq3148v:
+      _id: 0yq3148v
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: aPYycAua
+    DRG9U90m:
+      _id: DRG9U90m
+      formula: '4'
+      target: str
+      type: untypedPerm
+    aPYycAua:
+      _id: aPYycAua
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    hyCWomXM:
+      _id: hyCWomXM
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The mule-lizard's 4th-level advancement.</p>
+  links:
+    supplements:
+      - level: 4
+        uuid: Compendium.astora-mod.misc-features.Item.v1xpIH32aMQppGxS
   subType: companion
 type: feat

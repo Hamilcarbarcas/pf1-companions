@@ -2,14 +2,14 @@ _id: DgOI7oylPtmcC74F
 _key: '!items!DgOI7oylPtmcC74F'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333752
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,46 +23,38 @@ ownership:
 sort: 5400000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: V9xIJIIE
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: DEhKFABP
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: dP3bOOE5
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 9lizxZow
+    9lizxZow:
+      _id: 9lizxZow
       formula: '-4'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: z1iiGYLT
+    DEhKFABP:
+      _id: DEhKFABP
+      formula: '2'
+      target: dex
+      type: base
+    V9xIJIIE:
+      _id: V9xIJIIE
+      formula: '-3'
+      target: str
+      type: base
+    dP3bOOE5:
+      _id: dP3bOOE5
+      formula: '-8'
+      target: int
+      type: base
+    z1iiGYLT:
+      _id: z1iiGYLT
       formula: '3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> 2 talons (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Intimidate checks</p>
   links:
-    children: []
     supplements:
       - name: Talon
         uuid: Compendium.astora-mod.combat-items.Item.ezGScCCUNJ1TdGB7
@@ -70,12 +62,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.sZ7wv8MmcrQMMhdQ
   size: sm
   speeds:
-    burrow: null
-    climb: null
     fly: 40
     flyManeuverability: clumsy
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

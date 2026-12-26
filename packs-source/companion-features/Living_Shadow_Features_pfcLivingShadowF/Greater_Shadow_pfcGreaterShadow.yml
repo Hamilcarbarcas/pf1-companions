@@ -2,14 +2,14 @@ _id: pfcGreaterShadow
 _key: '!items!pfcGreaterShadow'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1793318400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1793318400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239055892
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   ckl-roll-bonuses:
@@ -21,54 +21,47 @@ ownership:
   default: 0
 sort: 300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Living Shadow
   changes:
-    - _id: pfcGSdex
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: pfcGSint
-      formula: '4'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: pfcGScha
+    pfcGScha:
+      _id: pfcGScha
       formula: '3'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: pfcGSref
+    pfcGSdex:
+      _id: pfcGSdex
+      formula: '2'
+      target: dex
+      type: base
+    pfcGSint:
+      _id: pfcGSint
+      formula: '4'
+      target: int
+      type: base
+    pfcGSper:
+      _id: pfcGSper
+      formula: '2'
+      target: skill.perception
+      type: racial
+    pfcGSref:
+      _id: pfcGSref
       formula: '1'
-      operator: add
-      priority: 0
       target: ref
       type: untypedPerm
-    - _id: pfcGSste
+    pfcGSste:
+      _id: pfcGSste
       formula: '5'
-      operator: add
-      priority: 0
-      target: skill.ste
+      target: skill.stealth
       type: racial
-    - _id: pfcGSper
-      formula: '2'
-      operator: add
-      priority: 0
-      target: skill.per
-      type: racial
-  contextNotes: []
   description:
     value: '<p>At 8th level the living shadow becomes a greater shadow: Dex 16, Int 10, Cha 16; Reflex the master''s base +3; its incorporeal touch deals 1d8 Strength damage. Feats gain Spring Attack (Mobility is folded into Dodge).</p>'
   flags:
     boolean:
-      bonus_dice-transform: true
-      target_item: true
+      - bonus_dice-transform
+      - target_item
     dictionary:
       autoTargetItem: Incorporeal Touch
   subType: companion

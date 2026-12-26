@@ -2,14 +2,14 @@ _id: ZIkDmh8edpcvNU96
 _key: '!items!ZIkDmh8edpcvNU96'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338663
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -22,64 +22,52 @@ ownership:
   default: 0
 sort: 500000
 system:
-  changeFlags: {}
   changes:
-    - _id: QcTKPbqk
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: 3grBC6BM
-      formula: '3'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: qTxysjb6
-      formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: GOQ79Uik
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: dB1Qv46T
-      formula: '1'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 07QexxQ7
+    07QexxQ7:
+      _id: 07QexxQ7
       formula: '-6'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: jvi8kuFf
+    3grBC6BM:
+      _id: 3grBC6BM
+      formula: '3'
+      target: dex
+      type: base
+    GOQ79Uik:
+      _id: GOQ79Uik
+      formula: '-9'
+      target: int
+      type: base
+    QcTKPbqk:
+      _id: QcTKPbqk
+      formula: '4'
+      target: str
+      type: base
+    dB1Qv46T:
+      _id: dB1Qv46T
+      formula: '1'
+      target: wis
+      type: base
+    jvi8kuFf:
+      _id: jvi8kuFf
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: sU7bc7m8
+    qTxysjb6:
+      _id: qTxysjb6
+      formula: '2'
+      target: con
+      type: base
+    sU7bc7m8:
+      _id: sU7bc7m8
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - plant
   description:
     value: <p>This pale mass of fungal matter looks something like a spider with a thorny, acidic mouth in place of a body.</p><p><strong>Natural Attacks:</strong> bite (1d6 plus 1d2 acid)</p><p><strong>Special Qualities:</strong> CMD +12 vs. Trip</p><p><strong>Special Attacks:</strong> Spit Acid</p><p><strong>4th-Level Advancement:</strong> size Medium; +2 natural armor; +4 Str, -2 Dex, +2 Con; Darkvision 60 ft.</p><p>Spit Acid (Ex):</p><p>A corpse-eater fungus can spit acid as a ranged Touch Attack with a 30-foot range, dealing 1d6 acid damage on a hit.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -89,12 +77,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.pV7x7cq7zRsKOghE
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Plant

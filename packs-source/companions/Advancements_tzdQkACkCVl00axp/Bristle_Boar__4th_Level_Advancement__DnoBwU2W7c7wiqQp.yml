@@ -2,14 +2,14 @@ _id: DnoBwU2W7c7wiqQp
 _key: '!items!DnoBwU2W7c7wiqQp'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238333753
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 5300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: k3MtpL0i
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: JWjxee62
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 3SYGt95M
+    3SYGt95M:
+      _id: 3SYGt95M
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: cdX20X3K
+    JWjxee62:
+      _id: JWjxee62
+      formula: '4'
+      target: str
+      type: untypedPerm
+    cdX20X3K:
+      _id: cdX20X3K
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    k3MtpL0i:
+      _id: k3MtpL0i
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The bristle boar's 4th-level advancement.</p><p><strong>Gains:</strong> Spines</p>
   subType: companion

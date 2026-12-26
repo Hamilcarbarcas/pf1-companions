@@ -2,14 +2,14 @@ _id: k49dMa4OYvlOAkoD
 _key: '!items!k49dMa4OYvlOAkoD'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238341782
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 12700000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: 56WAynf3
+    56WAynf3:
+      _id: 56WAynf3
       formula: '1'
-      operator: add
-      priority: 0
       target: size
       type: untyped
-    - _id: N515b25W
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: P5lLR2JN
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: stDxTMkv
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: HIjZWbz1
+    HIjZWbz1:
+      _id: HIjZWbz1
       formula: '3'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    N515b25W:
+      _id: N515b25W
+      formula: '8'
+      target: str
+      type: untypedPerm
+    P5lLR2JN:
+      _id: P5lLR2JN
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    stDxTMkv:
+      _id: stDxTMkv
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The elephant's 7th-level advancement.</p><p><strong>Gains:</strong> Trample (2d6)</p>
   subType: companion

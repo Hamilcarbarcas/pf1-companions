@@ -2,14 +2,14 @@ _id: JZiWDsh06KKpaelL
 _key: '!items!JZiWDsh06KKpaelL'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334767
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 15500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: fOOv7Nde
+    0oKIj5em:
+      _id: 0oKIj5em
       formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: FjFsJlrh
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: KqwbA3pz
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: k5AUxhXs
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: 0oKIj5em
-      formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    FjFsJlrh:
+      _id: FjFsJlrh
+      formula: '4'
+      target: str
+      type: untypedPerm
+    KqwbA3pz:
+      _id: KqwbA3pz
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    fOOv7Nde:
+      _id: fOOv7Nde
+      formula: '1'
+      target: size
+      type: untyped
+    k5AUxhXs:
+      _id: k5AUxhXs
+      formula: '4'
+      target: con
+      type: untypedPerm
   description:
     value: <p>The goblin dog's 4th-level advancement.</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: nfpb4rIXor6Xn7Ah
 _key: '!items!nfpb4rIXor6Xn7Ah'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342792
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 2400000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 22LaaCsw
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: 0pblD7o2
+    0pblD7o2:
+      _id: 0pblD7o2
       formula: '5'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: MfSJoFeO
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: con
+    22LaaCsw:
+      _id: 22LaaCsw
+      formula: '-7'
+      target: str
       type: base
-    - _id: LnYf9oxr
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 6ozMestL
+    6ozMestL:
+      _id: 6ozMestL
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: R6WYiGsQ
+    LnYf9oxr:
+      _id: LnYf9oxr
+      formula: '-9'
+      target: int
+      type: base
+    MfSJoFeO:
+      _id: MfSJoFeO
+      formula: '-2'
+      target: con
+      type: base
+    R6WYiGsQ:
+      _id: R6WYiGsQ
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Special Qualities:</strong> Glide</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Fly checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,12 +67,9 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.A1HvuTAZZujTiGNS
   size: tiny
   speeds:
-    burrow: null
-    climb: null
     fly: 40
     flyManeuverability: clumsy
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

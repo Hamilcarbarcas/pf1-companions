@@ -2,14 +2,14 @@ _id: BoOaYJFIdMUei7CJ
 _key: '!items!BoOaYJFIdMUei7CJ'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332754
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 2500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 31re9hLK
+    31re9hLK:
+      _id: 31re9hLK
       formula: '-1'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: RBHDJKjt
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: K9r2AC1J
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: FHmfFi56
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: efDFXYaE
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 5ohIr2BT
+    5ohIr2BT:
+      _id: 5ohIr2BT
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: ajl20ho4
+    FHmfFi56:
+      _id: FHmfFi56
+      formula: '-8'
+      target: int
+      type: base
+    K9r2AC1J:
+      _id: K9r2AC1J
+      formula: '3'
+      target: con
+      type: base
+    RBHDJKjt:
+      _id: RBHDJKjt
+      formula: '5'
+      target: dex
+      type: base
+    ajl20ho4:
+      _id: ajl20ho4
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    efDFXYaE:
+      _id: efDFXYaE
+      formula: '2'
+      target: wis
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Reflex saves</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -82,12 +72,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.RwdIX1leYd9dLYW3
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 40
-    swim: null
   tags:
     - Familiar Species
 type: race

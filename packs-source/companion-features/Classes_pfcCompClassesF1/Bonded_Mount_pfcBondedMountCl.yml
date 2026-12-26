@@ -2,14 +2,14 @@ _id: pfcBondedMountCl
 _key: '!items!pfcBondedMountCl'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798239102979
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,21 +23,19 @@ sort: 200000
 system:
   bab: med
   classSkills:
-    acr: true
-    clm: true
-    fly: true
-    per: true
-    ste: true
-    swm: true
-  customHD: ceil((@item.level + 1) * 0.75)
+    - acr
+    - clm
+    - fly
+    - per
+    - ste
+    - swm
+  customHD: ''
   description:
     value: <p>A paladin's bonded mount functions as an animal companion, using the paladin's level as its effective level. It has an Intelligence of at least 6, gains the celestial creature simple template at 11th level (a magical beast for the purposes of which spells affect it), and spell resistance equal to the paladin's level + 11 at 15th.</p><p><strong>Level</strong> is the paladin's level; PF1 Companions keeps it in step. Everything else follows the animal companion table.</p><h3>Skills</h3><p>Animal companions can have ranks in Acrobatics* (Dex), Climb* (Str), Escape Artist (Dex), Fly* (Dex), Intimidate (Cha), Perception* (Wis), Stealth* (Dex), Survival (Wis), and Swim* (Str). Skills marked * are class skills. An animal companion cannot have more ranks in a skill than it has Hit Dice; with Intelligence 3 or higher it can put ranks into any skill.</p><h3>Feats</h3><p>Animal companions select feats from the animal feat list; with Intelligence 3 or higher they can select any feat they are physically capable of using. They cannot select a feat requiring base attack bonus +1 until their second feat at 3 Hit Dice.</p>
   hd: 8
-  hp: 0
   level: 1
   links:
-    children: []
-    classAssociations:
+    supplements:
       - level: 1
         name: Link
         uuid: Compendium.pf1-companions.companion-features.Item.pfcLinkAnimComp0
@@ -77,6 +75,7 @@ system:
       - level: 15
         name: Mount Spell Resistance
         uuid: Compendium.pf1-companions.companion-features.Item.pfcMountSpellRes
+  progression: animal
   savingThrows:
     fort:
       value: high

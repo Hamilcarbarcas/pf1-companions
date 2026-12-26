@@ -2,14 +2,14 @@ _id: pfcFamiliarClass
 _key: '!items!pfcFamiliarClass'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345671
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   astora-mod:
@@ -28,20 +28,18 @@ system:
   bab: custom
   babFormula: '0'
   classSkills:
-    acr: true
-    clm: true
-    fly: true
-    per: true
-    ste: true
-    swm: true
+    - acr
+    - clm
+    - fly
+    - per
+    - ste
+    - swm
   description:
     value: <p>A familiar is an animal chosen by a spellcaster to aid them in their study of magic. It is treated as a magical beast for effects that depend on its type. Its special abilities apply only while the master and familiar are within 1 mile of each other. Levels of different classes entitled to familiars stack.</p><p><strong>Level</strong> is the master's level; PF1 Companions keeps it in step, and the familiar counts as having that many Hit Dice. Base attack bonus, saves, skills and hit points come from the master (see Familiar Basics).</p>
   hd: 8
-  hp: 0
   level: 1
   links:
-    children: []
-    classAssociations:
+    supplements:
       - level: 1
         name: Familiar Basics
         uuid: Compendium.pf1-companions.companion-features.Item.pfcFamiliarBasic

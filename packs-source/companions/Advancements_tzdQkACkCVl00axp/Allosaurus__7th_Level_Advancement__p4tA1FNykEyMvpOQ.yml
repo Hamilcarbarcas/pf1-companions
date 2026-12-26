@@ -2,14 +2,14 @@ _id: p4tA1FNykEyMvpOQ
 _key: '!items!p4tA1FNykEyMvpOQ'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342796
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: s5AXJXHY
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: ObwivSsk
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: lKSLWfYr
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: hINCm3XF
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: 9n20TAhN
+    9n20TAhN:
+      _id: 9n20TAhN
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    ObwivSsk:
+      _id: ObwivSsk
+      formula: '8'
+      target: str
+      type: untypedPerm
+    hINCm3XF:
+      _id: hINCm3XF
+      formula: '4'
+      target: con
+      type: untypedPerm
+    lKSLWfYr:
+      _id: lKSLWfYr
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    s5AXJXHY:
+      _id: s5AXJXHY
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The allosaurus's 7th-level advancement.</p><p><strong>Gains:</strong> Grab, Pounce</p>
   subType: companion

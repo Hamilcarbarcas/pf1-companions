@@ -2,14 +2,14 @@ _id: MDf493FoXAIlY4SB
 _key: '!items!MDf493FoXAIlY4SB'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335773
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 7700000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: AVG2BzpK
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: eGnI6yhj
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: XG7eGlwl
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: UJ6jJE7L
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 0dayHob9
+    0dayHob9:
+      _id: 0dayHob9
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: WJZyVuHU
+    AVG2BzpK:
+      _id: AVG2BzpK
+      formula: '-7'
+      target: str
+      type: base
+    UJ6jJE7L:
+      _id: UJ6jJE7L
+      formula: '-8'
+      target: int
+      type: base
+    WJZyVuHU:
+      _id: WJZyVuHU
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: kuTbJ3my
+    XG7eGlwl:
+      _id: XG7eGlwl
+      formula: '-1'
+      target: con
+      type: base
+    eGnI6yhj:
+      _id: eGnI6yhj
+      formula: '5'
+      target: dex
+      type: base
+    kuTbJ3my:
+      _id: kuTbJ3my
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3), 2 claws (1d2)</p><p><strong>Special Attacks:</strong> Musk</p><p><strong>Master bonus:</strong> Master gains a +2 bonus on Fortitude saves</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -84,12 +74,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.arEpq9XZVGEwBuIt
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Familiar Species
 type: race

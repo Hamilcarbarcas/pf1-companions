@@ -2,14 +2,14 @@ _id: HrsOFr8igtGmsbXQ
 _key: '!items!HrsOFr8igtGmsbXQ'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238334759
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 8100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: LTd2jx7h
-      formula: '3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: GipFeWum
+    GipFeWum:
+      _id: GipFeWum
       formula: '4'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: XIP4A2zo
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
+    LTd2jx7h:
+      _id: LTd2jx7h
+      formula: '3'
+      target: str
       type: base
-    - _id: XdnFkUzs
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: MLIbp4UJ
+    MLIbp4UJ:
+      _id: MLIbp4UJ
       formula: '-5'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: S0UEIAGJ
+    S0UEIAGJ:
+      _id: S0UEIAGJ
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    XIP4A2zo:
+      _id: XIP4A2zo
+      formula: '1'
+      target: con
+      type: base
+    XdnFkUzs:
+      _id: XdnFkUzs
+      formula: '-8'
+      target: int
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This small goat has sharp horns that wrap around its head to point forward, making it resemble a tiny bull.</p><p><strong>Natural Attacks:</strong> gore (1d4)</p><p><strong>4th-Level Advancement:</strong> size Medium; +4 Str, -2 Dex, +2 Con; Egg Cracker.</p><p>Egg Cracker (Ex):</p><p>A skittergoat’s horns are able to crack through the tough shells of ankheg eggs. When a skittergoat charges, its gore attack is resolved against the target’s touch AC. In addition, when breaking an Object, a skittergoat ignores 1 point of the Object’s Hardness.</p>
   links:
-    children: []
     supplements:
       - name: Gore
         uuid: Compendium.astora-mod.combat-items.Item.VVUMw3SsiPQGAxy3
@@ -76,12 +67,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.m9q1B7xjqmiyAUED
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

@@ -2,14 +2,14 @@ _id: eACOjA8jyRR32i1T
 _key: '!items!eACOjA8jyRR32i1T'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339691
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 5500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: SIy0UO9Q
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: mK99y37t
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: j2kUlrTl
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: I2Qmr7O5
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 2wpBAy8R
+    2wpBAy8R:
+      _id: 2wpBAy8R
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: ljvbnJgM
-      formula: '-3'
-      operator: add
-      priority: 0
-      target: cha
+    I2Qmr7O5:
+      _id: I2Qmr7O5
+      formula: '-8'
+      target: int
       type: base
-    - _id: b3UgBqOy
+    SIy0UO9Q:
+      _id: SIy0UO9Q
+      formula: '-1'
+      target: str
+      type: base
+    b3UgBqOy:
+      _id: b3UgBqOy
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    j2kUlrTl:
+      _id: j2kUlrTl
+      formula: '3'
+      target: con
+      type: base
+    ljvbnJgM:
+      _id: ljvbnJgM
+      formula: '-3'
+      target: cha
+      type: base
+    mK99y37t:
+      _id: mK99y37t
+      formula: '-2'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Special Qualities:</strong> Hold Breath</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Swim checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -84,10 +74,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.PwInDtuvFZs7LbVf
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 10
     swim: 40
   tags:

@@ -2,14 +2,14 @@ _id: eG3iGe2YESXDhY8v
 _key: '!items!eG3iGe2YESXDhY8v'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339693
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 32500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: fzE34D8i
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: WRFuvQ9j
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: DOekSDL4
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: fQULQdqT
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: 4EQtf4o7
+    4EQtf4o7:
+      _id: 4EQtf4o7
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    DOekSDL4:
+      _id: DOekSDL4
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    WRFuvQ9j:
+      _id: WRFuvQ9j
+      formula: '4'
+      target: str
+      type: untypedPerm
+    fQULQdqT:
+      _id: fQULQdqT
+      formula: '4'
+      target: con
+      type: untypedPerm
+    fzE34D8i:
+      _id: fzE34D8i
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The thylacine's 4th-level advancement.</p>
   subType: companion

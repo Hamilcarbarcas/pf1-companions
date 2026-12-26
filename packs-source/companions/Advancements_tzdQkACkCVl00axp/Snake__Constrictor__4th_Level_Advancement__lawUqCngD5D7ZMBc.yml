@@ -2,14 +2,14 @@ _id: lawUqCngD5D7ZMBc
 _key: '!items!lawUqCngD5D7ZMBc'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238341787
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 28900000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: 6zwuBlz4
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: hvqnjKU0
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: luTOVgcA
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: 22TIlCYw
+    22TIlCYw:
+      _id: 22TIlCYw
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: MzuOuUF9
+    6zwuBlz4:
+      _id: 6zwuBlz4
       formula: '1'
-      operator: add
-      priority: 0
+      target: size
+      type: untyped
+    MzuOuUF9:
+      _id: MzuOuUF9
+      formula: '1'
       target: nac
       type: untyped
-  contextNotes: []
+    hvqnjKU0:
+      _id: hvqnjKU0
+      formula: '8'
+      target: str
+      type: untypedPerm
+    luTOVgcA:
+      _id: luTOVgcA
+      formula: '-2'
+      target: dex
+      type: untypedPerm
   description:
     value: <p>The snake, constrictor's 4th-level advancement.</p><p><strong>Gains:</strong> Constrict 1d4</p>
   subType: companion

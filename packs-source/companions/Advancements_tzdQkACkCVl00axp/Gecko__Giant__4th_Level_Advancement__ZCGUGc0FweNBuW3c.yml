@@ -2,14 +2,14 @@ _id: ZCGUGc0FweNBuW3c
 _key: '!items!ZCGUGc0FweNBuW3c'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338663
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 14500000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: MlnVM0um
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: ymhL2yQv
-      formula: '4'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: 1BSjEE8Z
+    1BSjEE8Z:
+      _id: 1BSjEE8Z
       formula: '-2'
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-    - _id: rrPvWusn
+    MlnVM0um:
+      _id: MlnVM0um
+      formula: '1'
+      target: size
+      type: untyped
+    Ps98veoH:
+      _id: Ps98veoH
       formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: untypedPerm
-    - _id: Ps98veoH
-      formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    rrPvWusn:
+      _id: rrPvWusn
+      formula: '2'
+      target: con
+      type: untypedPerm
+    ymhL2yQv:
+      _id: ymhL2yQv
+      formula: '4'
+      target: str
+      type: untypedPerm
   description:
     value: <p>The gecko, giant's 4th-level advancement.</p>
   subType: companion

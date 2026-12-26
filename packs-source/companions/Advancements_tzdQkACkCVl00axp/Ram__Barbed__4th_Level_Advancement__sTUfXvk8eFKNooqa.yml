@@ -2,14 +2,14 @@ _id: sTUfXvk8eFKNooqa
 _key: '!items!sTUfXvk8eFKNooqa'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343820
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,37 +19,32 @@ ownership:
   default: 0
 sort: 25300000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: uIKLuoaD
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: 3qNrAv0h
+    3qNrAv0h:
+      _id: 3qNrAv0h
       formula: '4'
-      operator: add
-      priority: 0
       target: str
       type: untypedPerm
-    - _id: iFWuzaId
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: SPzSfDUh
+    SPzSfDUh:
+      _id: SPzSfDUh
       formula: '2'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-  contextNotes: []
+    iFWuzaId:
+      _id: iFWuzaId
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    uIKLuoaD:
+      _id: uIKLuoaD
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The ram, barbed's 4th-level advancement.</p><p><strong>Gains:</strong> Bleed (gore, 1), Powerful Charge (gore, 1d8)</p>
   subType: companion

@@ -2,14 +2,14 @@ _id: CPSr3bHd9AURbt7b
 _key: '!items!CPSr3bHd9AURbt7b'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238332758
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 3700000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: aLkr9NIT
-      formula: '3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: hxeBWSxt
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: by3B3xZE
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: e2Lw4N6b
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: T4J4WjhM
+    T4J4WjhM:
+      _id: T4J4WjhM
       formula: '4'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: dxNWYu3g
-      formula: '4'
-      operator: add
-      priority: 0
-      target: nac
-      type: base
-    - _id: aFTXLEkW
+    aFTXLEkW:
+      _id: aFTXLEkW
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    aLkr9NIT:
+      _id: aLkr9NIT
+      formula: '3'
+      target: str
+      type: base
+    by3B3xZE:
+      _id: by3B3xZE
+      formula: '3'
+      target: con
+      type: base
+    dxNWYu3g:
+      _id: dxNWYu3g
+      formula: '4'
+      target: nac
+      type: base
+    e2Lw4N6b:
+      _id: e2Lw4N6b
+      formula: '-8'
+      target: int
+      type: base
+    hxeBWSxt:
+      _id: hxeBWSxt
+      formula: '5'
+      target: dex
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>This large lizard can display a frightening frill on its neck when it charges.</p><p><strong>Natural Attacks:</strong> bite (1d6), tail (1d4)</p><p><strong>Special Attacks:</strong> Intimidating Charge</p><p><strong>7th-Level Advancement:</strong> size Large; +2 natural armor; +8 Str, -2 Dex, +4 Con.</p><p>Intimidating Charge (Ex):</p><p>When a giant frilled lizard charges, it hisses ferociously, extends its neck frills, and darts forward on its hind legs, increasing its base speed to 50 feet for that round. In addition to the normal effects of a Charge, the creature charged must make a Will Save (DC = 10 + 1/2 HD + Charisma modifier) or be Shaken for 1d6 rounds. This is a Fear effect.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -86,12 +76,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.vuZBwNp14QspofWM
   size: med
   speeds:
-    burrow: null
     climb: 30
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

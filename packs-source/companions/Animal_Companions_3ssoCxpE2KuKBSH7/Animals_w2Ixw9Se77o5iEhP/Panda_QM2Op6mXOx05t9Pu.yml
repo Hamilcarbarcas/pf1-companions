@@ -2,14 +2,14 @@ _id: QM2Op6mXOx05t9Pu
 _key: '!items!QM2Op6mXOx05t9Pu'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238336756
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 6200000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: bkGsqS1G
-      formula: '3'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: JmydWp0g
-      formula: '2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: XHYBzntw
-      formula: '4'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: IudnHrbz
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: WAY2QlcT
-      formula: '3'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 640tcx8B
+    640tcx8B:
+      _id: 640tcx8B
       formula: '-1'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: 7shrt6y1
+    7shrt6y1:
+      _id: 7shrt6y1
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    IudnHrbz:
+      _id: IudnHrbz
+      formula: '-8'
+      target: int
+      type: base
+    JmydWp0g:
+      _id: JmydWp0g
+      formula: '2'
+      target: dex
+      type: base
+    WAY2QlcT:
+      _id: WAY2QlcT
+      formula: '3'
+      target: wis
+      type: base
+    XHYBzntw:
+      _id: XHYBzntw
+      formula: '4'
+      target: con
+      type: base
+    bkGsqS1G:
+      _id: bkGsqS1G
+      formula: '3'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p>Normally slow moving and docile, pandas are capable of surprising bursts of activity when needed.</p><p><strong>Natural Attacks:</strong> bite (1d4), 2 claws (1d3)</p><p><strong>7th-Level Advancement:</strong> size Medium; +3 natural armor; +4 Str, -2 Dex, +4 Con; Powerful Bite.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -84,12 +74,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.C3PktAW1ib9pvZJg
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

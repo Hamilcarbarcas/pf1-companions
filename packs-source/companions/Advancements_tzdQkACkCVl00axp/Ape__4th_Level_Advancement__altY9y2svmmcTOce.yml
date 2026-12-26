@@ -2,14 +2,14 @@ _id: altY9y2svmmcTOce
 _key: '!items!altY9y2svmmcTOce'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338669
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: tzdQkACkCVl00axp
@@ -19,43 +19,37 @@ ownership:
   default: 0
 sort: 1100000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
       - Bonded Mount
   changes:
-    - _id: rqh25Muf
-      formula: '1'
-      operator: add
-      priority: 0
-      target: size
-      type: untyped
-    - _id: NmCCI31F
-      formula: '8'
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: qezs579c
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: untypedPerm
-    - _id: 6aW49VXM
+    6aW49VXM:
+      _id: 6aW49VXM
       formula: '4'
-      operator: add
-      priority: 0
       target: con
       type: untypedPerm
-    - _id: crS4uCV7
+    NmCCI31F:
+      _id: NmCCI31F
+      formula: '8'
+      target: str
+      type: untypedPerm
+    crS4uCV7:
+      _id: crS4uCV7
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: untyped
-  contextNotes: []
+    qezs579c:
+      _id: qezs579c
+      formula: '-2'
+      target: dex
+      type: untypedPerm
+    rqh25Muf:
+      _id: rqh25Muf
+      formula: '1'
+      target: size
+      type: untyped
   description:
     value: <p>The ape's 4th-level advancement.</p>
   subType: companion

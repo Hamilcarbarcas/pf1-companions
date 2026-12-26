@@ -2,14 +2,14 @@ _id: dNtbeTr7T14x0S1W
 _key: '!items!dNtbeTr7T14x0S1W'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238339689
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,58 +23,48 @@ ownership:
 sort: 9600000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: ymQBUSWO
-      formula: '-7'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: A4O4pUGl
+    A4O4pUGl:
+      _id: A4O4pUGl
       formula: '-4'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: vJ5koy6X
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: gbkQ9ozA
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: DBRBowCB
+    DBRBowCB:
+      _id: DBRBowCB
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: KeCYDhCo
+    KeCYDhCo:
+      _id: KeCYDhCo
       formula: '-7'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: WIxQwgfG
+    WIxQwgfG:
+      _id: WIxQwgfG
       formula: '6'
-      operator: add
-      priority: 0
       target: nac
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    gbkQ9ozA:
+      _id: gbkQ9ozA
+      formula: '-8'
+      target: int
+      type: base
+    vJ5koy6X:
+      _id: vJ5koy6X
+      formula: '-2'
+      target: con
+      type: base
+    ymQBUSWO:
+      _id: ymQBUSWO
+      formula: '-7'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +1 natural armor bonus to AC</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -82,10 +72,6 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.idlijt8L46w0xQNm
   size: tiny
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 5
     swim: 20
   tags:

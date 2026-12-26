@@ -2,14 +2,14 @@ _id: uODD3cWq6lVvElPH
 _key: '!items!uODD3cWq6lVvElPH'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238344831
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 6400000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: uYs4i96l
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: bYXkSrax
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: uPSeTf2k
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: Nj6YRpMH
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: IMG63n5H
+    IMG63n5H:
+      _id: IMG63n5H
       formula: '6'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: w1ebuduA
-      formula: '-5'
-      operator: add
-      priority: 0
-      target: cha
+    Nj6YRpMH:
+      _id: Nj6YRpMH
+      formula: '-8'
+      target: int
       type: base
-    - _id: YNF0lqL5
+    YNF0lqL5:
+      _id: YNF0lqL5
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: sRtsf4JJ
+    bYXkSrax:
+      _id: bYXkSrax
+      formula: '5'
+      target: dex
+      type: base
+    sRtsf4JJ:
+      _id: sRtsf4JJ
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    uPSeTf2k:
+      _id: uPSeTf2k
+      formula: '1'
+      target: con
+      type: base
+    uYs4i96l:
+      _id: uYs4i96l
+      formula: '-2'
+      target: str
+      type: base
+    w1ebuduA:
+      _id: w1ebuduA
+      formula: '-5'
+      target: cha
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d3)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Sleight of Hand checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -88,12 +77,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.I4csc1bBp6dhUrjw
   size: tiny
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

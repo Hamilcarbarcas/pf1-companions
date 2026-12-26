@@ -2,14 +2,14 @@ _id: pfcStrDexBonus00
 _key: '!items!pfcStrDexBonus00'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792886400000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792886400000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345678
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags: {}
 folder: pfcAnimalCompFtr
@@ -19,24 +19,21 @@ ownership:
   default: 0
 sort: 400000
 system:
-  abilityType: na
+  alignments: {}
   associations:
     classes:
       - Animal Companion
   changes:
-    - _id: pfcStr01
+    pfcDex01:
+      _id: pfcDex01
       formula: floor(@class.level / 3)
-      operator: add
-      priority: 0
-      target: str
-      type: untypedPerm
-    - _id: pfcDex01
-      formula: floor(@class.level / 3)
-      operator: add
-      priority: 0
       target: dex
       type: untypedPerm
-  contextNotes: []
+    pfcStr01:
+      _id: pfcStr01
+      formula: floor(@class.level / 3)
+      target: str
+      type: untypedPerm
   description:
     value: <p>Add +[[floor(@class.level / 3)]] to the animal companion's Strength and Dexterity scores.</p>
   subType: companion

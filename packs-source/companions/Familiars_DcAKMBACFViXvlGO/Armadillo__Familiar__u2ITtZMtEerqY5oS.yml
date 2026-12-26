@@ -2,14 +2,14 @@ _id: u2ITtZMtEerqY5oS
 _key: '!items!u2ITtZMtEerqY5oS'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238343826
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -22,64 +22,52 @@ ownership:
   default: 0
 sort: 500000
 system:
-  changeFlags: {}
   changes:
-    - _id: tEq5qfAN
-      formula: '-6'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: fCksxfnu
-      formula: '5'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: 2sCeb96o
-      formula: '1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: NQMLJH8t
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: eaTIQ4Yx
+    26Ad9A70:
+      _id: 26Ad9A70
       formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: 5aIAA0BU
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: 26Ad9A70
-      formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: igIe48o8
+    2sCeb96o:
+      _id: 2sCeb96o
+      formula: '1'
+      target: con
+      type: base
+    5aIAA0BU:
+      _id: 5aIAA0BU
+      formula: '-1'
+      target: cha
+      type: base
+    NQMLJH8t:
+      _id: NQMLJH8t
+      formula: '-8'
+      target: int
+      type: base
+    eaTIQ4Yx:
+      _id: eaTIQ4Yx
+      formula: '2'
+      target: wis
+      type: base
+    fCksxfnu:
+      _id: fCksxfnu
+      formula: '5'
+      target: dex
+      type: base
+    igIe48o8:
+      _id: igIe48o8
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    tEq5qfAN:
+      _id: tEq5qfAN
+      formula: '-6'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> claw (1d2)</p><p><strong>Master bonus:</strong> Master gains a +1 natural armor bonus to AC</p>
   links:
-    children: []
     supplements:
       - name: Claw
         uuid: Compendium.astora-mod.combat-items.Item.sBUmg9SWqtmcxnuA
@@ -90,11 +78,7 @@ system:
   size: tiny
   speeds:
     burrow: 5
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 30
-    swim: null
   tags:
     - Familiar Species
 type: race

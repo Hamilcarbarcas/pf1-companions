@@ -2,14 +2,14 @@ _id: bUxQdpSXG0BLEprC
 _key: '!items!bUxQdpSXG0BLEprC'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238338671
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -22,69 +22,53 @@ ownership:
   default: 0
 sort: 5600000
 system:
-  changeFlags: {}
   changes:
-    - _id: wNK9NxLb
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: sE1IUDWc
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: SGjSugJq
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: ugAG4n2x
-      formula: '-4'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: tDN6peZr
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: cha
-      type: base
-    - _id: 8cTaRhzt
+    8cTaRhzt:
+      _id: 8cTaRhzt
       formula: '2'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: Tz6UHpN4
+    SGjSugJq:
+      _id: SGjSugJq
+      formula: '3'
+      target: con
+      type: base
+    Tz6UHpN4:
+      _id: Tz6UHpN4
       formula: '30'
-      operator: add
-      priority: 0
       target: sensebs
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    sE1IUDWc:
+      _id: sE1IUDWc
+      formula: '-1'
+      target: dex
+      type: base
+    tDN6peZr:
+      _id: tDN6peZr
+      formula: '-1'
+      target: cha
+      type: base
+    ugAG4n2x:
+      _id: ugAG4n2x
+      formula: '-4'
+      target: wis
+      type: base
+    wNK9NxLb:
+      _id: wNK9NxLb
+      formula: '-8'
+      target: str
+      type: base
   creatureTypes:
     - plant
   description:
     value: '<p><strong>Special Qualities:</strong> Petrify</p><p><em>Mindless: no Intelligence score (set Intelligence to blank on the actor).</em></p><p><strong>Master bonus:</strong> Master gains a +1 natural armor bonus to AC</p>'
   links:
-    children: []
     supplements:
       - name: Petrifern Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.f2cpomxj1fnfsqSs
   size: dim
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

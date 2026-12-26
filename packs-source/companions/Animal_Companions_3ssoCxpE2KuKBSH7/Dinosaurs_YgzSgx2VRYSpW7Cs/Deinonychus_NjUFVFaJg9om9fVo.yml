@@ -2,14 +2,14 @@ _id: NjUFVFaJg9om9fVo
 _key: '!items!NjUFVFaJg9om9fVo'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238335781
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 1100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: rnxJzJPo
-      formula: '1'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: mIgLPUdZ
-      formula: '7'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: JZDuSKkw
-      formula: '7'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: bDzweu3k
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: 3HKV9wSB
+    3HKV9wSB:
+      _id: 3HKV9wSB
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: 8LLvFzk5
+    8LLvFzk5:
+      _id: 8LLvFzk5
       formula: '4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: Nt3WRmWl
+    JZDuSKkw:
+      _id: JZDuSKkw
+      formula: '7'
+      target: con
+      type: base
+    Nt3WRmWl:
+      _id: Nt3WRmWl
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: yEsyCL6N
+    bDzweu3k:
+      _id: bDzweu3k
+      formula: '-8'
+      target: int
+      type: base
+    mIgLPUdZ:
+      _id: mIgLPUdZ
+      formula: '7'
+      target: dex
+      type: base
+    rnxJzJPo:
+      _id: rnxJzJPo
+      formula: '1'
+      target: str
+      type: base
+    yEsyCL6N:
+      _id: yEsyCL6N
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
   creatureTypes:
     - animal
   description:
     value: '<p>This brightly colored dinosaur exudes a dangerous ferocity. Each foot is armed with a large, sickle-shaped claw.</p><p><strong>Natural Attacks:</strong> 2 talons (1d6), bite (1d4)</p><p><strong>7th-Level Advancement:</strong> size Medium; +2 natural armor; +4 Str, -2 Dex, +2 Con; new attacks: 2 claws (1d4); Pounce.</p>'
   links:
-    children: []
     supplements:
       - name: Talon
         uuid: Compendium.astora-mod.combat-items.Item.ezGScCCUNJ1TdGB7
@@ -92,12 +81,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.oxaUWp578QH9HKmd
   size: sm
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 60
-    swim: null
   tags:
     - Animal Companion Species
     - Dinosaur

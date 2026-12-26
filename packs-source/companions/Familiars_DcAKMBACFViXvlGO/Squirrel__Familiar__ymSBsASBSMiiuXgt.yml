@@ -2,14 +2,14 @@ _id: ymSBsASBSMiiuXgt
 _key: '!items!ymSBsASBSMiiuXgt'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238345457
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,52 +23,43 @@ ownership:
 sort: 8500000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: xGys3Mp9
+    2JX8sf2h:
+      _id: 2JX8sf2h
       formula: '-8'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: N3uACm4K
-      formula: '9'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: eVFcIy3v
-      formula: '-1'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: 2JX8sf2h
-      formula: '-8'
-      operator: add
-      priority: 0
       target: int
       type: base
-    - _id: 552UPoHE
+    552UPoHE:
+      _id: 552UPoHE
       formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: B2eXUCIz
+    B2eXUCIz:
+      _id: B2eXUCIz
       formula: '-2'
-      operator: add
-      priority: 0
       target: cha
       type: base
-  contextNotes: []
-  creatureSubtypes: []
+    N3uACm4K:
+      _id: N3uACm4K
+      formula: '9'
+      target: dex
+      type: base
+    eVFcIy3v:
+      _id: eVFcIy3v
+      formula: '-1'
+      target: con
+      type: base
+    xGys3Mp9:
+      _id: xGys3Mp9
+      formula: '-8'
+      target: str
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d2)</p><p><strong>Master bonus:</strong> Master gains a +3 bonus on Escape Artist checks</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -76,12 +67,8 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.CUCInb6EApJlGzGm
   size: dim
   speeds:
-    burrow: null
     climb: 20
-    fly: null
-    flyManeuverability: ''
     land: 20
-    swim: null
   tags:
     - Familiar Species
 type: race

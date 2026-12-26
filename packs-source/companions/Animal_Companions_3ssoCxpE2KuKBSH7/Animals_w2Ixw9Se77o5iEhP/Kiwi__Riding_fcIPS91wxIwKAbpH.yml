@@ -2,14 +2,14 @@ _id: fcIPS91wxIwKAbpH
 _key: '!items!fcIPS91wxIwKAbpH'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238340746
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,64 +23,53 @@ ownership:
 sort: 5100000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: 5Smzxjr5
+    5Smzxjr5:
+      _id: 5Smzxjr5
       formula: '5'
-      operator: add
-      priority: 0
       target: str
       type: base
-    - _id: AeEVTyFo
+    AeEVTyFo:
+      _id: AeEVTyFo
       formula: '6'
-      operator: add
-      priority: 0
       target: dex
       type: base
-    - _id: yvjx8cfG
-      formula: '3'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: i8zB1RzF
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: U5mXjIEU
-      formula: '2'
-      operator: add
-      priority: 0
-      target: wis
-      type: base
-    - _id: HrhGAV9v
+    HrhGAV9v:
+      _id: HrhGAV9v
       formula: '-4'
-      operator: add
-      priority: 0
       target: cha
       type: base
-    - _id: UysvjWOj
+    U5mXjIEU:
+      _id: U5mXjIEU
+      formula: '2'
+      target: wis
+      type: base
+    UysvjWOj:
+      _id: UysvjWOj
       formula: '1'
-      operator: add
-      priority: 0
       target: nac
       type: base
-    - _id: khCPt0U3
+    i8zB1RzF:
+      _id: i8zB1RzF
+      formula: '-8'
+      target: int
+      type: base
+    khCPt0U3:
+      _id: khCPt0U3
       formula: '30'
-      operator: add
-      priority: 0
       target: sensesc
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    yvjx8cfG:
+      _id: yvjx8cfG
+      formula: '3'
+      target: con
+      type: base
   creatureTypes:
     - animal
   description:
     value: <p><strong>Natural Attacks:</strong> bite (1d8)</p><p><strong>4th-Level Advancement:</strong> +2 Str, +2 Con; Combat Trained.</p>
   links:
-    children: []
     supplements:
       - name: Bite
         uuid: Compendium.astora-mod.combat-items.Item.bU2sn1gIlZJufRwy
@@ -88,12 +77,7 @@ system:
         uuid: Compendium.pf1-companions.companions.Item.LMrya0pSydE2V5F2
   size: lg
   speeds:
-    burrow: null
-    climb: null
-    fly: null
-    flyManeuverability: ''
     land: 50
-    swim: null
   tags:
     - Animal Companion Species
     - Animal

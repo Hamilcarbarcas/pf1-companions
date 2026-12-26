@@ -2,14 +2,14 @@ _id: pPIfeaoW9ReVKdzE
 _key: '!items!pPIfeaoW9ReVKdzE'
 _stats:
   compendiumSource: null
-  coreVersion: '13.351'
+  coreVersion: '14.371'
   createdTime: 1792972800000
   duplicateSource: null
   exportSource: null
-  lastModifiedBy: null
-  modifiedTime: 1792972800000
+  lastModifiedBy: 5obJO9B2WCcakQqB
+  modifiedTime: 1798238342797
   systemId: pf1
-  systemVersion: '11.11'
+  systemVersion: '12.1'
 effects: []
 flags:
   pf1-companions:
@@ -23,69 +23,55 @@ ownership:
 sort: 1900000
 system:
   changeFlags:
-    lowLightVision: true
+    - lowLightVision
   changes:
-    - _id: W1FMfdl0
-      formula: '-9'
-      operator: add
-      priority: 0
-      target: str
-      type: base
-    - _id: bl4udf46
-      formula: '-2'
-      operator: add
-      priority: 0
-      target: dex
-      type: base
-    - _id: J4frUUAd
+    BwRwH9SH:
+      _id: BwRwH9SH
       formula: '2'
-      operator: add
-      priority: 0
-      target: con
-      type: base
-    - _id: H7VSEP4p
-      formula: '-10'
-      operator: add
-      priority: 0
-      target: int
-      type: base
-    - _id: BwRwH9SH
-      formula: '2'
-      operator: add
-      priority: 0
       target: wis
       type: base
-    - _id: oJ4DiEiP
-      formula: '-8'
-      operator: add
-      priority: 0
-      target: cha
+    H7VSEP4p:
+      _id: H7VSEP4p
+      formula: '-10'
+      target: int
       type: base
-    - _id: OF1dBJ0d
+    J4frUUAd:
+      _id: J4frUUAd
+      formula: '2'
+      target: con
+      type: base
+    OF1dBJ0d:
+      _id: OF1dBJ0d
       formula: '60'
-      operator: add
-      priority: 0
       target: sensedv
       type: untyped
-  contextNotes: []
-  creatureSubtypes: []
+    W1FMfdl0:
+      _id: W1FMfdl0
+      formula: '-9'
+      target: str
+      type: base
+    bl4udf46:
+      _id: bl4udf46
+      formula: '-2'
+      target: dex
+      type: base
+    oJ4DiEiP:
+      _id: oJ4DiEiP
+      formula: '-8'
+      target: cha
+      type: base
   creatureTypes:
     - plant
   description:
     value: <p><strong>Master bonus:</strong> Master gains a +3 bonus on Spellcraft checks to identify magic items</p>
   links:
-    children: []
     supplements:
       - name: Dweomer Cap Familiar Bonus
         uuid: Compendium.pf1-companions.companions.Item.5oJ7D0UzbFYYSn9t
   size: tiny
   speeds:
-    burrow: null
     climb: 5
-    fly: null
-    flyManeuverability: ''
     land: 5
-    swim: null
   tags:
     - Familiar Species
 type: race
